@@ -7,7 +7,7 @@
 | Four automated players, chapters 2 to 8 in one session | 0.1.0 | Finished without a crash and without skipping any of these chapters. 41 minutes for the whole session |
 | The same session, chapter 1 | 0.1.0 | Not finished: the automated players got stuck shortly before its end and the chapter was skipped |
 | Packaged client joins the packaged server, voice chat connects, the adventure starts | 0.1.1 | Passed with one player |
-| Unit tests | 0.1.0 | 82 run: 78 passed, 2 skipped, 2 failed (both listed below) |
+| Unit tests | 0.1.1 | 82 run: 78 passed, 2 skipped, 2 failed (both listed below) |
 
 0.1.1 differs from 0.1.0 by two small repairs, to the roof gun and to the ammunition display. Neither repair has been tested on its own.
 
