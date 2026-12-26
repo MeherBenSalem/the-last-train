@@ -1,0 +1,29 @@
+{
+  "pistol": {
+    "ammo": "ammo_pistol", "magazine": 12, "interval": 4, "automatic": false, "pellets": 1,
+    "damage": 5.5, "headshot": 2.2, "falloff_start": 18, "falloff_end": 48, "far_damage": 0.55, "range": 90,
+    "hip_spread": 1.7, "aim_spread": 0.25, "move_spread": 1.6, "bloom": 0.7, "bloom_max": 3.0, "bloom_recovery": 0.16,
+    "aim_ticks": 4, "zoom": 0.16, "aim_speed": 0.75, "carry_speed": 1.0,
+    "recoil_pitch": 1.5, "recoil_yaw": 0.45, "recoil_return": 0.65, "shake": 0.25,
+    "reload_ticks": 34, "empty_reload_ticks": 40, "insert_tick": 22, "shell_ticks": 0, "pump_ticks": 0,
+    "noise": 42, "knockback": 0.06, "train_damage": 1.0
+  },
+  "shotgun": {
+    "ammo": "ammo_shotgun", "magazine": 6, "interval": 18, "automatic": false, "pellets": 9,
+    "damage": 3.2, "headshot": 1.35, "falloff_start": 7, "falloff_end": 26, "far_damage": 0.25, "range": 45,
+    "hip_spread": 4.2, "aim_spread": 3.0, "move_spread": 0.8, "bloom": 0.0, "bloom_max": 0.0, "bloom_recovery": 1.0,
+    "aim_ticks": 6, "zoom": 0.14, "aim_speed": 0.65, "carry_speed": 0.95,
+    "recoil_pitch": 4.6, "recoil_yaw": 1.1, "recoil_return": 0.6, "shake": 0.8,
+    "reload_ticks": 9, "empty_reload_ticks": 9, "insert_tick": 7, "shell_ticks": 12, "pump_ticks": 11,
+    "noise": 60, "knockback": 0.075, "train_damage": 0.6
+  },
+  "assault_rifle": {
+    "ammo": "ammo_rifle", "magazine": 30, "interval": 2, "automatic": true, "pellets": 1,
+    "damage": 5.0, "headshot": 1.8, "falloff_start": 32, "falloff_end": 80, "far_damage": 0.6, "range": 130,
+    "hip_spread": 2.4, "aim_spread": 0.35, "move_spread": 1.8, "bloom": 0.28, "bloom_max": 3.2, "bloom_recovery": 0.2,
+    "aim_ticks": 6, "zoom": 0.24, "aim_speed": 0.6, "carry_speed": 0.95,
+    "recoil_pitch": 0.95, "recoil_yaw": 0.5, "recoil_return": 0.45, "shake": 0.22,
+    "reload_ticks": 46, "empty_reload_ticks": 56, "insert_tick": 30, "shell_ticks": 0, "pump_ticks": 0,
+    "noise": 56, "knockback": 0.045, "train_damage": 1.2
+  }
+}

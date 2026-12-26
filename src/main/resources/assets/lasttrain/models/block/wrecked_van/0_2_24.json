@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","render_type":"minecraft:cutout_mipped","loader":"neoforge:elements","textures":{"t":"lasttrain:block/wrecked_van","particle":"lasttrain:block/wrecked_van"},"elements":[{"from":[4.6863,0.0,4.6863],"to":[20.6863,4.0,20.6863],"faces":{"up":{"texture":"#t","uv":[0.9375,1.9375,1.9375,2.9375]}}}],"transform":{"rotation":{"y":-45.0},"origin":"center"}}

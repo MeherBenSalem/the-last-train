@@ -1,0 +1,192 @@
+{
+  "chapter": 1,
+  "title": "card.lasttrain.ch1.title",
+  "subtitle": "card.lasttrain.ch1.subtitle",
+  "retake": { "s": 90, "speed": 0, "spawn": "depot.spawn_room", "train": [ { "action": "train_event", "type": "new_train" } ] },
+
+  "on_load": [
+    { "action": "set_blocker", "anchor": "depot.rail_gate", "instant": true },
+    { "action": "hold_train", "anchor": "depot.train_start", "comment": "The wheel chocks." },
+    { "action": "set_weather", "time": 13000, "weather": "rain", "fog_rgb": "#3A4248", "near": 18, "far": 95, "seconds": 1 },
+    { "action": "set_music", "state": "suspense" },
+    { "action": "chapter_card", "duration_s": 6, "delay_s": 1.5 },
+    { "action": "play_sound", "sound": "radio.interference", "anchor": "depot.radio_console", "volume": 1.5, "delay_s": 4 },
+    { "action": "save_checkpoint", "id": "cp_ch1_start", "anchor": "depot.train_start", "delay_s": 1 }
+  ],
+  "on_finish": [
+    { "action": "release_train", "anchor": "depot.train_start" },
+    { "action": "despawn", "tag": "depot" },
+    { "action": "despawn", "tag": "yard" }
+  ],
+
+  "usables": [
+    { "anchor": "depot.radio_console", "prompt": "interact.lasttrain.depot_radio", "hold_s": 0.5 },
+    { "anchor": "depot.breach_brace", "prompt": "interact.lasttrain.depot_brace", "hold_s": 5,
+      "when": { "not": { "is": "interact_done", "anchor": "depot.generator" } },
+      "on_done": [
+        { "action": "set_prop", "anchor": "depot.breach_brace", "mode": "on" },
+        { "action": "play_sound", "sound": "ambient.debris_large", "anchor": "depot.breach_brace", "volume": 1 },
+        { "action": "hint", "text": "hint.lasttrain.ch1_braced" } ] },
+    { "anchor": "depot.generator", "prompt": "interact.lasttrain.depot_generator", "hold_s": 4, "takes": { "fuel_canister": 1 } },
+    { "anchor": "depot.battery_charger", "prompt": "interact.lasttrain.depot_charger", "hold_s": 2, "runs_s": 35, "guard": 10,
+      "needs": { "is": "interact_done", "anchor": "depot.generator" }, "refusal": "refuse.lasttrain.depot_no_power",
+      "on_start": [
+        { "action": "set_prop", "anchor": "depot.battery_charger", "mode": "on" },
+        { "action": "play_sound", "sound": "ambient.power_restore", "anchor": "depot.battery_charger", "volume": 2 },
+        { "action": "hint", "text": "hint.lasttrain.ch1_charging" },
+        { "action": "spawn_wave", "anchor": "depot.spawn_breach_west", "mob": "infected", "variant": "civilian", "count": 2, "cap": 7, "target": "player", "tag": "depot", "delay_s": 8 },
+        { "action": "spawn_wave", "anchor": "depot.spawn_breach_east", "mob": "infected", "variant": "depot_worker", "count": 2, "cap": 7, "target": "player", "tag": "depot", "delay_s": 22 } ] },
+    { "anchor": "depot.chock_front", "prompt": "interact.lasttrain.depot_chock", "hold_s": 4, "tool": "crowbar",
+      "on_done": [ { "action": "set_prop", "anchor": "depot.chock_front", "mode": "on" }, { "action": "play_sound", "sound": "ambient.debris_large", "anchor": "depot.chock_front", "volume": 1 } ] },
+    { "anchor": "depot.chock_rear", "prompt": "interact.lasttrain.depot_chock", "hold_s": 4, "tool": "crowbar",
+      "on_done": [ { "action": "set_prop", "anchor": "depot.chock_rear", "mode": "on" }, { "action": "play_sound", "sound": "ambient.debris_large", "anchor": "depot.chock_rear", "volume": 1 } ] },
+    { "anchor": "depot.gate_lockbar", "prompt": "interact.lasttrain.depot_lockbar", "hold_s": 3,
+      "on_done": [ { "action": "set_prop", "anchor": "depot.gate_lockbar", "mode": "on" }, { "action": "play_sound", "sound": "ambient.switch_motor", "anchor": "depot.gate_lockbar", "volume": 2 } ] },
+    { "anchor": "depot.gate_control", "prompt": "interact.lasttrain.depot_gate", "hold_s": 2,
+      "needs": { "all_of": [ { "is": "interact_done", "anchor": "depot.generator" }, { "is": "interact_done", "anchor": "depot.gate_lockbar" } ] },
+      "refusal": "refuse.lasttrain.depot_gate" }
+  ],
+  "supplies": [
+    { "at": "depot.tool_bench", "items": { "heavy_wrench": 2, "crowbar": 2, "improvised_pipe": 2, "flashlight": 4, "handheld_radio": 1, "repair_kit": 2 } },
+    { "at": "depot.battery_shelf", "items": { "heavy_battery": 1 },
+      "open": { "is": "interact_done", "anchor": "depot.battery_charger" }, "refusal": "refuse.lasttrain.depot_battery_flat" },
+    { "at": "depot.fuel_cage", "items": { "fuel_canister": 4 } },
+    { "at": "depot.locker_medbay", "items": { "pistol": 1, "ammo_pistol": 3, "medical_kit": 3, "emergency_flare": 4 } },
+    { "at": "depot.parts_store", "items": { "repair_kit": 2, "ammo_pistol": 3, "spare_fuse": 1 } },
+    { "at": "depot.wagon_shop", "items": { "pistol": 1, "ammo_pistol": 4, "medical_kit": 2, "tactical_armor_vest": 1 } }
+  ],
+
+  "objectives": [
+    { "id": "ch1_radio", "markers": ["depot.radio_console"],
+      "done": { "any_of": [
+        { "is": "interact_done", "anchor": "depot.radio_console" },
+        { "all_of": [ { "is": "after", "seconds": 5 }, { "not": { "is": "player_in_box", "anchor": "depot.spawn_room", "count": "all" } } ] } ] },
+      "on_done": [ { "action": "play_radio", "sound_id": "radio.ch1_wake" } ] },
+    { "id": "ch1_find_train", "markers": ["depot.train_start"],
+      "done": { "any_of": [
+        { "is": "player_in_box", "anchor": "depot.train_start", "count": 1, "radius": 13 },
+        { "is": "players_aboard", "count": 1 },
+        { "is": "part_state", "part": "0/battery_slot", "state": "installed" },
+        { "is": "objective_done", "id": "ch1_ignite" },
+        { "is": "train_past_s", "s": 130 } ] } },
+    { "id": "ch1_generator", "markers": ["depot.fuel_cage", "depot.generator"],
+      "done": { "any_of": [ { "is": "interact_done", "anchor": "depot.generator" }, { "is": "train_past_s", "s": 130 } ] },
+      "needs": [ { "item": "fuel_canister", "source": "depot.fuel_cage", "key": true } ] },
+    { "id": "ch1_charge", "markers": ["depot.battery_charger"],
+      "done": { "any_of": [ { "is": "interact_done", "anchor": "depot.battery_charger" }, { "is": "part_state", "part": "0/battery_slot", "state": "installed" }, { "is": "train_past_s", "s": 130 } ] },
+      "progress": { "goal": 35, "running": "depot.battery_charger" } },
+    { "id": "ch1_chocks", "markers": ["depot.chock_front", "depot.chock_rear"],
+      "done": { "any_of": [ { "all_of": [ { "is": "interact_done", "anchor": "depot.chock_front" }, { "is": "interact_done", "anchor": "depot.chock_rear" } ] }, { "is": "train_past_s", "s": 130 } ] },
+      "progress": { "goal": 2, "count": [ { "is": "interact_done", "anchor": "depot.chock_front" }, { "is": "interact_done", "anchor": "depot.chock_rear" } ] },
+      "needs": [ { "item": "crowbar", "source": "depot.tool_bench", "key": true } ],
+      "on_done": [ { "action": "release_train", "anchor": "depot.train_start" } ] },
+    { "id": "ch1_brace", "optional": true, "markers": ["depot.breach_brace"],
+      "show": { "not": { "is": "interact_done", "anchor": "depot.generator" } },
+      "done": { "is": "interact_done", "anchor": "depot.breach_brace" } },
+    { "id": "ch1_search", "optional": true, "markers": ["depot.parts_store", "depot.wagon_shop"],
+      "done": { "all_of": [ { "is": "interact_done", "anchor": "depot.parts_store" }, { "is": "interact_done", "anchor": "depot.wagon_shop" } ] },
+      "progress": { "goal": 2, "count": [ { "is": "interact_done", "anchor": "depot.parts_store" }, { "is": "interact_done", "anchor": "depot.wagon_shop" } ] } },
+    { "id": "ch1_battery", "markers": ["depot.battery_shelf", "0/battery_slot"],
+      "done": { "any_of": [ { "is": "part_state", "part": "0/battery_slot", "state": "installed" }, { "is": "objective_done", "id": "ch1_ignite" }, { "is": "train_past_s", "s": 130 } ] },
+      "needs": [ { "item": "heavy_battery", "source": "depot.battery_shelf", "key": true } ] },
+    { "id": "ch1_fuel", "markers": ["depot.fuel_cage", "0/fuel_port"],
+      "comment": "One canister is enough to start and leave with, so leaving with less must not hold the chapter.",
+      "done": { "any_of": [ { "is": "part_state", "part": "0/fuel_port", "state": "fueled" }, { "is": "train_past_s", "s": 130 } ] },
+      "progress": { "goal": 2, "value": "fuel", "from": 0.05, "to": 0.6 },
+      "needs": [ { "item": "fuel_canister", "count": 2, "source": "depot.fuel_cage", "key": true } ] },
+    { "id": "ch1_medbay", "optional": true, "markers": ["depot.locker_medbay"],
+      "done": { "is": "interact_done", "anchor": "depot.locker_medbay" } },
+    { "id": "ch1_ignite", "markers": ["0/ignition"],
+      "done": { "any_of": [ { "is": "part_state", "part": "0/ignition", "state": "on" }, { "is": "train_past_s", "s": 130 } ] } },
+    { "id": "ch1_gate", "markers": ["depot.gate_lockbar", "depot.gate_control"],
+      "done": { "is": "interact_done", "anchor": "depot.gate_control" },
+      "progress": { "goal": 2, "count": [ { "is": "interact_done", "anchor": "depot.gate_lockbar" }, { "is": "interact_done", "anchor": "depot.gate_control" } ] } },
+    { "id": "ch1_depart", "markers": ["0/throttle"],
+      "done": { "is": "train_past_s", "s": 320 } }
+  ],
+
+  "steps": [
+    { "id": "wake", "objectives": ["ch1_radio"],
+      "timeouts": [ { "after_s": 25, "do": [ { "action": "play_radio", "sound_id": "radio.ch1_wake" } ] } ] },
+    { "id": "assess", "objectives": ["ch1_find_train"],
+      "on_start": [ { "action": "play_radio", "sound_id": "radio.ch1_status", "delay_s": 2 } ],
+      "on_complete": [ { "action": "play_radio", "sound_id": "radio.ch1_status" } ],
+      "timeouts": [ { "after_s": 60, "repeat_s": 90, "do": [ { "action": "hint", "text": "hint.lasttrain.ch1_train" } ] } ] },
+    { "id": "power", "objectives": ["ch1_generator"], "also": ["ch1_fuel", "ch1_chocks", "ch1_brace", "ch1_medbay", "ch1_search"],
+      "on_start": [ { "action": "hint", "text": "hint.lasttrain.ch1_power", "delay_s": 9 } ],
+      "timeouts": [
+        { "after_s": 60, "repeat_s": 90, "do": [ { "action": "hint", "text": "hint.lasttrain.ch1_generator" } ] } ] },
+    { "id": "charge", "objectives": ["ch1_charge"], "also": ["ch1_fuel", "ch1_chocks", "ch1_medbay", "ch1_search"],
+      "timeouts": [
+        { "after_s": 60, "repeat_s": 75, "do": [ { "action": "hint", "text": "hint.lasttrain.ch1_charger" } ] } ] },
+    { "id": "salvage", "objectives": ["ch1_battery", "ch1_fuel", "ch1_chocks", "ch1_medbay", "ch1_search"],
+      "on_start": [ { "action": "play_radio", "sound_id": "radio.ch1_battery_hint", "delay_s": 1 } ],
+      "timeouts": [
+        { "after_s": 50, "do": [ { "action": "play_radio", "sound_id": "radio.ch1_fuel_hint", "if": { "not": { "is": "objective_done", "id": "ch1_fuel" } } } ] },
+        { "after_s": 90, "repeat_s": 120, "do": [ { "action": "play_radio", "sound_id": "radio.ch1_battery_hint", "repeat": true, "if": { "not": { "is": "objective_done", "id": "ch1_battery" } } } ] },
+        { "after_s": 150, "repeat_s": 120, "do": [ { "action": "play_radio", "sound_id": "radio.ch1_fuel_hint", "repeat": true, "if": { "not": { "is": "objective_done", "id": "ch1_fuel" } } } ] },
+        { "after_s": 75, "repeat_s": 100, "do": [ { "action": "hint", "text": "hint.lasttrain.ch1_chocks", "if": { "not": { "is": "objective_done", "id": "ch1_chocks" } } } ] } ] },
+    { "id": "ignite", "objectives": ["ch1_ignite", "ch1_medbay", "ch1_search"],
+      "on_start": [ { "action": "play_radio", "sound_id": "radio.ch1_ignite_hint" } ],
+      "timeouts": [ { "after_s": 60, "repeat_s": 90, "do": [ { "action": "hint", "text": "hint.lasttrain.ch1_ignite" } ] } ] },
+    { "id": "gate", "objectives": ["ch1_gate", "ch1_medbay"],
+      "timeouts": [
+        { "after_s": 25, "repeat_s": 60, "do": [ { "action": "play_radio", "sound_id": "radio.ch1_gate_hint", "repeat": true } ] },
+        { "after_s": 40, "repeat_s": 60, "do": [ { "action": "hint", "text": "hint.lasttrain.ch1_lockbar", "if": { "not": { "is": "interact_done", "anchor": "depot.gate_lockbar" } } } ] },
+        { "after_s": 60, "repeat_s": 35, "do": [ { "action": "spawn_wave", "anchor": "depot.spawn_breach_west", "mob": "infected", "variant": "civilian", "count": 2, "cap": 5, "target": "player", "tag": "depot" } ] } ] },
+    { "id": "depart", "objectives": ["ch1_depart"],
+      "on_start": [ { "action": "play_radio", "sound_id": "radio.ch1_depart", "delay_s": 2 } ],
+      "timeouts": [
+        { "after_s": 40, "repeat_s": 60, "do": [ { "action": "play_radio", "sound_id": "radio.any_driver", "repeat": true, "if": { "is": "train_slower_than", "speed": 0.5 } } ] },
+        { "after_s": 45, "repeat_s": 25, "do": [ { "action": "spawn_wave", "anchor": "depot.spawn_breach_east", "mob": "infected", "variant": "depot_worker", "count": 2, "cap": 8, "target": "player", "tag": "depot", "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] }
+  ],
+
+  "triggers": [
+    { "id": "note_parts_store", "when": { "is": "interact_done", "anchor": "depot.parts_store" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.parts_store.title", "text": "note.lasttrain.parts_store.text", "anchor": "depot.parts_store", "delay_s": 0.5 } ] },
+    { "id": "note_wagon_shop", "when": { "is": "interact_done", "anchor": "depot.wagon_shop" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.wagon_shop.title", "text": "note.lasttrain.wagon_shop.text", "anchor": "depot.wagon_shop", "delay_s": 0.5 } ] },
+    { "id": "generator_on", "when": { "is": "interact_done", "anchor": "depot.generator" },
+      "comment": "With the wall braced the first attack is half as strong and comes later.",
+      "do": [
+        { "action": "set_prop", "anchor": "depot.generator", "mode": "on" },
+        { "action": "play_sound", "sound": "ambient.generator_start", "anchor": "depot.generator", "volume": 4 },
+        { "action": "play_sound", "sound": "infected.scream_distant", "anchor": "depot.spawn_breach_west", "volume": 5, "delay_s": 5 },
+        { "action": "spawn_wave", "anchor": "depot.spawn_breach_west", "mob": "infected", "variant": "depot_worker", "count": 4, "cap": 7, "target": "player", "tag": "depot", "delay_s": 7, "if": { "not": { "is": "interact_done", "anchor": "depot.breach_brace" } } },
+        { "action": "spawn_wave", "anchor": "depot.spawn_breach_west", "mob": "infected", "variant": "depot_worker", "count": 2, "cap": 7, "target": "player", "tag": "depot", "delay_s": 18, "if": { "is": "interact_done", "anchor": "depot.breach_brace" } } ] },
+    { "id": "engine_on", "when": { "is": "part_state", "part": "0/ignition", "state": "on" },
+      "do": [
+        { "action": "begin_sequence", "id": "depot_breach", "max_s": 180 },
+        { "action": "set_music", "state": "combat", "delay_s": 2 },
+        { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "depot.train_start", "params": { "strength": 0.35, "seconds": 1.5 } },
+        { "action": "play_fx", "fx_id": "fx.dust_cloud", "anchor": "depot.spawn_breach_west", "delay_s": 3 },
+        { "action": "play_sound", "sound": "ambient.debris_large", "anchor": "depot.spawn_breach_west", "volume": 3, "delay_s": 3 },
+        { "action": "play_radio", "sound_id": "radio.ch1_breach", "delay_s": 4 },
+        { "action": "spawn_wave", "anchor": "depot.spawn_breach_west", "mob": "infected", "variant": "depot_worker", "count": 3, "cap": 5, "target": "player", "tag": "depot", "delay_s": 4 },
+        { "action": "spawn_wave", "anchor": "depot.spawn_breach_west", "mob": "infected", "variant": "civilian", "count": 2, "cap": 5, "target": "player", "tag": "depot", "delay_s": 16 },
+        { "action": "play_sound", "sound": "train.door_break", "anchor": "depot.spawn_breach_east", "volume": 3, "delay_s": 24 },
+        { "action": "spawn_wave", "anchor": "depot.spawn_breach_east", "mob": "infected", "variant": "depot_worker", "count": 2, "cap": 5, "target": "player", "tag": "depot", "delay_s": 24 } ] },
+    { "id": "gate_open", "when": { "is": "interact_done", "anchor": "depot.gate_control" },
+      "do": [
+        { "action": "set_prop", "anchor": "depot.gate_control", "mode": "on" },
+        { "action": "clear_blocker", "anchor": "depot.rail_gate" } ] },
+    { "id": "yard_chase", "when": { "all_of": [ { "is": "interact_done", "anchor": "depot.gate_control" }, { "is": "part_state", "part": "0/ignition", "state": "on" } ] },
+      "do": [
+        { "action": "set_door", "part": "1/door_left", "open": true },
+        { "action": "set_door", "part": "2/door_right", "open": true },
+        { "action": "set_door", "part": "3/rear_gate", "open": true },
+        { "action": "spawn_wave", "anchor": "depot.spawn_yard_chase", "mob": "infected", "variant": "depot_worker", "count": 5, "cap": 9, "target": "train", "behaviour": "chase", "tag": "yard", "delay_s": 6 } ] },
+    { "id": "rolling", "when": { "is": "train_past_s", "s": 190 },
+      "do": [
+        { "action": "end_sequence", "id": "depot_breach" },
+        { "action": "despawn", "tag": "depot" },
+        { "action": "set_music", "state": "exploration" },
+        { "action": "play_radio", "sound_id": "radio.ch1_hello", "delay_s": 3 } ] }
+  ],
+
+  "choices": [
+    { "id": "ch1_medbay", "options": [
+      { "id": "detour", "when": { "is": "interact_done", "anchor": "depot.locker_medbay" } },
+      { "id": "straight_out", "when": { "is": "train_past_s", "s": 130 } } ] }
+  ]
+}

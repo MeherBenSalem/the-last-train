@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/cube","textures":{"particle":"lasttrain:block/container_blue_1","down":"lasttrain:block/container_blue_end","up":"lasttrain:block/container_blue_end","north":"lasttrain:block/container_blue_1","south":"lasttrain:block/container_blue_1","west":"lasttrain:block/container_blue_1","east":"lasttrain:block/container_blue_1"}}

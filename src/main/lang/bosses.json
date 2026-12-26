@@ -1,0 +1,7 @@
+{
+  "entity.lasttrain.brute": "The Brute",
+  "entity.lasttrain.colossus": "The Colossus",
+  "lasttrain.boss.phase": "%s is in phase %s.",
+  "lasttrain.boss.gone": "%s is not here.",
+  "lasttrain.boss.no_train": "The Colossus needs a train to chase. Start one first."
+}

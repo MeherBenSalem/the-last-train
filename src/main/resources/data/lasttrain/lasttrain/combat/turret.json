@@ -1,0 +1,8 @@
+{
+  "turn_speed": 9.0, "pitch_speed": 7.0, "pitch_up": 55, "pitch_down": 25,
+  "interval": 2, "damage": 7.5, "headshot": 1.4, "falloff_start": 60, "falloff_end": 140, "far_damage": 0.65, "range": 190,
+  "spread": 0.55, "heat_per_shot": 0.026, "cooling": 0.0075, "resume_heat": 0.3,
+  "capacity": 200, "reload_ticks": 62, "insert_tick": 40, "noise": 72, "knockback": 0.09, "train_damage": 1.5,
+  "recoil_pitch": 0.35, "shake": 0.3, "spin_up": 4,
+  "pivot": [0.0, 5.55, -1.5], "seat_radius": 1.22, "seat_height": 4.73, "eye_height": 1.62, "muzzle_length": 1.85, "muzzle_side": 0.17
+}

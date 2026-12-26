@@ -1,0 +1,42 @@
+{
+ "comment": "Checked 2026-12-25 against each project's own page, its Maven checksum and the licence inside the jar. bundle = our packages may contain the file. Never set it for a mod whose licence does not allow redistribution.",
+ "neoforge": {
+  "version": "21.1.268", "licence": "LGPL-2.1-only",
+  "installer": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
+  "sha512": "7533e60fcef0bfcd0089b82a1adf2ddfeb6a27a39723392441fe6d162a82ac9ac02ec4446790076a9a299fbad90737702bda47f5b87772c7a9a8aeaaae12424d"
+ },
+ "mods": [
+  {
+   "name": "GeckoLib", "version": "4.9.6", "licence": "MIT", "bundle": true, "client": "required", "server": true,
+   "file": "geckolib-neoforge-1.21.1-4.9.6.jar", "size": 639024,
+   "url": "https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/software/bernie/geckolib/geckolib-neoforge-1.21.1/4.9.6/geckolib-neoforge-1.21.1-4.9.6.jar",
+   "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+   "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
+   "curseforge": {"project": 388172, "file": 9939003}
+  },
+  {
+   "name": "Simple Voice Chat", "version": "2.6.28", "licence": "All rights reserved", "bundle": false, "client": "required", "server": true,
+   "file": "voicechat-neoforge-1.21.1-2.6.28.jar", "size": 4936883,
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/1xbK8gcD/voicechat-neoforge-1.21.1-2.6.28.jar",
+   "sha1": "b2c7af178ff79546e4f4eb6aab2883189c4c99be",
+   "sha512": "65d9f51d263928a670d8dda07b0240d4463a57bb40acc9758921f7adbaa3b32c2963d9dd6fabbee13307a887bdba691f0b52761395f31d664fc5680fedc3ef2f",
+   "curseforge": {"project": 416089, "file": 10250673}
+  },
+  {
+   "name": "Sodium", "version": "0.6.13", "licence": "PolyForm Shield 1.0.0", "bundle": false, "client": "optional", "server": false,
+   "file": "sodium-neoforge-0.6.13+mc1.21.1.jar", "size": 1162994,
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Pb3OXVqC/sodium-neoforge-0.6.13%2Bmc1.21.1.jar",
+   "sha1": "38af70fa4dc4b2aaac636e92fdba3bedd5a025e1",
+   "sha512": "ce58f34d05d96c0a109a5cea23c741f6bdb2e6be31fc087c5989274cefca5f10ba0c08c62083cf554a51f2c7667bf46e4164383f675c844e77633aef2659996b",
+   "curseforge": {"project": 394468, "file": 6382651}
+  },
+  {
+   "name": "Iris", "version": "1.8.12", "licence": "LGPL-3.0-only", "bundle": false, "client": "optional", "server": false,
+   "file": "iris-neoforge-1.8.12+mc1.21.1.jar", "size": 2438548,
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/t3ruzodq/iris-neoforge-1.8.12%2Bmc1.21.1.jar",
+   "sha1": "a3e6355915c7d3b2bc392724795113e51d289378",
+   "sha512": "57b8026a3c3c433cf6123d63dc6ce7e11f6d480a72926370db1fc7f2b06059bc16a753ecd7e7af659c19e90b592103196b0e89585ce4f0744a4ca433f59bcf1a",
+   "curseforge": {"project": 455508, "file": 6661598}
+  }
+ ]
+}

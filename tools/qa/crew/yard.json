@@ -1,0 +1,19 @@
+{
+ "course": "yard",
+ "limit_s": 420,
+ "stall_s": 75,
+ "plan": {
+  "yard_lever": [{"who": [3], "steps": [{"do": "use", "id": "yard.lever"}]}],
+  "yard_fuse": [{"who": [2], "steps": [{"do": "carry", "item": "iron_ingot", "from": "yard.crate", "to": "1/fuse_box"}]}],
+  "yard_locker": [{"steps": [{"do": "use", "id": "2/supply_locker"}]}],
+  "yard_depart": [{"who": [1], "steps": [{"do": "use", "id": "0/ignition", "unless": "0/ignition"}, {"do": "drive", "to": 200, "speed": 9}]}],
+  "yard_fight": [{"who": [2, 3, 4], "steps": [{"do": "fight", "radius": 40}]}, {"who": [1], "steps": [{"do": "drive", "to": 310, "stop": true, "speed": 5}]}],
+  "yard_stop": [{"who": [1], "steps": [{"do": "drive", "to": 310, "stop": true, "speed": 9}]}],
+  "yard_far": [{"who": [4], "steps": [{"do": "use", "id": "yard.far"}]}],
+  "yard_aboard": []
+ },
+ "chaos": [
+  {"name": "the driver goes down before departure", "when": {"objective": "yard_locker", "done": true}, "do": {"down": [1]}, "expect": {"standing": [1], "within_s": 40}},
+  {"name": "a player drops out while riding and comes back aboard", "when": {"s": 130}, "do": {"disconnect": [4], "for_s": 3}, "expect": {"aboard": [4], "settle_s": 6, "within_s": 40}}
+ ]
+}

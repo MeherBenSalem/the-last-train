@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/cube","textures":{"particle":"lasttrain:block/corrugated_steel","down":"lasttrain:block/corrugated_steel_end","up":"lasttrain:block/corrugated_steel_end","north":"lasttrain:block/corrugated_steel","south":"lasttrain:block/corrugated_steel","west":"lasttrain:block/corrugated_steel","east":"lasttrain:block/corrugated_steel"}}

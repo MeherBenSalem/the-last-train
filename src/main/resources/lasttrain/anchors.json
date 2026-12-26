@@ -1,0 +1,2942 @@
+{
+ "version": 1,
+ "route": "main",
+ "anchors": {
+  "depot.spawn_room": {
+   "pos": [
+    78.5,
+    68.0,
+    -18.5
+   ],
+   "facing": 0.0,
+   "s": 78.5,
+   "side": 18.5,
+   "dy": 4.0,
+   "journal_zone": false,
+   "track_box": [
+    73.5,
+    83.5,
+    14.5,
+    22.5,
+    4.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     73.5,
+     68.0,
+     -22.5
+    ],
+    "max": [
+     83.5,
+     72.0,
+     -14.5
+    ]
+   }
+  },
+  "depot.train_start": {
+   "pos": [
+    90.5,
+    64.0,
+    -0.5
+   ],
+   "facing": -90.0,
+   "s": 90.5,
+   "side": 0.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.radio_console": {
+   "pos": [
+    82.5,
+    68.0,
+    -14.5
+   ],
+   "facing": 0.0,
+   "s": 82.5,
+   "side": 14.5,
+   "dy": 4.0,
+   "journal_zone": false
+  },
+  "depot.tool_bench": {
+   "pos": [
+    66.5,
+    64.0,
+    10.5
+   ],
+   "facing": 0.0,
+   "s": 66.5,
+   "side": -10.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.battery_shelf": {
+   "pos": [
+    45.5,
+    64.0,
+    17.5
+   ],
+   "facing": 0.0,
+   "s": 45.5,
+   "side": -17.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.fuel_cage": {
+   "pos": [
+    104.5,
+    64.0,
+    15.5
+   ],
+   "facing": 0.0,
+   "s": 104.5,
+   "side": -15.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.locker_medbay": {
+   "pos": [
+    32.5,
+    64.0,
+    -15.5
+   ],
+   "facing": -90.0,
+   "s": 32.5,
+   "side": 15.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.gate_control": {
+   "pos": [
+    108.5,
+    65.0,
+    -9.5
+   ],
+   "facing": -90.0,
+   "s": 108.5,
+   "side": 9.5,
+   "dy": 1.0,
+   "journal_zone": false
+  },
+  "depot.rail_gate": {
+   "pos": [
+    110.0,
+    64.0,
+    0.0
+   ],
+   "facing": -90.0,
+   "s": 110.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    108.5,
+    111.5,
+    -4.5,
+    4.5,
+    0.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     108.5,
+     64.0,
+     -4.5
+    ],
+    "max": [
+     111.5,
+     72.0,
+     4.5
+    ]
+   }
+  },
+  "depot.spawn_breach_west": {
+   "pos": [
+    55.5,
+    64.0,
+    26.5
+   ],
+   "facing": -180.0,
+   "s": 55.5,
+   "side": -26.5,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    49.0,
+    62.0,
+    -30.5,
+    -22.5,
+    0.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     49.0,
+     64.0,
+     22.5
+    ],
+    "max": [
+     62.0,
+     72.0,
+     30.5
+    ]
+   }
+  },
+  "depot.spawn_breach_east": {
+   "pos": [
+    92.5,
+    64.0,
+    -27.5
+   ],
+   "facing": 0.0,
+   "s": 92.5,
+   "side": 27.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.spawn_yard_chase": {
+   "pos": [
+    140.5,
+    65.0,
+    13.5
+   ],
+   "facing": -180.0,
+   "s": 140.5,
+   "side": -13.5,
+   "dy": 1.0,
+   "journal_zone": false
+  },
+  "depot.exit_trigger": {
+   "pos": [
+    312.206,
+    64.046,
+    39.738
+   ],
+   "facing": -57.11,
+   "s": 320.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    315.0,
+    325.0,
+    -6.0,
+    6.0,
+    0.0,
+    10.0
+   ],
+   "box": {
+    "min": [
+     304.8,
+     64.02,
+     31.97
+    ],
+    "max": [
+     319.69,
+     74.09,
+     47.49
+    ]
+   }
+  },
+  "depot.cam_intro_pan": {
+   "pos": [
+    96.5,
+    70.0,
+    -8.5
+   ],
+   "facing": 104.0,
+   "s": 96.5,
+   "side": 8.5,
+   "dy": 6.0,
+   "journal_zone": false
+  },
+  "depot.cam_departure": {
+   "pos": [
+    138.5,
+    68.0,
+    -12.5
+   ],
+   "facing": 67.0,
+   "s": 138.5,
+   "side": 12.5,
+   "dy": 4.0,
+   "journal_zone": false
+  },
+  "city.entry_cp": {
+   "pos": [
+    378.988,
+    65.088,
+    83.773
+   ],
+   "facing": -56.58,
+   "s": 400.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "city.rooftop_watchers_a": {
+   "pos": [
+    537.775,
+    84.0,
+    162.12
+   ],
+   "facing": 20.7,
+   "s": 580.0,
+   "side": 18.0,
+   "dy": 16.376,
+   "journal_zone": false,
+   "track_box": [
+    565.0,
+    595.0,
+    12.0,
+    24.0,
+    16.376,
+    20.376
+   ],
+   "box": {
+    "min": [
+     522.78,
+     83.76,
+     151.41
+    ],
+    "max": [
+     552.23,
+     88.24,
+     172.13
+    ]
+   }
+  },
+  "city.rooftop_watchers_b": {
+   "pos": [
+    611.656,
+    84.999,
+    209.863
+   ],
+   "facing": 175.2,
+   "s": 660.0,
+   "side": -20.0,
+   "dy": 16.112,
+   "journal_zone": false,
+   "track_box": [
+    645.0,
+    675.0,
+    -26.0,
+    -14.0,
+    16.112,
+    20.112
+   ],
+   "box": {
+    "min": [
+     595.01,
+     84.76,
+     201.87
+    ],
+    "max": [
+     629.18,
+     89.24,
+     216.56
+    ]
+   }
+  },
+  "city.debris_drop_zone": {
+   "pos": [
+    584.626,
+    86.493,
+    197.272
+   ],
+   "facing": -176.83,
+   "s": 635.0,
+   "side": -7.0,
+   "dy": 18.0,
+   "journal_zone": true,
+   "track_box": [
+    627.0,
+    643.0,
+    -12.0,
+    -2.0,
+    18.0,
+    38.0
+   ],
+   "box": {
+    "min": [
+     575.84,
+     86.37,
+     191.65
+    ],
+    "max": [
+     592.99,
+     106.62,
+     202.55
+    ]
+   }
+  },
+  "city.explosion_building": {
+   "pos": [
+    638.614,
+    81.519,
+    148.837
+   ],
+   "facing": -17.51,
+   "s": 700.0,
+   "side": 35.0,
+   "dy": 12.0,
+   "journal_zone": false
+  },
+  "city.yard_stop": {
+   "pos": [
+    757.058,
+    69.993,
+    129.986
+   ],
+   "facing": -117.06,
+   "s": 820.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "city.switch_blocker": {
+   "pos": [
+    774.869,
+    69.993,
+    120.889
+   ],
+   "facing": -117.06,
+   "s": 840.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    837.0,
+    843.0,
+    -4.5,
+    4.5,
+    0.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     770.15,
+     69.99,
+     115.52
+    ],
+    "max": [
+     779.59,
+     77.99,
+     126.26
+    ]
+   }
+  },
+  "city.maint_entrance": {
+   "pos": [
+    775.502,
+    70.0,
+    139.497
+   ],
+   "facing": -90.0,
+   "s": 832.1,
+   "side": -16.86,
+   "dy": 0.007,
+   "journal_zone": false
+  },
+  "city.breaker_panel": {
+   "pos": [
+    793.501,
+    65.0,
+    149.494
+   ],
+   "facing": 0.0,
+   "s": 843.58,
+   "side": -33.95,
+   "dy": -4.993,
+   "journal_zone": false
+  },
+  "city.power_choice_console": {
+   "pos": [
+    789.001,
+    65.0,
+    149.502
+   ],
+   "facing": 0.0,
+   "s": 839.57,
+   "side": -31.91,
+   "dy": -4.993,
+   "journal_zone": false
+  },
+  "city.crane_salvage_cache": {
+   "pos": [
+    810.497,
+    70.0,
+    131.505
+   ],
+   "facing": 0.0,
+   "s": 866.9,
+   "side": -25.66,
+   "dy": 0.007,
+   "journal_zone": false
+  },
+  "city.yard_supplies": {
+   "pos": [
+    745.327,
+    70.0,
+    118.012
+   ],
+   "facing": 152.9,
+   "s": 815.0,
+   "side": 16.0,
+   "dy": 0.007,
+   "journal_zone": false
+  },
+  "city.signal_tower_lever": {
+   "pos": [
+    771.498,
+    78.0,
+    96.503
+   ],
+   "facing": 0.0,
+   "s": 848.09,
+   "side": 23.25,
+   "dy": 8.007,
+   "journal_zone": false
+  },
+  "city.spawn_alley_right": {
+   "pos": [
+    764.528,
+    70.0,
+    166.594
+   ],
+   "facing": 152.9,
+   "s": 810.0,
+   "side": -36.0,
+   "dy": 0.007,
+   "journal_zone": false
+  },
+  "city.spawn_plaza_left": {
+   "pos": [
+    724.691,
+    70.0,
+    110.586
+   ],
+   "facing": -27.1,
+   "s": 800.0,
+   "side": 32.0,
+   "dy": 0.007,
+   "journal_zone": false
+  },
+  "city.spawn_boulevard_chase": {
+   "pos": [
+    887.884,
+    70.0,
+    83.337
+   ],
+   "facing": 160.8,
+   "s": 960.0,
+   "side": -16.0,
+   "dy": 0.382,
+   "journal_zone": false
+  },
+  "city.exit_trigger": {
+   "pos": [
+    1082.713,
+    67.035,
+    96.71
+   ],
+   "facing": -55.13,
+   "s": 1170.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    1165.0,
+    1175.0,
+    -6.0,
+    6.0,
+    0.0,
+    10.0
+   ],
+   "box": {
+    "min": [
+     1075.24,
+     67.01,
+     88.91
+    ],
+    "max": [
+     1090.27,
+     77.07,
+     104.48
+    ]
+   }
+  },
+  "city.cam_viaduct": {
+   "pos": [
+    590.616,
+    79.999,
+    168.499
+   ],
+   "facing": -18.4,
+   "s": 640.0,
+   "side": 22.0,
+   "dy": 11.428,
+   "journal_zone": false
+  },
+  "city.cam_yard_defense": {
+   "pos": [
+    734.602,
+    78.993,
+    118.998
+   ],
+   "facing": -27.06,
+   "s": 805.0,
+   "side": 20.0,
+   "dy": 9.0,
+   "journal_zone": false
+  },
+  "forest.entry_cp": {
+   "pos": [
+    1139.757,
+    66.994,
+    137.28
+   ],
+   "facing": -54.55,
+   "s": 1240.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "forest.stalker_glimpse_a": {
+   "pos": [
+    1263.41,
+    66.091,
+    196.327
+   ],
+   "facing": 18.73,
+   "s": 1380.0,
+   "side": 14.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "forest.stalker_glimpse_b": {
+   "pos": [
+    1420.617,
+    64.027,
+    221.778
+   ],
+   "facing": 160.53,
+   "s": 1540.0,
+   "side": -14.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "forest.fuel_station_stop": {
+   "pos": [
+    1563.816,
+    62.995,
+    107.673
+   ],
+   "facing": -128.56,
+   "s": 1720.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "forest.fuel_can_forecourt": {
+   "pos": [
+    1584.497,
+    63.0,
+    125.499
+   ],
+   "facing": -90.0,
+   "s": 1725.06,
+   "side": -26.83,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "forest.fuel_can_shed": {
+   "pos": [
+    1620.5,
+    63.0,
+    114.499
+   ],
+   "facing": -90.0,
+   "s": 1760.07,
+   "side": -40.67,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "forest.fuel_can_cabin": {
+   "pos": [
+    1525.502,
+    63.0,
+    100.501
+   ],
+   "facing": -180.0,
+   "s": 1694.51,
+   "side": 29.49,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "forest.tanker_pump": {
+   "pos": [
+    1570.504,
+    63.0,
+    64.502
+   ],
+   "facing": -90.0,
+   "s": 1752.14,
+   "side": 29.59,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "forest.reserve_fuel_box": {
+   "pos": [
+    1563.503,
+    63.0,
+    123.499
+   ],
+   "facing": 90.0,
+   "s": 1709.89,
+   "side": -12.18,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "forest.stalker_prowl_zone": {
+   "pos": [
+    1567.726,
+    62.995,
+    104.556
+   ],
+   "facing": -128.56,
+   "s": 1725.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    1660.0,
+    1790.0,
+    -55.0,
+    55.0,
+    0.0,
+    14.0
+   ],
+   "box": {
+    "min": [
+     1482.62,
+     62.99,
+     21.03
+    ],
+    "max": [
+     1652.84,
+     76.99,
+     188.08
+    ]
+   }
+  },
+  "forest.stalker_spawn_north": {
+   "pos": [
+    1574.499,
+    63.0,
+    44.501
+   ],
+   "facing": 0.0,
+   "s": 1767.73,
+   "side": 42.74,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "forest.stalker_spawn_south": {
+   "pos": [
+    1560.497,
+    64.0,
+    166.497
+   ],
+   "facing": -180.0,
+   "s": 1680.74,
+   "side": -43.93,
+   "dy": 1.005,
+   "journal_zone": false
+  },
+  "forest.spawn_woods_ambush": {
+   "pos": [
+    1551.496,
+    65.0,
+    54.499
+   ],
+   "facing": -30.0,
+   "s": 1743.51,
+   "side": 49.26,
+   "dy": 2.005,
+   "journal_zone": false
+  },
+  "forest.exit_trigger": {
+   "pos": [
+    1925.048,
+    67.996,
+    9.099
+   ],
+   "facing": -66.52,
+   "s": 2120.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    2115.0,
+    2125.0,
+    -6.0,
+    6.0,
+    0.0,
+    10.0
+   ],
+   "box": {
+    "min": [
+     1918.13,
+     67.92,
+     1.6
+    ],
+    "max": [
+     1932.05,
+     78.07,
+     16.6
+    ]
+   }
+  },
+  "forest.cam_headlights": {
+   "pos": [
+    1289.053,
+    68.704,
+    211.542
+   ],
+   "facing": 11.57,
+   "s": 1410.0,
+   "side": 6.0,
+   "dy": 3.0,
+   "journal_zone": false
+  },
+  "forest.cam_station_fog": {
+   "pos": [
+    1591.5,
+    73.0,
+    112.499
+   ],
+   "facing": 115.0,
+   "s": 1738.64,
+   "side": -21.03,
+   "dy": 10.005,
+   "journal_zone": false
+  },
+  "military.entry_cp": {
+   "pos": [
+    1989.027,
+    69.005,
+    37.483
+   ],
+   "facing": -66.05,
+   "s": 2190.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "military.checkpoint_stop": {
+   "pos": [
+    2180.947,
+    70.006,
+    122.712
+   ],
+   "facing": -66.05,
+   "s": 2400.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "military.blast_gate": {
+   "pos": [
+    2199.225,
+    70.006,
+    130.83
+   ],
+   "facing": -66.05,
+   "s": 2420.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    2418.0,
+    2422.0,
+    -4.5,
+    4.5,
+    0.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     2195.57,
+     70.01,
+     125.91
+    ],
+    "max": [
+     2202.88,
+     78.01,
+     135.75
+    ]
+   }
+  },
+  "military.gate_override": {
+   "pos": [
+    2193.495,
+    72.0,
+    113.503
+   ],
+   "facing": 0.0,
+   "s": 2407.73,
+   "side": 13.51,
+   "dy": 1.994,
+   "journal_zone": false
+  },
+  "military.armory_rack": {
+   "pos": [
+    2163.498,
+    70.0,
+    80.497
+   ],
+   "facing": -180.0,
+   "s": 2366.92,
+   "side": 31.5,
+   "dy": -0.006,
+   "journal_zone": false
+  },
+  "military.lab_entrance": {
+   "pos": [
+    2163.5,
+    70.0,
+    136.498
+   ],
+   "facing": 0.0,
+   "s": 2389.65,
+   "side": -19.68,
+   "dy": -0.006,
+   "journal_zone": false
+  },
+  "military.generator_switch": {
+   "pos": [
+    2172.499,
+    62.0,
+    164.5
+   ],
+   "facing": 0.0,
+   "s": 2409.24,
+   "side": -41.62,
+   "dy": -8.006,
+   "journal_zone": false
+  },
+  "military.brute_containment": {
+   "pos": [
+    2146.502,
+    62.0,
+    179.5
+   ],
+   "facing": -180.0,
+   "s": 2391.57,
+   "side": -65.88,
+   "dy": -8.006,
+   "journal_zone": false
+  },
+  "military.brute_arena": {
+   "pos": [
+    2162.879,
+    61.006,
+    138.76
+   ],
+   "facing": -156.06,
+   "s": 2390.0,
+   "side": -22.0,
+   "dy": -9.0,
+   "journal_zone": true,
+   "track_box": [
+    2335.0,
+    2445.0,
+    -81.0,
+    37.0,
+    -9.0,
+    13.0
+   ],
+   "box": {
+    "min": [
+     2088.67,
+     61.01,
+     62.52
+    ],
+    "max": [
+     2237.09,
+     83.01,
+     215.0
+    ]
+   }
+  },
+  "military.supply_bunker": {
+   "pos": [
+    2133.501,
+    70.0,
+    137.498
+   ],
+   "facing": 0.0,
+   "s": 2362.64,
+   "side": -32.77,
+   "dy": -0.006,
+   "journal_zone": false
+  },
+  "military.lab_vault": {
+   "pos": [
+    2176.498,
+    62.0,
+    175.5
+   ],
+   "facing": -90.0,
+   "s": 2417.36,
+   "side": -50.05,
+   "dy": -8.006,
+   "journal_zone": false
+  },
+  "military.upgrade_gantry": {
+   "pos": [
+    2152.615,
+    74.006,
+    110.13
+   ],
+   "facing": -66.05,
+   "s": 2369.0,
+   "side": 0.0,
+   "dy": 4.0,
+   "journal_zone": false,
+   "track_box": [
+    2333.0,
+    2405.0,
+    -6.0,
+    6.0,
+    0.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     2117.28,
+     70.01,
+     90.04
+    ],
+    "max": [
+     2187.95,
+     78.01,
+     130.23
+    ]
+   }
+  },
+  "military.spawn_lab_infected": {
+   "pos": [
+    2124.498,
+    62.0,
+    145.503
+   ],
+   "facing": -90.0,
+   "s": 2357.66,
+   "side": -43.74,
+   "dy": -8.006,
+   "journal_zone": false
+  },
+  "military.exit_trigger": {
+   "pos": [
+    2558.201,
+    73.861,
+    149.359
+   ],
+   "facing": -122.89,
+   "s": 2800.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    2795.0,
+    2805.0,
+    -6.0,
+    6.0,
+    0.0,
+    10.0
+   ],
+   "box": {
+    "min": [
+     2550.79,
+     73.8,
+     141.61
+    ],
+    "max": [
+     2565.68,
+     83.88,
+     157.13
+    ]
+   }
+  },
+  "military.cam_brute_breach": {
+   "pos": [
+    2146.498,
+    63.4,
+    161.499
+   ],
+   "facing": 0.0,
+   "s": 2384.26,
+   "side": -49.43,
+   "dy": -6.606,
+   "journal_zone": false
+  },
+  "military.cam_upgrade_montage": {
+   "pos": [
+    2135.956,
+    77.506,
+    83.584
+   ],
+   "facing": 23.95,
+   "s": 2343.0,
+   "side": 17.5,
+   "dy": 7.5,
+   "journal_zone": false
+  },
+  "valley.entry_cp": {
+   "pos": [
+    2625.014,
+    71.611,
+    105.418
+   ],
+   "facing": -123.35,
+   "s": 2880.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "valley.toxic_fog_zone": {
+   "pos": [
+    2963.606,
+    73.463,
+    24.939
+   ],
+   "facing": -63.66,
+   "s": 3250.0,
+   "side": 0.0,
+   "dy": 10.0,
+   "journal_zone": false,
+   "track_box": [
+    2950.0,
+    3550.0,
+    -60.0,
+    60.0,
+    -10.0,
+    30.0
+   ],
+   "box": {
+    "min": [
+     2650.48,
+     52.18,
+     -59.94
+    ],
+    "max": [
+     3256.24,
+     99.51,
+     185.09
+    ]
+   }
+  },
+  "valley.gantry_spawn_a": {
+   "pos": [
+    2939.248,
+    74.0,
+    3.898
+   ],
+   "facing": 19.18,
+   "s": 3220.0,
+   "side": 10.0,
+   "dy": 9.991,
+   "journal_zone": false
+  },
+  "valley.gantry_spawn_b": {
+   "pos": [
+    3142.969,
+    79.0,
+    134.675
+   ],
+   "facing": -175.96,
+   "s": 3460.0,
+   "side": -10.0,
+   "dy": 12.666,
+   "journal_zone": false
+  },
+  "valley.smelter_stop": {
+   "pos": [
+    3326.155,
+    69.995,
+    53.265
+   ],
+   "facing": -120.96,
+   "s": 3660.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "valley.rockslide_blocker": {
+   "pos": [
+    3343.305,
+    69.995,
+    42.976
+   ],
+   "facing": -120.96,
+   "s": 3680.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": true,
+   "track_box": [
+    3676.0,
+    3684.0,
+    -4.5,
+    4.5,
+    0.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     3337.56,
+     70.0,
+     37.06
+    ],
+    "max": [
+     3349.05,
+     78.0,
+     48.89
+    ]
+   }
+  },
+  "valley.crane_winch_panel": {
+   "pos": [
+    3327.503,
+    75.0,
+    30.497
+   ],
+   "facing": -90.0,
+   "s": 3672.87,
+   "side": 18.83,
+   "dy": 5.005,
+   "journal_zone": false
+  },
+  "valley.rockslide_charge": {
+   "pos": [
+    3341.795,
+    70.0,
+    50.179
+   ],
+   "facing": 149.0,
+   "s": 3675.0,
+   "side": -5.4,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "valley.smelter_supplies": {
+   "pos": [
+    3317.497,
+    70.0,
+    72.5
+   ],
+   "facing": 0.0,
+   "s": 3642.68,
+   "side": -12.04,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "valley.horde_lane_left": {
+   "pos": [
+    3509.934,
+    71.216,
+    -58.16
+   ],
+   "facing": -11.26,
+   "s": 3870.0,
+   "side": 21.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    3620.0,
+    4120.0,
+    14.0,
+    28.0,
+    0.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     3277.45,
+     70.0,
+     -71.72
+    ],
+    "max": [
+     3768.44,
+     81.95,
+     61.84
+    ]
+   }
+  },
+  "valley.horde_lane_right": {
+   "pos": [
+    3518.137,
+    71.216,
+    -16.969
+   ],
+   "facing": 168.74,
+   "s": 3870.0,
+   "side": -21.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    3620.0,
+    4120.0,
+    -28.0,
+    -14.0,
+    0.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     3299.06,
+     70.0,
+     -29.72
+    ],
+    "max": [
+     3745.51,
+     81.95,
+     97.85
+    ]
+   }
+  },
+  "valley.rockfall_zone": {
+   "pos": [
+    3623.454,
+    84.437,
+    -40.268
+   ],
+   "facing": -81.57,
+   "s": 3980.0,
+   "side": 0.0,
+   "dy": 12.0,
+   "journal_zone": true,
+   "track_box": [
+    3920.0,
+    4040.0,
+    -12.0,
+    12.0,
+    0.0,
+    24.0
+   ],
+   "box": {
+    "min": [
+     3563.15,
+     71.77,
+     -55.7
+    ],
+    "max": [
+     3685.57,
+     97.1,
+     -14.64
+    ]
+   }
+  },
+  "valley.bridge_zone": {
+   "pos": [
+    3861.574,
+    69.591,
+    81.128
+   ],
+   "facing": -56.5,
+   "s": 4250,
+   "side": 0,
+   "dy": -4.4,
+   "journal_zone": true,
+   "track_box": [
+    4140.0,
+    4360.0,
+    -6.6,
+    6.6,
+    -4.4,
+    1.5999999999999996
+   ],
+   "box": {
+    "min": [
+     3766.2,
+     69.59,
+     14.92
+    ],
+    "max": [
+     3956.95,
+     75.59,
+     147.34
+    ]
+   }
+  },
+  "valley.bridge_trigger": {
+   "pos": [
+    3761.502,
+    73.986,
+    14.904
+   ],
+   "facing": -56.51,
+   "s": 4130.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    4126.0,
+    4134.0,
+    -6.0,
+    6.0,
+    0.0,
+    10.0
+   ],
+   "box": {
+    "min": [
+     3754.86,
+     73.98,
+     7.69
+    ],
+    "max": [
+     3768.15,
+     83.99,
+     22.12
+    ]
+   }
+  },
+  "valley.exit_trigger": {
+   "pos": [
+    4028.361,
+    73.991,
+    191.5
+   ],
+   "facing": -56.5,
+   "s": 4450.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    4445.0,
+    4455.0,
+    -6.0,
+    6.0,
+    0.0,
+    10.0
+   ],
+   "box": {
+    "min": [
+     4020.88,
+     73.99,
+     183.74
+    ],
+    "max": [
+     4035.84,
+     83.99,
+     199.26
+    ]
+   }
+  },
+  "valley.cam_horde_chase": {
+   "pos": [
+    3605.115,
+    78.0,
+    -60.516
+   ],
+   "facing": 4.85,
+   "s": 3960.0,
+   "side": 18.0,
+   "dy": 5.785,
+   "journal_zone": false
+  },
+  "valley.cam_bridge_collapse": {
+   "pos": [
+    3874.194,
+    78.0,
+    121.856
+   ],
+   "facing": 148.8,
+   "s": 4283.0,
+   "side": -27.0,
+   "dy": 4.009,
+   "journal_zone": false
+  },
+  "evac.terminal_stop": {
+   "pos": [
+    4111.755,
+    73.991,
+    246.686
+   ],
+   "facing": -56.51,
+   "s": 4550.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "evac.departure_gate": {
+   "pos": [
+    4140.943,
+    73.99,
+    266.002
+   ],
+   "facing": -56.51,
+   "s": 4585.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    4582.5,
+    4587.5,
+    -4.5,
+    4.5,
+    0.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     4136.37,
+     73.99,
+     260.87
+    ],
+    "max": [
+     4145.51,
+     81.99,
+     271.13
+    ]
+   }
+  },
+  "evac.wrecked_heli_radio": {
+   "pos": [
+    4112.93,
+    74.0,
+    233.314
+   ],
+   "facing": -146.5,
+   "s": 4543.6,
+   "side": 11.8,
+   "dy": 0.009,
+   "journal_zone": false
+  },
+  "evac.switch_console": {
+   "pos": [
+    4146.669,
+    80.0,
+    237.414
+   ],
+   "facing": -146.5,
+   "s": 4574.0,
+   "side": 27.0,
+   "dy": 6.009,
+   "journal_zone": false
+  },
+  "evac.power_substation": {
+   "pos": [
+    4081.495,
+    67.0,
+    266.497
+   ],
+   "facing": 0.0,
+   "s": 4535.7,
+   "side": -33.22,
+   "dy": -6.991,
+   "journal_zone": false
+  },
+  "evac.blastdoor_booth": {
+   "pos": [
+    4126.268,
+    76.0,
+    273.318
+   ],
+   "facing": -146.5,
+   "s": 4576.8,
+   "side": -14.2,
+   "dy": 2.009,
+   "journal_zone": false
+  },
+  "evac.emergency_cache": {
+   "pos": [
+    4101.503,
+    74.0,
+    205.499
+   ],
+   "facing": -180.0,
+   "s": 4518.72,
+   "side": 28.69,
+   "dy": 0.009,
+   "journal_zone": false
+  },
+  "evac.tremor_debris_zone": {
+   "pos": [
+    4068.439,
+    74.0,
+    232.411
+   ],
+   "facing": -146.5,
+   "s": 4506.0,
+   "side": -12.0,
+   "dy": 0.009,
+   "journal_zone": true,
+   "track_box": [
+    4446.0,
+    4566.0,
+    -58.0,
+    34.0,
+    0.009,
+    26.009
+   ],
+   "box": {
+    "min": [
+     3993.02,
+     74.0,
+     160.94
+    ],
+    "max": [
+     4143.86,
+     100.0,
+     303.88
+    ]
+   }
+  },
+  "evac.spawn_concourse_left": {
+   "pos": [
+    4141.592,
+    74.0,
+    212.47
+   ],
+   "facing": 33.5,
+   "s": 4556.0,
+   "side": 45.0,
+   "dy": 0.009,
+   "journal_zone": false
+  },
+  "evac.spawn_concourse_right": {
+   "pos": [
+    4061.499,
+    69.0,
+    263.505
+   ],
+   "facing": 90.0,
+   "s": 4517.37,
+   "side": -41.76,
+   "dy": -4.991,
+   "journal_zone": false
+  },
+  "evac.colossus_reveal": {
+   "pos": [
+    4031.495,
+    71.0,
+    231.503
+   ],
+   "facing": -90.0,
+   "s": 4474.69,
+   "side": -31.63,
+   "dy": -2.991,
+   "journal_zone": false
+  },
+  "evac.exit_trigger": {
+   "pos": [
+    4153.452,
+    73.957,
+    274.279
+   ],
+   "facing": -56.51,
+   "s": 4600.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    4595.0,
+    4605.0,
+    -6.0,
+    6.0,
+    0.0,
+    10.0
+   ],
+   "box": {
+    "min": [
+     4145.97,
+     73.93,
+     266.52
+    ],
+    "max": [
+     4160.93,
+     83.98,
+     282.04
+    ]
+   }
+  },
+  "evac.cam_devastation": {
+   "pos": [
+    4134.21,
+    83.6,
+    243.559
+   ],
+   "facing": 110.3,
+   "s": 4567.0,
+   "side": 15.0,
+   "dy": 9.609,
+   "journal_zone": false
+  },
+  "evac.cam_colossus_rise": {
+   "pos": [
+    4071.935,
+    75.6,
+    232.566
+   ],
+   "facing": 92.2,
+   "s": 4509.0,
+   "side": -10.2,
+   "dy": 1.609,
+   "journal_zone": false
+  },
+  "canyon.start_cp": {
+   "pos": [
+    4170.13,
+    73.791,
+    285.316
+   ],
+   "facing": -56.51,
+   "s": 4620.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "canyon.colossus_spawn": {
+   "pos": [
+    4112.123,
+    73.991,
+    273.311
+   ],
+   "facing": -146.51,
+   "s": 4565.0,
+   "side": -22.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "canyon.colossus_lane_right": {
+   "pos": [
+    4740.805,
+    73.06,
+    320.294
+   ],
+   "facing": 164.33,
+   "s": 5230.0,
+   "side": -24.0,
+   "dy": 8.0,
+   "journal_zone": true,
+   "track_box": [
+    4620.0,
+    5840.0,
+    -36.0,
+    -12.0,
+    -4.0,
+    20.0
+   ],
+   "box": {
+    "min": [
+     4150.26,
+     58.09,
+     295.32
+    ],
+    "max": [
+     5299.02,
+     93.79,
+     494.25
+    ]
+   }
+  },
+  "canyon.colossus_lane_left": {
+   "pos": [
+    4852.26,
+    71.749,
+    267.569
+   ],
+   "facing": 9.68,
+   "s": 5345.0,
+   "side": 24.0,
+   "dy": 8.0,
+   "journal_zone": true,
+   "track_box": [
+    4850.0,
+    5840.0,
+    12.0,
+    36.0,
+    -4.0,
+    20.0
+   ],
+   "box": {
+    "min": [
+     4377.03,
+     58.09,
+     251.55
+    ],
+    "max": [
+     5299.03,
+     90.65,
+     446.25
+    ]
+   }
+  },
+  "canyon.phase2_trigger": {
+   "pos": [
+    4661.783,
+    65.986,
+    330.164
+   ],
+   "facing": -122.47,
+   "s": 5150.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    5145.0,
+    5155.0,
+    -6.0,
+    6.0,
+    0.0,
+    10.0
+   ],
+   "box": {
+    "min": [
+     4654.35,
+     65.92,
+     322.4
+    ],
+    "max": [
+     4669.19,
+     76.06,
+     337.92
+    ]
+   }
+  },
+  "canyon.phase3_trigger": {
+   "pos": [
+    4969.638,
+    62.21,
+    346.69
+   ],
+   "facing": -50.58,
+   "s": 5480.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    5475.0,
+    5485.0,
+    -6.0,
+    6.0,
+    0.0,
+    10.0
+   ],
+   "box": {
+    "min": [
+     4962.02,
+     62.15,
+     338.84
+    ],
+    "max": [
+     4977.37,
+     72.27,
+     354.46
+    ]
+   }
+  },
+  "canyon.viaduct_collapse_zone": {
+   "pos": [
+    5116.075,
+    77.422,
+    439.636
+   ],
+   "facing": -71.33,
+   "s": 5655.0,
+   "side": 0.0,
+   "dy": 12.0,
+   "journal_zone": true,
+   "track_box": [
+    5550.0,
+    5760.0,
+    -18.0,
+    18.0,
+    0.0,
+    24.0
+   ],
+   "box": {
+    "min": [
+     5012.54,
+     63.09,
+     377.23
+    ],
+    "max": [
+     5219.54,
+     91.74,
+     476.05
+    ]
+   }
+  },
+  "tunnel.entry_cp": {
+   "pos": [
+    5304.025,
+    67.987,
+    458.247
+   ],
+   "facing": -89.99,
+   "s": 5845.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "tunnel.mouth_trigger": {
+   "pos": [
+    5309.025,
+    68.006,
+    458.247
+   ],
+   "facing": -90.0,
+   "s": 5850.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    5845.0,
+    5855.0,
+    -6.0,
+    6.0,
+    0.0,
+    10.0
+   ],
+   "box": {
+    "min": [
+     5304.02,
+     67.99,
+     452.25
+    ],
+    "max": [
+     5314.03,
+     78.03,
+     464.25
+    ]
+   }
+  },
+  "tunnel.collapse_zone": {
+   "pos": [
+    5519.016,
+    79.927,
+    458.262
+   ],
+   "facing": -90.0,
+   "s": 6060.0,
+   "side": 0.0,
+   "dy": 10.0,
+   "journal_zone": true,
+   "track_box": [
+    5860.0,
+    6260.0,
+    -8.0,
+    8.0,
+    6.0,
+    14.0
+   ],
+   "box": {
+    "min": [
+     5319.02,
+     74.07,
+     450.25
+    ],
+    "max": [
+     5719.01,
+     85.79,
+     466.28
+    ]
+   }
+  },
+  "tunnel.blast_door": {
+   "pos": [
+    5579.014,
+    70.486,
+    458.267
+   ],
+   "facing": -89.99,
+   "s": 6120.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    6117.5,
+    6122.5,
+    -4.5,
+    4.5,
+    0.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     5576.51,
+     70.46,
+     453.77
+    ],
+    "max": [
+     5581.51,
+     78.51,
+     462.77
+    ]
+   }
+  },
+  "tunnel.exit_portal": {
+   "pos": [
+    5739.007,
+    71.942,
+    458.279
+   ],
+   "facing": -90.0,
+   "s": 6280.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false,
+   "track_box": [
+    6275.0,
+    6285.0,
+    -6.0,
+    6.0,
+    0.0,
+    10.0
+   ],
+   "box": {
+    "min": [
+     5734.01,
+     71.91,
+     452.28
+    ],
+    "max": [
+     5744.01,
+     81.96,
+     464.28
+    ]
+   }
+  },
+  "sunrise.final_stop": {
+   "pos": [
+    5929.007,
+    71.973,
+    458.293
+   ],
+   "facing": -90.0,
+   "s": 6470.0,
+   "side": 0.0,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "sunrise.overlook_view": {
+   "pos": [
+    5957.007,
+    72.0,
+    446.295
+   ],
+   "facing": -90.0,
+   "s": 6498.0,
+   "side": 12.0,
+   "dy": 0.027,
+   "journal_zone": false
+  },
+  "canyon.cam_colossus_chase": {
+   "pos": [
+    4444.634,
+    79.7,
+    364.073
+   ],
+   "facing": 14.8,
+   "s": 4920.0,
+   "side": 29.4,
+   "dy": 10.141,
+   "journal_zone": false
+  },
+  "tunnel.cam_blast_door": {
+   "pos": [
+    5594.014,
+    74.0,
+    451.868
+   ],
+   "facing": 70.0,
+   "s": 6135.0,
+   "side": 6.4,
+   "dy": 3.375,
+   "journal_zone": false
+  },
+  "sunrise.cam_ending": {
+   "pos": [
+    5915.009,
+    80.0,
+    436.292
+   ],
+   "facing": -82.0,
+   "s": 6456.0,
+   "side": 22.0,
+   "dy": 8.027,
+   "journal_zone": false
+  },
+  "depot.chock_front": {
+   "pos": [
+    86.5,
+    64.0,
+    4.5
+   ],
+   "facing": 0.0,
+   "s": 86.5,
+   "side": -4.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.chock_rear": {
+   "pos": [
+    28.5,
+    64.0,
+    -4.5
+   ],
+   "facing": -180.0,
+   "s": 28.5,
+   "side": 4.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.gate_lockbar": {
+   "pos": [
+    107.5,
+    64.0,
+    8.5
+   ],
+   "facing": -90.0,
+   "s": 107.5,
+   "side": -8.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.parts_store": {
+   "pos": [
+    30.5,
+    69.0,
+    15.5
+   ],
+   "facing": -180.0,
+   "s": 30.5,
+   "side": -15.5,
+   "dy": 5.0,
+   "journal_zone": false
+  },
+  "depot.battery_charger": {
+   "pos": [
+    49.5,
+    64.0,
+    16.5
+   ],
+   "facing": 0.0,
+   "s": 49.5,
+   "side": -16.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.breach_brace": {
+   "pos": [
+    56.5,
+    64.0,
+    17.5
+   ],
+   "facing": 0.0,
+   "s": 56.5,
+   "side": -17.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.generator": {
+   "pos": [
+    94.5,
+    64.0,
+    25.5
+   ],
+   "facing": -90.0,
+   "s": 94.5,
+   "side": -25.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "depot.wagon_shop": {
+   "pos": [
+    61.5,
+    64.0,
+    -33.5
+   ],
+   "facing": 0.0,
+   "s": 61.5,
+   "side": 33.5,
+   "dy": 0.0,
+   "journal_zone": false
+  },
+  "city.points_crank": {
+   "pos": [
+    769.305,
+    70.0,
+    118.79
+   ],
+   "facing": 152.9,
+   "s": 836.0,
+   "side": 4.4,
+   "dy": 0.007,
+   "journal_zone": false
+  },
+  "city.relay_fusebox": {
+   "pos": [
+    709.499,
+    70.0,
+    130.506
+   ],
+   "facing": -180.0,
+   "s": 777.41,
+   "side": 21.17,
+   "dy": 0.007,
+   "journal_zone": false
+  },
+  "city.crane_controls": {
+   "pos": [
+    796.5,
+    70.0,
+    126.504
+   ],
+   "facing": -180.0,
+   "s": 856.71,
+   "side": -14.84,
+   "dy": 0.007,
+   "journal_zone": false
+  },
+  "city.pharmacy": {
+   "pos": [
+    733.502,
+    70.0,
+    179.5
+   ],
+   "facing": -90.0,
+   "s": 776.5,
+   "side": -33.38,
+   "dy": 0.007,
+   "journal_zone": false
+  },
+  "city.flat": {
+   "pos": [
+    723.504,
+    74.0,
+    90.497
+   ],
+   "facing": -90.0,
+   "s": 808.08,
+   "side": 50.43,
+   "dy": 4.007,
+   "journal_zone": false
+  },
+  "city.police_van": {
+   "pos": [
+    790.319,
+    70.0,
+    97.277
+   ],
+   "facing": 152.9,
+   "s": 864.5,
+   "side": 14.0,
+   "dy": 0.007,
+   "journal_zone": false
+  },
+  "city.spawn_crane_street": {
+   "pos": [
+    829.519,
+    70.0,
+    131.154
+   ],
+   "facing": 152.9,
+   "s": 884.0,
+   "side": -34.0,
+   "dy": 0.007,
+   "journal_zone": false
+  },
+  "forest.derailer": {
+   "pos": [
+    1564.609,
+    63.0,
+    100.647
+   ],
+   "facing": 141.4,
+   "s": 1725.0,
+   "side": 5.0,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "forest.station_pump": {
+   "pos": [
+    1576.501,
+    63.0,
+    121.501
+   ],
+   "facing": -90.0,
+   "s": 1721.3,
+   "side": -18.72,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "forest.shop_roof": {
+   "pos": [
+    1597.499,
+    69.0,
+    128.498
+   ],
+   "facing": -90.0,
+   "s": 1733.36,
+   "side": -37.28,
+   "dy": 6.005,
+   "journal_zone": false
+  },
+  "forest.ranger_radio": {
+   "pos": [
+    1520.5,
+    63.0,
+    93.504
+   ],
+   "facing": 90.0,
+   "s": 1694.96,
+   "side": 38.08,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "forest.lookout_lamp": {
+   "pos": [
+    1514.502,
+    76.0,
+    87.504
+   ],
+   "facing": 0.0,
+   "s": 1694.01,
+   "side": 46.51,
+   "dy": 13.005,
+   "journal_zone": false
+  },
+  "forest.garage_locker": {
+   "pos": [
+    1547.497,
+    63.0,
+    151.501
+   ],
+   "facing": 0.0,
+   "s": 1679.92,
+   "side": -24.1,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "forest.substation_breaker": {
+   "pos": [
+    1554.5,
+    63.0,
+    78.499
+   ],
+   "facing": -90.0,
+   "s": 1730.9,
+   "side": 28.62,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "forest.camper": {
+   "pos": [
+    1588.504,
+    64.0,
+    60.499
+   ],
+   "facing": 90.0,
+   "s": 1768.71,
+   "side": 21.5,
+   "dy": 1.005,
+   "journal_zone": false
+  },
+  "military.gantry_hoist": {
+   "pos": [
+    2158.685,
+    70.0,
+    103.854
+   ],
+   "facing": -156.1,
+   "s": 2372.0,
+   "side": 8.2,
+   "dy": -0.006,
+   "journal_zone": false
+  },
+  "military.gantry_crate": {
+   "pos": [
+    2141.975,
+    70.0,
+    114.378
+   ],
+   "facing": 23.9,
+   "s": 2361.0,
+   "side": -8.2,
+   "dy": -0.006,
+   "journal_zone": false
+  },
+  "military.gate_hydraulics": {
+   "pos": [
+    2185.296,
+    70.0,
+    137.555
+   ],
+   "facing": -66.1,
+   "s": 2410.0,
+   "side": -11.8,
+   "dy": -0.006,
+   "journal_zone": false
+  },
+  "military.siren_box": {
+   "pos": [
+    2191.505,
+    76.0,
+    94.5
+   ],
+   "facing": 0.0,
+   "s": 2398.2,
+   "side": 30.07,
+   "dy": 5.994,
+   "journal_zone": false
+  },
+  "military.signals_truck": {
+   "pos": [
+    2125.497,
+    70.0,
+    82.496
+   ],
+   "facing": -90.0,
+   "s": 2333.0,
+   "side": 14.25,
+   "dy": -0.006,
+   "journal_zone": false
+  },
+  "military.barracks_desk": {
+   "pos": [
+    2141.495,
+    70.0,
+    66.502
+   ],
+   "facing": -90.0,
+   "s": 2341.13,
+   "side": 35.36,
+   "dy": -0.006,
+   "journal_zone": false
+  },
+  "military.spawn_motor_pool": {
+   "pos": [
+    2136.505,
+    70.0,
+    58.498
+   ],
+   "facing": 90.0,
+   "s": 2333.32,
+   "side": 40.65,
+   "dy": -0.006,
+   "journal_zone": false
+  },
+  "military.lab_office": {
+   "pos": [
+    2140.503,
+    62.0,
+    144.503
+   ],
+   "facing": -180.0,
+   "s": 2371.88,
+   "side": -36.33,
+   "dy": -8.006,
+   "journal_zone": false
+  },
+  "evac.security_office": {
+   "pos": [
+    4098.494,
+    74.0,
+    177.498
+   ],
+   "facing": -180.0,
+   "s": 4500.76,
+   "side": 50.38,
+   "dy": 0.009,
+   "journal_zone": false
+  },
+  "evac.screening_ward": {
+   "pos": [
+    4130.503,
+    74.0,
+    195.503
+   ],
+   "facing": -180.0,
+   "s": 4537.39,
+   "side": 53.03,
+   "dy": 0.009,
+   "journal_zone": false
+  },
+  "evac.registry": {
+   "pos": [
+    4148.504,
+    74.0,
+    212.5
+   ],
+   "facing": -180.0,
+   "s": 4561.78,
+   "side": 48.79,
+   "dy": 0.009,
+   "journal_zone": false
+  },
+  "evac.service_post": {
+   "pos": [
+    4095.107,
+    74.0,
+    228.355
+   ],
+   "facing": -146.5,
+   "s": 4526.0,
+   "side": 6.1,
+   "dy": 0.009,
+   "journal_zone": false
+  },
+  "evac.points_clamp": {
+   "pos": [
+    4133.419,
+    74.0,
+    255.626
+   ],
+   "facing": -146.5,
+   "s": 4573.0,
+   "side": 4.5,
+   "dy": 0.009,
+   "journal_zone": false
+  },
+  "evac.drain_pump": {
+   "pos": [
+    4092.499,
+    74.0,
+    275.494
+   ],
+   "facing": -180.0,
+   "s": 4549.84,
+   "side": -34.65,
+   "dy": 0.009,
+   "journal_zone": false
+  },
+  "evac.spawn_gate_breach": {
+   "pos": [
+    4111.37,
+    74.0,
+    296.195
+   ],
+   "facing": -146.5,
+   "s": 4577.0,
+   "side": -41.5,
+   "dy": 0.009,
+   "journal_zone": false
+  },
+  "valley.transformer_house": {
+   "pos": [
+    3291.498,
+    70.0,
+    29.499
+   ],
+   "facing": -180.0,
+   "s": 3642.51,
+   "side": 38.21,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "valley.powder_store": {
+   "pos": [
+    3321.5,
+    70.0,
+    102.495
+   ],
+   "facing": 0.0,
+   "s": 3630.68,
+   "side": -39.82,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "valley.pump_house": {
+   "pos": [
+    3290.501,
+    70.0,
+    101.502
+   ],
+   "facing": 0.0,
+   "s": 3604.61,
+   "side": -23.02,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "valley.water_crane": {
+   "pos": [
+    3311.474,
+    70.0,
+    56.009
+   ],
+   "facing": 149.0,
+   "s": 3646.0,
+   "side": 5.2,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "valley.bent_rail": {
+   "pos": [
+    3333.22,
+    70.0,
+    43.662
+   ],
+   "facing": 149.0,
+   "s": 3671.0,
+   "side": 4.6,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "valley.foreman_office": {
+   "pos": [
+    3266.497,
+    75.0,
+    56.499
+   ],
+   "facing": -180.0,
+   "s": 3607.18,
+   "side": 27.92,
+   "dy": 5.005,
+   "journal_zone": false
+  },
+  "valley.casting_hall": {
+   "pos": [
+    3281.499,
+    70.0,
+    122.495
+   ],
+   "facing": -180.0,
+   "s": 3586.09,
+   "side": -36.39,
+   "dy": 0.006,
+   "journal_zone": false
+  },
+  "valley.spawn_slag_heap": {
+   "pos": [
+    3383.52,
+    70.0,
+    67.244
+   ],
+   "facing": 149.0,
+   "s": 3702.0,
+   "side": -41.5,
+   "dy": 0.005,
+   "journal_zone": false
+  },
+  "sunrise.relay_console": {
+   "pos": [
+    5926.501,
+    81.0,
+    376.503
+   ],
+   "facing": -180.0,
+   "s": 6467.49,
+   "side": 81.79,
+   "dy": 9.027,
+   "journal_zone": false
+  },
+  "pass.start_cp": {
+   "pos": [
+    5989.006,
+    72.0,
+    458.22
+   ],
+   "facing": -90.87,
+   "s": 6530.0,
+   "side": -0.0,
+   "dy": 0.108,
+   "journal_zone": false
+  },
+  "pass.gallery_drop": {
+   "pos": [
+    6298.235,
+    81.0,
+    352.756
+   ],
+   "facing": -24.01,
+   "s": 6860.0,
+   "side": 4.5,
+   "dy": 11.033,
+   "journal_zone": false
+  },
+  "pass.spawn_ridge_left": {
+   "pos": [
+    6091.531,
+    70.0,
+    421.181
+   ],
+   "facing": -15.8,
+   "s": 6640.0,
+   "side": 22.0,
+   "dy": -0.651,
+   "journal_zone": false
+  },
+  "pass.spawn_ridge_right": {
+   "pos": [
+    6217.666,
+    70.0,
+    417.646
+   ],
+   "facing": 156.0,
+   "s": 6760.0,
+   "side": -22.0,
+   "dy": 0.033,
+   "journal_zone": false
+  },
+  "pass.lake_stalker": {
+   "pos": [
+    6444.552,
+    67.0,
+    345.071
+   ],
+   "facing": 177.0,
+   "s": 7010.0,
+   "side": -30.0,
+   "dy": -1.966,
+   "journal_zone": false
+  },
+  "pass.cam_snow": {
+   "pos": [
+    6379.539,
+    77.0,
+    307.732
+   ],
+   "facing": 13.5,
+   "s": 6950.0,
+   "side": 17.0,
+   "dy": 7.488,
+   "journal_zone": false
+  },
+  "haven.gate_winch": {
+   "pos": [
+    7000.499,
+    64.0,
+    348.502
+   ],
+   "facing": -90.0,
+   "s": 7572.04,
+   "side": 8.99,
+   "dy": 0.03,
+   "journal_zone": false
+  },
+  "haven.customs_store": {
+   "pos": [
+    6933.501,
+    64.0,
+    339.497
+   ],
+   "facing": -180.0,
+   "s": 7505.04,
+   "side": 17.98,
+   "dy": 0.03,
+   "journal_zone": false
+  },
+  "haven.chapel": {
+   "pos": [
+    6910.497,
+    64.0,
+    395.502
+   ],
+   "facing": -90.0,
+   "s": 7482.05,
+   "side": -38.03,
+   "dy": 0.03,
+   "journal_zone": false
+  },
+  "haven.harbour_generator": {
+   "pos": [
+    6946.502,
+    64.0,
+    380.5
+   ],
+   "facing": 90.0,
+   "s": 7518.05,
+   "side": -23.02,
+   "dy": 0.03,
+   "journal_zone": false
+  },
+  "haven.spawn_line": {
+   "pos": [
+    6828.457,
+    64.0,
+    357.454
+   ],
+   "facing": -89.99,
+   "s": 7400.0,
+   "side": 0.0,
+   "dy": 0.03,
+   "journal_zone": false
+  },
+  "haven.stop": {
+   "pos": [
+    6988.457,
+    64.0,
+    357.49
+   ],
+   "facing": -89.99,
+   "s": 7560.0,
+   "side": 0.0,
+   "dy": 0.03,
+   "journal_zone": false
+  },
+  "haven.sea_gate": {
+   "pos": [
+    7008.457,
+    64.0,
+    357.494
+   ],
+   "facing": -89.99,
+   "s": 7580.0,
+   "side": 0.0,
+   "dy": 0.03,
+   "journal_zone": false,
+   "track_box": [
+    7577.5,
+    7582.5,
+    -4.5,
+    4.5,
+    0.0,
+    8.0
+   ],
+   "box": {
+    "min": [
+     7005.96,
+     63.97,
+     352.99
+    ],
+    "max": [
+     7010.96,
+     71.97,
+     361.99
+    ]
+   }
+  },
+  "haven.spawn_beach": {
+   "pos": [
+    6918.445,
+    61.0,
+    405.474
+   ],
+   "facing": -180.0,
+   "s": 7490.0,
+   "side": -48.0,
+   "dy": -2.97,
+   "journal_zone": false
+  },
+  "haven.spawn_road": {
+   "pos": [
+    6878.466,
+    64.0,
+    311.465
+   ],
+   "facing": 0.0,
+   "s": 7450.0,
+   "side": 46.0,
+   "dy": 0.03,
+   "journal_zone": false
+  },
+  "haven.brute_spawn": {
+   "pos": [
+    6868.464,
+    64.0,
+    327.463
+   ],
+   "facing": -90.0,
+   "s": 7440.0,
+   "side": 30.0,
+   "dy": 0.03,
+   "journal_zone": false
+  },
+  "haven.brute_arena": {
+   "pos": [
+    6892.461,
+    64.0,
+    339.468
+   ],
+   "facing": 0.01,
+   "s": 7464.0,
+   "side": 18.0,
+   "dy": 0.03,
+   "journal_zone": true,
+   "track_box": [
+    7441.0,
+    7487.0,
+    6.0,
+    30.0,
+    0.03,
+    12.03
+   ],
+   "box": {
+    "min": [
+     6869.46,
+     64.0,
+     327.46
+    ],
+    "max": [
+     6915.46,
+     76.0,
+     351.47
+    ]
+   }
+  },
+  "haven.lighthouse_lamp": {
+   "pos": [
+    6968.497,
+    89.0,
+    318.495
+   ],
+   "facing": -180.0,
+   "s": 7540.03,
+   "side": 38.99,
+   "dy": 25.03,
+   "journal_zone": false
+  },
+  "haven.cam_lighthouse": {
+   "pos": [
+    6927.473,
+    82.0,
+    294.476
+   ],
+   "facing": -58.0,
+   "s": 7499.0,
+   "side": 63.0,
+   "dy": 18.03,
+   "journal_zone": false
+  },
+  "haven.final_stop": {
+   "pos": [
+    7098.457,
+    64.0,
+    357.514
+   ],
+   "facing": -89.99,
+   "s": 7670.0,
+   "side": 0.0,
+   "dy": 0.03,
+   "journal_zone": false
+  },
+  "haven.cam_ending": {
+   "pos": [
+    7127.502,
+    84.0,
+    383.501
+   ],
+   "facing": 114.0,
+   "s": 7699.05,
+   "side": -25.98,
+   "dy": 20.03,
+   "journal_zone": false
+  },
+  "haven.quay_view": {
+   "pos": [
+    7110.504,
+    64.0,
+    372.497
+   ],
+   "facing": 82.0,
+   "s": 7682.05,
+   "side": -14.98,
+   "dy": 0.03,
+   "journal_zone": false
+  }
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "ch7_phase1": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": 5170,
+     "speed": 9
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "turret": true,
+     "carriage": 3,
+     "seconds": 120
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "carriage": 3,
+     "x": 0,
+     "y": 4.6,
+     "z": 5,
+     "seconds": 120
+    }
+   ]
+  }
+ ],
+ "ch7_grapple": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "0/engine_panel",
+     "item": "heavy_wrench"
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "turret": true,
+     "carriage": 3,
+     "seconds": 120
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  },
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "0/boost"
+    },
+    {
+     "do": "drive",
+     "to": 5500,
+     "speed": 9
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "carriage": 3,
+     "x": 0,
+     "y": 4.6,
+     "z": 5,
+     "seconds": 120
+    }
+   ]
+  }
+ ]
+}

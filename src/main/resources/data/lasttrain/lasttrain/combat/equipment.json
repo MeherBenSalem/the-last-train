@@ -1,0 +1,8 @@
+{
+  "ammo_packs": { "ammo_pistol": 12, "ammo_shotgun": 8, "ammo_rifle": 30, "ammo_turret": 100 },
+  "flashlight": { "range": 26, "half_angle": 17, "near_range": 3.0, "light_level": 13 },
+  "flare": { "burn_ticks": 1200, "radius": 13, "light_level": 15, "throw_speed": 1.05, "throw_ticks": 14, "smoke_every": 40 },
+  "medical_kit": { "use_ticks": 50, "heal": 12 },
+  "radio": { "ping_range": 120, "ping_ticks": 160, "cooldown": 20 },
+  "vest": { "armor": 7, "toughness": 1, "knockback_resistance": 0.15, "speed": -0.03, "bite_reduction": 0.25 }
+}

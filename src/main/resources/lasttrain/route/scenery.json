@@ -1,0 +1,3391 @@
+{
+ "items": [
+  {
+   "kind": "machine",
+   "pos": [
+    85.5,
+    70.0,
+    20.5
+   ],
+   "type": "fan",
+   "speed": 0.25,
+   "yaw": -180.0
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    74.5,
+    71.0,
+    21.5
+   ],
+   "chance": 0.3
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    81.5,
+    70.0,
+    27.5
+   ],
+   "chance": 0.4
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    109.5,
+    64.0,
+    -34.5
+   ],
+   "radius": 0.6,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "arc",
+   "pos": [
+    63.5,
+    73.0,
+    10.5
+   ],
+   "chance": 0.25
+  },
+  {
+   "kind": "arc",
+   "pos": [
+    90.5,
+    73.0,
+    -11.5
+   ],
+   "chance": 0.2
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    87.5,
+    71.0,
+    13.5
+   ],
+   "chance": 0.3
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    126.5,
+    64.0,
+    -15.5
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    118.0,
+    64.0,
+    9.0
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    124.0,
+    64.0,
+    -9.0
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    146.0,
+    64.0,
+    -10.0
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    176.03,
+    64.0,
+    -8.49
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    204.76,
+    64.0,
+    12.41
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    240.07,
+    64.0,
+    -3.64
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    184.25,
+    68.0,
+    -17.42
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    188.25,
+    68.0,
+    -17.36
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    192.25,
+    68.0,
+    -17.3
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    188.25,
+    69.0,
+    -17.36
+   ],
+   "scale": 1.2,
+   "fire": 1,
+   "group": "smoke"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    234.71,
+    69.0,
+    -19.74
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    238.63,
+    69.0,
+    -18.95
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    242.55,
+    69.0,
+    -18.15
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    238.63,
+    69.0,
+    -18.95
+   ],
+   "scale": 1.2,
+   "fire": 1,
+   "group": "smoke"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    224.73,
+    68.0,
+    20.06
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    228.65,
+    68.0,
+    20.82
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    232.58,
+    68.0,
+    21.58
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    228.65,
+    69.0,
+    20.82
+   ],
+   "scale": 1.2,
+   "fire": 1,
+   "group": "smoke"
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    234.96,
+    69.0,
+    62.38
+   ],
+   "scale": 2.0,
+   "fire": 1,
+   "group": "smoke"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    234.96,
+    64.0,
+    62.38
+   ],
+   "radius": 3,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    186.3,
+    64.0,
+    -11.36
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    227.47,
+    64.0,
+    15.53
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    240.58,
+    64.0,
+    -14.83
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    221.62,
+    64.0,
+    -27.72
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    132.0,
+    64.0,
+    -14.0
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    156.0,
+    64.0,
+    -10.5
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    170.0,
+    64.0,
+    10.0
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    196.59,
+    64.0,
+    -8.38
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    214.44,
+    64.0,
+    12.15
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    247.75,
+    64.0,
+    -0.06
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    267.99,
+    64.0,
+    27.03
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    285.81,
+    64.0,
+    11.36
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    368.94,
+    75.0,
+    69.95
+   ],
+   "radius": 1.5,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    410.47,
+    76.0,
+    114.13
+   ],
+   "radius": 1.5,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    292.5,
+    76.0,
+    94.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    390.5,
+    93.0,
+    5.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    428.5,
+    73.0,
+    16.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    341.5,
+    93.0,
+    154.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    388.5,
+    94.0,
+    181.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    466.5,
+    78.0,
+    120.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    447.5,
+    102.0,
+    152.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    477.5,
+    91.0,
+    172.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    500.5,
+    95.0,
+    191.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    526.5,
+    96.0,
+    200.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    509.5,
+    107.0,
+    93.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    527.5,
+    147.0,
+    112.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    484.5,
+    71.0,
+    222.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    554.5,
+    76.0,
+    129.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    494.07,
+    95.0,
+    141.75
+   ],
+   "radius": 1.8,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    489.07,
+    111.0,
+    138.45
+   ],
+   "radius": 1.8,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    496.58,
+    79.0,
+    143.4
+   ],
+   "radius": 1.8,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    586.24,
+    96.0,
+    204.37
+   ],
+   "radius": 1.8,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    580.24,
+    112.0,
+    204.04
+   ],
+   "radius": 1.8,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    589.23,
+    80.0,
+    204.54
+   ],
+   "radius": 1.8,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    620.05,
+    85.0,
+    214.18
+   ],
+   "radius": 1.4,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    571.69,
+    77.0,
+    164.81
+   ],
+   "radius": 1.8,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    599.36,
+    78.0,
+    167.5
+   ],
+   "radius": 1.8,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    614.75,
+    78.0,
+    164.29
+   ],
+   "radius": 1.8,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    625.92,
+    78.0,
+    167.54
+   ],
+   "radius": 1.8,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    637.5,
+    81.0,
+    202.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    582.5,
+    132.0,
+    134.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    599.5,
+    105.0,
+    129.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    599.5,
+    113.0,
+    134.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    629.5,
+    121.0,
+    240.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    634.5,
+    93.0,
+    144.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    464.38,
+    67.0,
+    150.43
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    476.07,
+    67.0,
+    158.14
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    492.07,
+    67.0,
+    168.63
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    512.95,
+    67.0,
+    161.08
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    529.14,
+    67.0,
+    168.81
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    536.14,
+    68.0,
+    189.77
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    559.09,
+    68.0,
+    178.16
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    572.36,
+    68.0,
+    180.49
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    589.77,
+    69.0,
+    199.09
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    604.29,
+    69.0,
+    198.95
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    621.56,
+    69.0,
+    179.89
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    634.78,
+    69.0,
+    177.3
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    651.98,
+    70.0,
+    172.2
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    671.21,
+    70.0,
+    183.09
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    681.01,
+    70.0,
+    159.17
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    738.62,
+    70.0,
+    118.07
+   ],
+   "radius": 0.7,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    720.22,
+    70.0,
+    163.4
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    727.46,
+    70.0,
+    120.4
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    763.5,
+    70.0,
+    151.4
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    784.53,
+    70.0,
+    100.23
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    823.15,
+    70.0,
+    118.69
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    821.02,
+    70.0,
+    79.35
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    770.78,
+    70.0,
+    139.26
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    765.39,
+    70.0,
+    111.13
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    778.32,
+    70.0,
+    105.65
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    718.52,
+    70.0,
+    120.48
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    763.58,
+    70.0,
+    160.34
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    707.72,
+    70.0,
+    165.29
+   ],
+   "radius": 1.2,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    715.5,
+    82.0,
+    180.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    687.5,
+    98.0,
+    129.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    684.5,
+    90.0,
+    90.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    756.5,
+    78.0,
+    74.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    764.5,
+    94.0,
+    197.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    835.5,
+    110.0,
+    163.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    814.5,
+    94.0,
+    64.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    844.5,
+    74.0,
+    123.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    759.88,
+    70.0,
+    93.74
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    712.41,
+    70.0,
+    139.31
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    736.01,
+    70.0,
+    126.14
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    753.36,
+    70.0,
+    116.15
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    769.83,
+    70.0,
+    106.62
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    799.27,
+    70.0,
+    98.32
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    750.5,
+    70.0,
+    147.93
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    764.79,
+    70.0,
+    145.13
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    738.07,
+    70.0,
+    158.77
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    806.63,
+    70.0,
+    121.51
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    832.13,
+    70.0,
+    123.08
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    841.8,
+    70.0,
+    102.43
+   ],
+   "radius": 1.0,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    847.5,
+    94.0,
+    51.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    892.5,
+    82.0,
+    102.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    893.5,
+    77.0,
+    40.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    937.5,
+    81.0,
+    82.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    1009.5,
+    72.0,
+    36.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    839.5,
+    118.0,
+    4.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    923.5,
+    89.0,
+    -15.5
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    970.69,
+    79.0,
+    49.48
+   ],
+   "radius": 1.6,
+   "smoke": 2,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    892.94,
+    69.0,
+    74.3
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    929.47,
+    69.0,
+    66.5
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    967.63,
+    69.0,
+    47.28
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    1003.77,
+    68.0,
+    70.63
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    1046.23,
+    68.0,
+    65.86
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    1081.85,
+    67.0,
+    85.22
+   ],
+   "radius": 0.8,
+   "smoke": 1,
+   "group": "fires"
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    1580.5,
+    71.6,
+    115.5
+   ],
+   "color": "#ff2a1c",
+   "scale": 1.6
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    1575.5,
+    75.6,
+    111.5
+   ],
+   "color": "#ff2a1c",
+   "scale": 1.2
+  },
+  {
+   "kind": "arc",
+   "pos": [
+    1549.5,
+    65.5,
+    77.5
+   ],
+   "chance": 0.03
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    1428.43,
+    88.0,
+    230.64
+   ],
+   "color": "#ff2a1c",
+   "scale": 1.6
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    1962.22,
+    72.0,
+    4.24
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    2026.18,
+    72.0,
+    32.65
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    2019.5,
+    101.0,
+    79.5
+   ],
+   "sweep": 80,
+   "pitch": 16,
+   "length": 80,
+   "angle": 6,
+   "speed": 0.35,
+   "color": "#cfe0ff",
+   "yaw": -180.0
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    1959.5,
+    101.0,
+    53.5
+   ],
+   "sweep": 80,
+   "pitch": 16,
+   "length": 80,
+   "angle": 6,
+   "speed": 0.35,
+   "color": "#cfe0ff",
+   "yaw": -180.0
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    2202.47,
+    87.0,
+    113.67
+   ],
+   "sweep": 70,
+   "pitch": 14,
+   "length": 70,
+   "angle": 7,
+   "speed": 0.35,
+   "color": "#cfe0ff",
+   "yaw": 113.9
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    2188.67,
+    87.0,
+    144.74
+   ],
+   "sweep": 70,
+   "pitch": 14,
+   "length": 70,
+   "angle": 7,
+   "speed": 0.35,
+   "color": "#cfe0ff",
+   "yaw": 113.9
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    2188.5,
+    92.5,
+    66.5
+   ],
+   "color": "#ff2a1c",
+   "scale": 2.0
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    2122.23,
+    86.0,
+    33.18
+   ],
+   "sweep": 80,
+   "pitch": 16,
+   "length": 80,
+   "angle": 6,
+   "speed": 0.3,
+   "color": "#ff5a48",
+   "yaw": 23.9
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    2064.6,
+    86.0,
+    162.95
+   ],
+   "sweep": 80,
+   "pitch": 16,
+   "length": 80,
+   "angle": 6,
+   "speed": 0.3,
+   "color": "#ff5a48",
+   "yaw": -156.1
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    2146.85,
+    86.0,
+    199.48
+   ],
+   "sweep": 80,
+   "pitch": 16,
+   "length": 80,
+   "angle": 6,
+   "speed": 0.3,
+   "color": "#cfe0ff",
+   "yaw": -156.1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    2185.5,
+    71.0,
+    103.5
+   ],
+   "radius": 1.2,
+   "smoke": 1
+  },
+  {
+   "kind": "machine",
+   "pos": [
+    2181.5,
+    66.0,
+    161.5
+   ],
+   "type": "fan",
+   "speed": 0.4,
+   "yaw": 90.0
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    1971.5,
+    74.0,
+    56.5
+   ],
+   "sweep": 60,
+   "pitch": 12,
+   "length": 70,
+   "angle": 6,
+   "speed": 0.4,
+   "color": "#cfe0ff",
+   "yaw": -180.0
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    2028.5,
+    75.0,
+    7.5
+   ],
+   "sweep": 60,
+   "pitch": 12,
+   "length": 70,
+   "angle": 6,
+   "speed": 0.4,
+   "color": "#cfe0ff",
+   "yaw": 0.0
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    2404.5,
+    98.0,
+    150.5
+   ],
+   "sweep": 70,
+   "pitch": 18,
+   "length": 90,
+   "angle": 6,
+   "speed": 0.3,
+   "color": "#cfe0ff",
+   "yaw": 90.0
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    2410.5,
+    72.0,
+    178.5
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    2404.5,
+    98.0,
+    238.5
+   ],
+   "sweep": 70,
+   "pitch": 18,
+   "length": 90,
+   "angle": 6,
+   "speed": 0.3,
+   "color": "#cfe0ff",
+   "yaw": 90.0
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    2398.5,
+    72.0,
+    210.5
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    3763.71,
+    83.0,
+    27.16
+   ],
+   "color": "#ff3020"
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    3773.64,
+    83.0,
+    12.14
+   ],
+   "color": "#ff3020"
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    3959.44,
+    83.0,
+    135.1
+   ],
+   "color": "#ff3020"
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    3949.51,
+    83.0,
+    150.11
+   ],
+   "color": "#ff3020"
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3796.14,
+    40.0,
+    85.79
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3852.57,
+    34.0,
+    43.99
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3839.99,
+    32.0,
+    95.62
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3894.29,
+    30.0,
+    78.8
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3878.99,
+    37.0,
+    145.41
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3791.65,
+    35.0,
+    70.83
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    4123.88,
+    74.0,
+    224.73
+   ],
+   "radius": 1.2,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    4118.33,
+    74.0,
+    222.26
+   ],
+   "radius": 0.7,
+   "smoke": 0
+  },
+  {
+   "kind": "arc",
+   "pos": [
+    4117.25,
+    76.4,
+    231.14
+   ],
+   "chance": 0.01
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    4031.5,
+    72.0,
+    231.5
+   ],
+   "chance": 0.12
+  },
+  {
+   "kind": "lamp",
+   "pos": [
+    4031.5,
+    74.0,
+    231.5
+   ],
+   "color": "#6dff5a",
+   "radius": 16,
+   "flicker": 0.35
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    4036.5,
+    72.0,
+    226.5
+   ],
+   "chance": 0.08
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    4146.02,
+    90.0,
+    258.33
+   ],
+   "rotate": 1,
+   "color": "#ff3020"
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    4135.87,
+    90.0,
+    273.67
+   ],
+   "rotate": 1,
+   "color": "#ff3020"
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    2667.57,
+    118.0,
+    130.08
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    2695.31,
+    126.0,
+    128.59
+   ],
+   "scale": 1.4,
+   "fire": 0
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    2706.55,
+    112.0,
+    102.04
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    2737.02,
+    117.0,
+    108.32
+   ],
+   "scale": 1.4,
+   "fire": 0
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    2629.78,
+    116.0,
+    47.21
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    2645.46,
+    124.0,
+    20.13
+   ],
+   "scale": 1.4,
+   "fire": 0
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    2682.65,
+    103.0,
+    14.81
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    2749.23,
+    110.0,
+    83.54
+   ],
+   "scale": 1.4,
+   "fire": 0
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    2658.21,
+    54.0,
+    119.49
+   ],
+   "radius": 2,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    2690.73,
+    47.0,
+    105.27
+   ],
+   "radius": 2,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    2708.87,
+    54.0,
+    83.75
+   ],
+   "radius": 2,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    2700.37,
+    51.0,
+    19.91
+   ],
+   "radius": 2,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    2644.99,
+    51.0,
+    53.96
+   ],
+   "radius": 2,
+   "smoke": 1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    2749.93,
+    54.0,
+    52.52
+   ],
+   "chance": 0.08
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    2761.52,
+    57.0,
+    -3.9
+   ],
+   "chance": 0.08
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    2802.76,
+    50.0,
+    33.05
+   ],
+   "chance": 0.08
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    2824.59,
+    50.0,
+    -21.96
+   ],
+   "chance": 0.08
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    2857.44,
+    52.0,
+    22.03
+   ],
+   "chance": 0.08
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    2892.86,
+    49.0,
+    -23.56
+   ],
+   "chance": 0.08
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    2910.36,
+    49.0,
+    32.75
+   ],
+   "chance": 0.08
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    2964.3,
+    49.0,
+    -1.24
+   ],
+   "chance": 0.08
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    2976.34,
+    50.0,
+    59.9
+   ],
+   "chance": 0.08
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3029.14,
+    48.0,
+    39.76
+   ],
+   "chance": 0.08
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3043.9,
+    57.0,
+    124.84
+   ],
+   "radius": 2,
+   "smoke": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3039.65,
+    85.0,
+    131.62
+   ],
+   "scale": 1.3,
+   "fire": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3106.56,
+    62.0,
+    82.38
+   ],
+   "radius": 2,
+   "smoke": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3109.29,
+    94.0,
+    74.87
+   ],
+   "scale": 1.3,
+   "fire": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3114.61,
+    64.0,
+    159.11
+   ],
+   "radius": 2,
+   "smoke": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3113.08,
+    94.0,
+    166.96
+   ],
+   "scale": 1.3,
+   "fire": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3168.57,
+    71.0,
+    88.63
+   ],
+   "radius": 2,
+   "smoke": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3167.89,
+    105.0,
+    80.66
+   ],
+   "scale": 1.3,
+   "fire": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3218.77,
+    71.0,
+    149.84
+   ],
+   "radius": 2,
+   "smoke": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3221.11,
+    103.0,
+    157.49
+   ],
+   "scale": 1.3,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3050.54,
+    118.0,
+    171.64
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3146.55,
+    122.0,
+    50.69
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3199.94,
+    126.0,
+    193.35
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3202.63,
+    116.0,
+    49.33
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3062.66,
+    53.0,
+    74.82
+   ],
+   "radius": 1.5,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3080.15,
+    59.0,
+    123.55
+   ],
+   "radius": 1.5,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3135.31,
+    58.0,
+    97.7
+   ],
+   "radius": 1.5,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3164.7,
+    61.0,
+    150.98
+   ],
+   "radius": 1.5,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3196.85,
+    62.0,
+    95.8
+   ],
+   "radius": 1.5,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3245.6,
+    67.0,
+    124.12
+   ],
+   "radius": 1.5,
+   "smoke": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3394.41,
+    114.0,
+    89.28
+   ],
+   "scale": 2.2,
+   "fire": 0
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3303.17,
+    124.0,
+    151.02
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3285.85,
+    130.0,
+    -4.19
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3347.08,
+    118.0,
+    -36.26
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3343.99,
+    69.0,
+    5.25
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3410.53,
+    70.0,
+    42.29
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3378.98,
+    70.0,
+    -18.08
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3406.07,
+    70.0,
+    -43.08
+   ],
+   "radius": 4,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3489.3,
+    70.0,
+    14.42
+   ],
+   "radius": 4,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3481.61,
+    70.0,
+    -73.06
+   ],
+   "radius": 4,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3549.92,
+    71.0,
+    1.56
+   ],
+   "radius": 4,
+   "smoke": 2
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3400.88,
+    120.0,
+    -62.94
+   ],
+   "scale": 1.6,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3477.65,
+    126.0,
+    40.14
+   ],
+   "scale": 1.6,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3463.21,
+    114.0,
+    -86.44
+   ],
+   "scale": 1.6,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3519.84,
+    122.0,
+    24.58
+   ],
+   "scale": 1.6,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3527.84,
+    128.0,
+    -102.61
+   ],
+   "scale": 1.6,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3561.54,
+    116.0,
+    22.72
+   ],
+   "scale": 1.6,
+   "fire": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3406.91,
+    69.0,
+    -32.16
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3446.51,
+    69.0,
+    19.3
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3428.5,
+    70.0,
+    -43.08
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3464.47,
+    70.0,
+    10.97
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3450.78,
+    70.0,
+    -52.5
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3482.96,
+    70.0,
+    3.9
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3473.67,
+    70.0,
+    -60.36
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3501.89,
+    70.0,
+    -1.88
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3497.03,
+    70.0,
+    -66.63
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3521.17,
+    71.0,
+    -6.36
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3520.78,
+    71.0,
+    -71.28
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3540.71,
+    71.0,
+    -9.49
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3544.78,
+    71.0,
+    -74.29
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3560.43,
+    71.0,
+    -11.28
+   ],
+   "radius": 1.4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3590.93,
+    71.0,
+    -75.43
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3615.2,
+    72.0,
+    -9.12
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3655.78,
+    72.0,
+    -64.64
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3666.63,
+    72.0,
+    0.62
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3708.61,
+    73.0,
+    -50.0
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3696.17,
+    73.0,
+    14.3
+   ],
+   "radius": 1.6,
+   "smoke": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3671.07,
+    122.0,
+    34.07
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    3724.29,
+    118.0,
+    -75.99
+   ],
+   "scale": 1.4,
+   "fire": 1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3403.28,
+    91.0,
+    -34.15
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3442.26,
+    92.0,
+    26.59
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3423.01,
+    98.0,
+    -44.37
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3458.11,
+    98.0,
+    18.69
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3446.43,
+    105.0,
+    -54.56
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3476.91,
+    103.0,
+    10.85
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3471.58,
+    97.0,
+    -63.38
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3497.08,
+    94.0,
+    4.13
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3497.33,
+    104.0,
+    -70.29
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3517.69,
+    100.0,
+    -1.05
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3523.51,
+    97.0,
+    -75.25
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3538.64,
+    105.0,
+    -4.68
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3550.0,
+    104.0,
+    -78.24
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    3559.79,
+    100.0,
+    -6.73
+   ],
+   "chance": 0.1
+  },
+  {
+   "kind": "arc",
+   "pos": [
+    3488.28,
+    83.0,
+    -40.67
+   ],
+   "chance": 0.03
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3416.17,
+    69.0,
+    -38.2
+   ],
+   "radius": 2.6,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3465.68,
+    70.0,
+    11.55
+   ],
+   "radius": 3,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3465.13,
+    70.0,
+    -58.16
+   ],
+   "radius": 3,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3506.48,
+    70.0,
+    -2.05
+   ],
+   "radius": 2.6,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3516.27,
+    71.0,
+    -71.54
+   ],
+   "radius": 3,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3545.29,
+    71.0,
+    -9.02
+   ],
+   "radius": 3,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3582.12,
+    71.0,
+    -74.68
+   ],
+   "radius": 2.6,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3597.37,
+    72.0,
+    -11.97
+   ],
+   "radius": 2.6,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3632.34,
+    72.0,
+    -70.26
+   ],
+   "radius": 3,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3636.58,
+    72.0,
+    -5.91
+   ],
+   "radius": 2.6,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3675.1,
+    72.0,
+    -60.6
+   ],
+   "radius": 2.6,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3693.26,
+    73.0,
+    20.67
+   ],
+   "radius": 2,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3711.55,
+    73.0,
+    29.27
+   ],
+   "radius": 2,
+   "smoke": 2
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    3727.99,
+    73.0,
+    39.58
+   ],
+   "radius": 2,
+   "smoke": 2
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    4182.64,
+    88.0,
+    293.59
+   ],
+   "rotate": 1,
+   "color": "#ff5030",
+   "scale": 1.4
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    4190.36,
+    111.0,
+    280.12
+   ],
+   "sweep": 50,
+   "pitch": 18,
+   "length": 70,
+   "angle": 7,
+   "speed": 0.5,
+   "color": "#cfe0ff",
+   "yaw": -56.5
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    4154.76,
+    113.0,
+    333.9
+   ],
+   "sweep": 50,
+   "pitch": 18,
+   "length": 70,
+   "angle": 7,
+   "speed": 0.5,
+   "color": "#cfe0ff",
+   "yaw": -56.5
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    4276.71,
+    97.0,
+    361.43
+   ],
+   "chance": 0.5
+  },
+  {
+   "kind": "arc",
+   "pos": [
+    4408.42,
+    95.0,
+    395.27
+   ],
+   "chance": 0.6
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    4406.42,
+    97.0,
+    395.33
+   ],
+   "chance": 0.7
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    4547.02,
+    91.0,
+    366.9
+   ],
+   "chance": 0.4
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    4220.64,
+    97.0,
+    366.0
+   ],
+   "sweep": 50,
+   "pitch": 18,
+   "length": 70,
+   "angle": 7,
+   "speed": 0.5,
+   "color": "#cfe0ff",
+   "yaw": -57.5
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    4520.21,
+    92.0,
+    425.63
+   ],
+   "sweep": 50,
+   "pitch": 18,
+   "length": 70,
+   "angle": 7,
+   "speed": 0.5,
+   "color": "#cfe0ff",
+   "yaw": 80.4
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    4380.26,
+    91.0,
+    367.86
+   ],
+   "sweep": 50,
+   "pitch": 18,
+   "length": 70,
+   "angle": 7,
+   "speed": 0.5,
+   "color": "#cfe0ff",
+   "yaw": -79.1
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    4675.47,
+    93.0,
+    367.07
+   ],
+   "sweep": 50,
+   "pitch": 18,
+   "length": 70,
+   "angle": 7,
+   "speed": 0.5,
+   "color": "#cfe0ff",
+   "yaw": 147.9
+  },
+  {
+   "kind": "beacon",
+   "pos": [
+    4614.79,
+    117.0,
+    352.06
+   ],
+   "color": "#ff4020"
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    4459.32,
+    116.0,
+    319.53
+   ],
+   "radius": 4,
+   "smoke": 1
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    4404.1,
+    43.0,
+    477.4
+   ],
+   "radius": 4,
+   "smoke": 1
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    4824.4,
+    77.0,
+    339.31
+   ],
+   "sweep": 40,
+   "pitch": 12,
+   "length": 70,
+   "angle": 7,
+   "speed": 0.4,
+   "color": "#cfe0ff",
+   "yaw": -48.3
+  },
+  {
+   "kind": "arc",
+   "pos": [
+    4748.69,
+    74.0,
+    242.6
+   ],
+   "chance": 0.7
+  },
+  {
+   "kind": "fire",
+   "pos": [
+    4770.36,
+    65.0,
+    243.44
+   ],
+   "radius": 2,
+   "smoke": 1
+  },
+  {
+   "kind": "arc",
+   "pos": [
+    4822.29,
+    73.0,
+    238.04
+   ],
+   "chance": 0.7
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    4899.04,
+    83.0,
+    347.76
+   ],
+   "sweep": 50,
+   "pitch": 18,
+   "length": 70,
+   "angle": 7,
+   "speed": 0.5,
+   "color": "#cfe0ff",
+   "yaw": -154.7
+  },
+  {
+   "kind": "searchlight",
+   "pos": [
+    4699.4,
+    87.0,
+    266.55
+   ],
+   "sweep": 50,
+   "pitch": 18,
+   "length": 70,
+   "angle": 7,
+   "speed": 0.5,
+   "color": "#cfe0ff",
+   "yaw": -20.5
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    5415.02,
+    70.0,
+    468.25
+   ],
+   "chance": 0.4
+  },
+  {
+   "kind": "steam",
+   "pos": [
+    5557.01,
+    71.0,
+    468.27
+   ],
+   "chance": 0.4
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    5931.5,
+    90.0,
+    377.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7028.5,
+    78.0,
+    318.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7042.5,
+    82.0,
+    318.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7058.5,
+    82.0,
+    318.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7073.5,
+    78.0,
+    318.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7088.5,
+    82.0,
+    318.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7104.5,
+    82.0,
+    318.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7119.5,
+    78.0,
+    318.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7031.5,
+    86.0,
+    295.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7047.5,
+    81.0,
+    296.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7063.5,
+    85.0,
+    296.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7080.5,
+    82.0,
+    295.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7096.5,
+    85.0,
+    296.5
+   ]
+  },
+  {
+   "kind": "smokestack",
+   "pos": [
+    7112.5,
+    85.0,
+    296.5
+   ]
+  },
+  {
+   "kind": "funnel",
+   "pos": [
+    7077.0,
+    82.5,
+    390.0
+   ],
+   "scale": 1.0,
+   "group": "haven_ship"
+  }
+ ]
+}

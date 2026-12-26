@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"north":"true"},"apply":{"model":"lasttrain:block/railing"}},{"when":{"east":"true"},"apply":{"model":"lasttrain:block/railing","y":90}},{"when":{"south":"true"},"apply":{"model":"lasttrain:block/railing","y":180}},{"when":{"west":"true"},"apply":{"model":"lasttrain:block/railing","y":270}}]}

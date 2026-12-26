@@ -1,0 +1,50 @@
+{
+ "about": "Atmospheres along the route, docs/ROUTE_PLAN.md section 4. 'blend' is the length in blocks over which a zone takes over, centred 'shift' blocks from its start. 'time' may run from one value to another across the zone.",
+ "defaults": {
+  "sky_level": 0.5,
+  "floor": 0.05,
+  "cloud": 0.9,
+  "rain": 0,
+  "thunder": 0,
+  "ash": 0,
+  "mist": 0,
+  "mist_height": 5,
+  "spores": 0,
+  "snow": 0,
+  "wind": 0.3,
+  "sun": 0,
+  "stars": 0,
+  "haze": 0.6,
+  "saturation": 0.75,
+  "contrast": 0.4
+ },
+ "zones": [
+  {"id": "depot", "from": 0, "blend": 1, "time": 13000, "fog": "#3A4248", "near": 18, "far": 95, "zenith": "#1C2329", "sky_light": "#8FA9C4", "sky_level": 0.42, "floor": 0.055, "cloud": 1, "rain": 1, "thunder": 0.35, "mist": 0.1, "mist_height": 3, "wind": 0.55, "haze": 0.75, "saturation": 0.72, "contrast": 0.45},
+  {"id": "city", "from": 320, "blend": 120, "time": 11800, "fog": "#5C5349", "near": 24, "far": 130, "zenith": "#3B3731", "sky_light": "#E2C49B", "sky_level": 0.66, "floor": 0.06, "cloud": 0.85, "ash": 0.55, "mist": 0.05, "mist_height": 9, "sun": 0.35, "wind": 0.35, "haze": 0.7, "saturation": 0.66, "contrast": 0.35},
+  {"id": "forest", "from": 1170, "blend": 180, "time": 18000, "fog": "#1B2A30", "near": 6, "far": 62, "zenith": "#0C161C", "sky_light": "#7BA3C4", "sky_level": 0.46, "floor": 0.085, "cloud": 0.7, "mist": 0.55, "mist_height": 3.2, "spores": 0.25, "wind": 0.12, "stars": 0.25, "haze": 0.9, "saturation": 0.62, "contrast": 0.28},
+  {"id": "military", "from": 2120, "blend": 160, "time": 16500, "fog": "#25303B", "near": 20, "far": 115, "zenith": "#0A111C", "sky_light": "#9DBEEA", "sky_level": 0.42, "floor": 0.06, "cloud": 0.45, "mist": 0.12, "mist_height": 3, "spores": 0.08, "wind": 0.25, "stars": 0.8, "haze": 0.45, "saturation": 0.7, "contrast": 0.38},
+  {"id": "valley", "from": 2800, "blend": 140, "time": 14200, "fog": "#463E37", "near": 22, "far": 115, "zenith": "#201E22", "sky_light": "#A99C8C", "sky_level": 0.45, "floor": 0.07, "cloud": 1, "rain": 0.6, "thunder": 0.8, "ash": 0.15, "mist": 0.08, "mist_height": 6, "wind": 0.7, "haze": 0.7, "saturation": 0.72, "contrast": 0.35},
+  {"id": "toxic", "from": 2950, "blend": 90, "time": 14200, "fog": "#556136", "near": 14, "far": 80, "zenith": "#1E2415", "sky_light": "#B4BE78", "sky_level": 0.38, "floor": 0.055, "cloud": 1, "rain": 0.15, "thunder": 0.7, "ash": 0.05, "mist": 0.8, "mist_height": 4.5, "spores": 1, "wind": 0.3, "haze": 0.9, "saturation": 0.92, "contrast": 0.35},
+  {"id": "refinery", "from": 3550, "blend": 110, "time": 14200, "fog": "#4A413A", "near": 20, "far": 115, "zenith": "#1F1D23", "sky_light": "#A5A0A0", "sky_level": 0.46, "floor": 0.075, "cloud": 1, "rain": 1, "thunder": 1, "ash": 0.1, "mist": 0.1, "wind": 0.9, "haze": 0.7, "saturation": 0.74, "contrast": 0.36},
+  {"id": "evac", "from": 4450, "blend": 70, "time": 21800, "fog": "#4A3831", "near": 14, "far": 78, "zenith": "#1F1819", "sky_light": "#C79C8A", "sky_level": 0.46, "floor": 0.08, "cloud": 1, "thunder": 0.6, "ash": 1, "mist": 0.12, "mist_height": 6, "wind": 0.6, "haze": 0.85, "saturation": 0.7, "contrast": 0.32},
+  {"id": "canyon", "from": 4600, "blend": 60, "time": 22300, "fog": "#463C40", "near": 20, "far": 120, "zenith": "#201D2A", "sky_light": "#B5A8C0", "sky_level": 0.46, "floor": 0.08, "cloud": 1, "rain": 0.9, "thunder": 1, "ash": 0.1, "mist": 0.1, "mist_height": 8, "spores": 0.1, "wind": 0.8, "haze": 0.7, "saturation": 0.7, "contrast": 0.36},
+  {"id": "tunnel", "from": 5850, "blend": 24, "time": 18000, "fog": "#2E1816", "near": 8, "far": 60, "zenith": "#180C0B", "sky_light": "#9A5F55", "sky_level": 0.3, "shift": 14, "floor": 0.15, "cloud": 1, "ash": 0.1, "mist": 0.12, "mist_height": 4, "wind": 0.1, "haze": 1, "saturation": 0.85, "contrast": 0.28},
+  {"id": "sunrise", "from": 6280, "blend": 70, "time": [23400, 24500], "fog": "#E8B88A", "near": 45, "far": 220, "zenith": "#5E86B4", "sky_light": "#FFDDB2", "sky_level": 0.92, "shift": -35, "floor": 0.07, "cloud": 0.35, "mist": 0.14, "mist_height": 4, "wind": 0.2, "sun": 1, "haze": 0.22, "saturation": 1.0, "contrast": 0.25},
+  {"id": "morning", "from": 6500, "blend": 60, "shift": 36, "time": 24700, "fog": "#B7C6D6", "near": 34, "far": 180, "zenith": "#5F86B4", "sky_light": "#E3EDFF", "sky_level": 0.88, "floor": 0.07, "cloud": 0.35, "snow": 0.12, "mist": 0.05, "mist_height": 3, "wind": 0.35, "sun": 0.75, "haze": 0.3, "saturation": 0.85, "contrast": 0.3},
+  {"id": "pass", "from": 6560, "blend": 90, "shift": 20, "time": [24900, 27500], "fog": "#A7B2BF", "near": 12, "far": 88, "zenith": "#7E8A98", "sky_light": "#D3DEEC", "sky_level": 0.74, "floor": 0.07, "cloud": 1, "snow": 1.1, "mist": 0.1, "mist_height": 4, "wind": 0.75, "sun": 0.05, "haze": 0.9, "saturation": 0.72, "contrast": 0.25},
+  {"id": "lake", "from": 7000, "blend": 110, "shift": 20, "time": 35000, "fog": "#8F9DB0", "near": 14, "far": 105, "zenith": "#54688A", "sky_light": "#C2D0E6", "sky_level": 0.6, "floor": 0.075, "cloud": 0.6, "snow": 0.18, "mist": 0.8, "mist_height": 3, "wind": 0.15, "sun": 0.35, "haze": 0.75, "saturation": 0.75, "contrast": 0.28},
+  {"id": "haven", "from": 7200, "blend": 180, "shift": 40, "time": 36700, "fog": "#3F4A66", "near": 26, "far": 150, "zenith": "#17203C", "sky_light": "#8FA6DA", "sky_level": 0.44, "floor": 0.085, "cloud": 0.45, "snow": 0.07, "mist": 0.12, "mist_height": 3, "wind": 0.4, "sun": 0.6, "stars": 0.6, "haze": 0.55, "saturation": 0.85, "contrast": 0.32}
+ ],
+ "weather": {
+  "snow": {"rain": 0, "thunder": 0, "ash": 0, "snow": 1.1, "cloud": 1, "wind": 0.7},
+  "clear": {"rain": 0, "snow": 0, "thunder": 0, "ash": 0, "cloud": 0.3, "wind": 0.2},
+  "overcast": {"rain": 0, "thunder": 0, "cloud": 1},
+  "rain": {"snow": 0, "rain": 0.8, "thunder": 0, "cloud": 1, "wind": 0.5},
+  "thunder": {"snow": 0, "rain": 1, "thunder": 1, "cloud": 1, "wind": 0.9},
+  "dry_thunder": {"rain": 0, "thunder": 1, "cloud": 1},
+  "ash": {"snow": 0, "rain": 0, "ash": 1, "cloud": 0.95, "wind": 0.5},
+  "ash_storm": {"snow": 0, "rain": 0, "ash": 1.6, "thunder": 0.7, "cloud": 1, "wind": 1},
+  "mist": {"rain": 0, "mist": 0.7, "mist_height": 4, "wind": 0.1},
+  "toxic": {"snow": 0, "rain": 0, "mist": 0.9, "spores": 1.2, "sky_light": "#B4BE78"}
+ }
+}

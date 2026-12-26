@@ -1,0 +1,19 @@
+{
+  "default":             { "hip": [3.4, -4.2, -9.0], "hip_rot": [0, 0, 0], "aim_distance": 9.0, "arm_scale": 0.62, "elbow_right": [8, -15, 2], "elbow_left": [-7, -15, 1], "tp_offset": [0, 0, 0], "tp_rot": [0, 0, 0], "tp_scale": 1.0,
+                           "sprint": [-0.6, -1.2, 0.8], "sprint_rot": [-14, 10, -6], "gui_rot": [18, -32, 0], "slide_release": 0 },
+  "pistol":              { "gui_rot": [0, 90, -20], "slide_release": 1.56, "hip": [2.7, -3.7, -8.4], "hip_rot": [1, 3, 0], "aim_distance": 8.5 },
+  "shotgun":             { "gui_rot": [0, 90, -38], "sprint": [-2.4, -0.6, 0.6], "sprint_rot": [-16, 42, -14], "hip": [3.1, -4.7, -7.0], "hip_rot": [1, 3, 0], "aim_distance": 7.0 },
+  "assault_rifle":       { "gui_rot": [0, 90, -38], "slide_release": 2.27, "hip": [3.1, -4.9, -7.5], "hip_rot": [1, 3, 0], "aim_distance": 6.6 },
+  "improvised_pipe":     { "gui_rot": [0, 70, 36], "hip": [5.4, -4.8, -9.5], "tp_rot": [22, 0, 0] },
+  "heavy_wrench":        { "gui_rot": [0, 70, 36], "hip": [5.4, -4.6, -9.5], "tp_rot": [22, 0, 0] },
+  "crowbar":             { "gui_rot": [0, 70, 36], "hip": [5.4, -4.6, -9.5], "tp_rot": [22, 0, 0] },
+  "flashlight":          { "gui_rot": [0, 125, -30], "hip": [4.0, -3.4, -9.5], "hip_rot": [2, 5, 0] },
+  "handheld_radio":      { "gui_rot": [8, -24, -14], "hip": [4.4, -3.6, -8.5], "tp_rot": [30, 0, 0] },
+  "medical_kit":         { "gui_rot": [16, -24, 0], "elbow_right": [15, -5, 2], "elbow_left": [-12, -12, 0], "hip": [4.6, -2.6, -10.5], "tp_rot": [78, 0, 0] },
+  "emergency_flare":     { "gui_rot": [10, -30, -38], "elbow_left": [-13, -11, 0], "hip": [4.4, -4.0, -8.5], "tp_rot": [22, 0, 0] },
+  "ammo_pistol":         { "hip": [3.8, -4.2, -9.0], "tp_rot": [40, 0, 0] },
+  "ammo_shotgun":        { "hip": [3.8, -4.2, -9.0], "tp_rot": [40, 0, 0] },
+  "ammo_rifle":          { "hip": [3.8, -3.4, -9.0], "tp_rot": [40, 0, 0] },
+  "ammo_turret":         { "hip": [4.2, -5.0, -10.0], "tp_rot": [40, 0, 0] },
+  "tactical_armor_vest": { "gui_rot": [12, 152, 0], "tp_offset": [0, -18, 0], "hip": [4.5, -20, -14] }
+}

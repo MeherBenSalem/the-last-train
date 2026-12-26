@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","render_type":"minecraft:cutout_mipped","loader":"neoforge:elements","textures":{"t":"lasttrain:block/wrecked_tank","particle":"lasttrain:block/wrecked_tank"},"elements":[{"from":[0.0,8.0,0.0],"to":[16.0,16.0,16.0],"faces":{"down":{"texture":"#t","uv":[1.4062,0.6875,1.9062,1.6875]}}}]}

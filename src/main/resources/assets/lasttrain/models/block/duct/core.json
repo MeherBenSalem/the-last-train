@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","textures":{"p":"lasttrain:block/duct","e":"lasttrain:block/duct_end","particle":"lasttrain:block/duct"},"elements":[{"from":[2,2,2],"to":[14,14,14],"faces":{"down":{"texture":"#p"},"up":{"texture":"#p"},"north":{"texture":"#p"},"south":{"texture":"#p"},"west":{"texture":"#p"},"east":{"texture":"#p"}}}]}

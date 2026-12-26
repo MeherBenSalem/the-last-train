@@ -1,0 +1,11 @@
+{
+ "chapters": [
+  7
+ ],
+ "plans": [
+  "plan.json"
+ ],
+ "world": "run/map/world",
+ "limit_s": 1200,
+ "stall_s": 180
+}

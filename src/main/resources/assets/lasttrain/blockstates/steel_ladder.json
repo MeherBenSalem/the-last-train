@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"lasttrain:block/steel_ladder"},"facing=east":{"model":"lasttrain:block/steel_ladder","y":90},"facing=south":{"model":"lasttrain:block/steel_ladder","y":180},"facing=west":{"model":"lasttrain:block/steel_ladder","y":270}}}

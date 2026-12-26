@@ -1,0 +1,101 @@
+{
+  "chapter": 7,
+  "title": "card.lasttrain.ch7.title",
+  "subtitle": "card.lasttrain.ch7.subtitle",
+  "retake": { "s": 4620, "speed": 8,
+    "train": [
+      { "action": "train_event", "type": "new_train" },
+      { "action": "train_event", "type": "install", "part": "0/battery_slot" },
+      { "action": "train_event", "type": "install", "part": "0/mount_engine" },
+      { "action": "train_event", "type": "install", "part": "3/mount_turret" },
+      { "action": "train_event", "type": "install", "part": "1/mount_booster" },
+      { "action": "train_event", "type": "install", "part": "0/mount_plow" },
+      { "action": "train_event", "type": "install", "part": "2/mount_armor" },
+      { "action": "train_event", "type": "set_fuel", "value": 0.7 },
+      { "action": "train_event", "type": "ignition", "value": 1 } ],
+    "each": { "improvised_pipe": 1, "flashlight": 1, "medical_kit": 2, "tactical_armor_vest": 1 },
+    "once": { "assault_rifle": 2, "ammo_rifle": 6, "shotgun": 1, "ammo_shotgun": 4, "pistol": 1, "ammo_pistol": 4, "heavy_wrench": 2, "handheld_radio": 1, "repair_kit": 3 } },
+
+  "on_load": [
+    { "action": "clear_blocker", "anchor": "tunnel.blast_door", "instant": true },
+    { "action": "hold_train", "anchor": "sunrise.final_stop" },
+    { "action": "set_weather", "weather": "thunder", "seconds": 8 },
+    { "action": "set_music", "state": "boss" },
+    { "action": "begin_sequence", "id": "colossus", "max_s": 1200 },
+    { "action": "give_supply", "anchor_or_part": "2/supply_locker", "items": { "ammo_turret": 6, "ammo_rifle": 6, "ammo_shotgun": 4, "coolant_canister": 5, "repair_kit": 4, "medical_kit": 5, "fuel_canister": 2 }, "top_up": true },
+    { "action": "spawn_boss", "anchor": "canyon.colossus_spawn", "boss_id": "colossus", "mode": "fight", "lane_anchors": ["canyon.colossus_lane_right", "canyon.colossus_lane_left", "tunnel.collapse_zone"], "tag": "colossus", "delay_s": 1 },
+    { "action": "chapter_card", "duration_s": 5, "delay_s": 1 }
+  ],
+
+  "objectives": [
+    { "id": "ch7_phase1", "markers": ["3/turret_mount"], "done": { "is": "train_past_s", "s": 5150 } },
+    { "id": "ch7_grapple", "markers": ["0/engine_panel", "0/boost"], "done": { "is": "train_past_s", "s": 5480 } },
+    { "id": "ch7_viaduct", "markers": ["0/boost", "3/turret_mount"], "done": { "is": "train_past_s", "s": 5850 } },
+    { "id": "ch7_blast_door", "markers": ["0/boost"], "done": { "is": "train_past_s", "s": 6187 } },
+    { "id": "ch7_coast", "markers": ["sunrise.final_stop"], "done": { "is": "train_stopped_at", "anchor": "sunrise.final_stop", "tol": 25 } },
+    { "id": "ch7_epilogue", "markers": ["sunrise.overlook_view"],
+      "done": { "all_of": [ { "is": "objective_done", "id": "ch7_coast" }, { "any_of": [
+        { "is": "player_in_box", "anchor": "sunrise.overlook_view", "count": 1, "radius": 7 }, { "is": "after", "seconds": 20, "since": "ch7_coast" } ] } ] } }
+  ],
+
+  "steps": [
+    { "id": "phase_1", "objectives": ["ch7_phase1"],
+      "timeouts": [ { "after_s": 40, "repeat_s": 45, "do": [ { "action": "hint", "text": "hint.lasttrain.ch7_drive", "if": { "is": "train_slower_than", "speed": 1.5 } } ] } ] },
+    { "id": "phase_2", "objectives": ["ch7_grapple"],
+      "timeouts": [ { "after_s": 60, "repeat_s": 45, "do": [ { "action": "hint", "text": "hint.lasttrain.ch7_drive", "if": { "is": "train_slower_than", "speed": 1.5 } } ] } ] },
+    { "id": "phase_3", "objectives": ["ch7_viaduct"],
+      "timeouts": [ { "after_s": 60, "repeat_s": 45, "do": [ { "action": "hint", "text": "hint.lasttrain.ch7_drive", "if": { "is": "train_slower_than", "speed": 1.5 } } ] } ] },
+    { "id": "tunnel", "objectives": ["ch7_blast_door"],
+      "timeouts": [ { "after_s": 60, "repeat_s": 45, "do": [ { "action": "hint", "text": "hint.lasttrain.ch7_drive", "if": { "is": "train_slower_than", "speed": 1.5 } } ] } ] },
+    { "id": "coast", "objectives": ["ch7_coast"],
+      "timeouts": [ { "after_s": 60, "do": [ { "action": "hint", "text": "hint.lasttrain.ch7_coast" } ] }, { "after_s": 240, "finish": true, "do": [] } ] },
+    { "id": "overlook", "objectives": ["ch7_epilogue"] }
+  ],
+
+  "triggers": [
+    { "id": "checkpoint", "when": { "is": "train_past_s", "s": 4620 }, "do": [ { "action": "save_checkpoint", "id": "cp_ch7_start", "anchor": "canyon.start_cp" } ] },
+    { "id": "phase_1", "when": { "is": "train_past_s", "s": 4660 }, "do": [ { "action": "play_radio", "sound_id": "radio.ch7_phase1" } ] },
+    { "id": "phase_2", "when": { "is": "train_past_s", "s": 5150 }, "do": [ { "action": "play_radio", "sound_id": "radio.ch7_grapple", "delay_s": 3 } ] },
+    { "id": "phase_3", "when": { "is": "train_past_s", "s": 5480 }, "do": [ { "action": "play_radio", "sound_id": "radio.ch7_viaduct", "delay_s": 2 } ] },
+    { "id": "arch_1", "when": { "is": "train_past_s", "s": 5600 },
+      "do": [ { "action": "trigger_collapse", "zone_anchor": "canyon.viaduct_collapse_zone", "pattern": "arches" }, { "action": "play_sound", "sound": "env.debris_crash", "anchor": "canyon.viaduct_collapse_zone", "volume": 8 } ] },
+    { "id": "arch_2", "when": { "is": "train_past_s", "s": 5695 },
+      "do": [ { "action": "play_sound", "sound": "env.debris_crash", "anchor": "canyon.viaduct_collapse_zone", "volume": 8 }, { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "canyon.viaduct_collapse_zone", "params": { "strength": 0.4, "seconds": 2 } } ] },
+    { "id": "arch_3", "when": { "is": "train_past_s", "s": 5765 },
+      "do": [ { "action": "play_sound", "sound": "env.debris_crash", "anchor": "canyon.viaduct_collapse_zone", "volume": 8 } ] },
+    { "id": "tunnel_checkpoint", "when": { "is": "train_past_s", "s": 5845 },
+      "do": [
+        { "action": "give_supply", "anchor_or_part": "2/supply_locker", "items": { "ammo_turret": 6, "ammo_rifle": 6, "ammo_shotgun": 4, "coolant_canister": 5, "repair_kit": 4, "medical_kit": 5, "fuel_canister": 2 }, "top_up": true },
+        { "action": "save_checkpoint", "id": "cp_ch7_tunnel", "anchor": "tunnel.entry_cp" } ] },
+    { "id": "mouth", "when": { "is": "train_past_s", "s": 5850 },
+      "do": [
+        { "action": "set_weather", "weather": "clear", "seconds": 3 },
+        { "action": "set_prop", "anchor": "tunnel.collapse_zone", "mode": "fault", "radius": 220 },
+        { "action": "play_radio", "sound_id": "radio.ch7_tunnel", "delay_s": 3 } ] },
+    { "id": "ribs_1", "when": { "is": "train_past_s", "s": 5950 }, "do": [ { "action": "trigger_collapse", "zone_anchor": "tunnel.collapse_zone", "pattern": "ribs" }, { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "tunnel.collapse_zone", "params": { "strength": 0.6, "seconds": 3 } } ] },
+    { "id": "door_ahead", "when": { "is": "train_past_s", "s": 6020 }, "do": [ { "action": "play_radio", "sound_id": "radio.ch7_door" }, { "action": "play_sound", "sound": "env.debris_crash", "anchor": "tunnel.collapse_zone", "volume": 6 } ] },
+    { "id": "ribs_3", "when": { "is": "train_past_s", "s": 6100 }, "do": [ { "action": "play_sound", "sound": "env.debris_crash", "anchor": "tunnel.collapse_zone", "volume": 6 }, { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "tunnel.collapse_zone", "params": { "strength": 0.6, "seconds": 2 } } ] },
+    { "id": "door_slams", "when": { "is": "train_past_s", "s": 6187 },
+      "do": [
+        { "action": "set_blocker", "anchor": "tunnel.blast_door" },
+        { "action": "play_sound", "sound": "env.blast_door_slam", "anchor": "tunnel.blast_door", "volume": 8 },
+        { "action": "play_fx", "fx_id": "fx.dust_cloud", "anchor": "tunnel.blast_door" },
+        { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "tunnel.blast_door", "params": { "strength": 1.0, "seconds": 2.5 } },
+        { "action": "end_sequence" },
+        { "action": "despawn", "tag": "colossus", "delay_s": 7 },
+        { "action": "play_radio", "sound_id": "radio.ch7_silence", "delay_s": 5 } ] },
+    { "id": "sunrise", "when": { "is": "train_past_s", "s": 6280 },
+      "do": [
+        { "action": "train_event", "type": "set_speed_cap", "value": 6, "source": "sunrise" },
+        { "action": "set_weather", "time": 23400, "weather": "clear", "fog_rgb": "#E8B88A", "near": 45, "far": 220, "seconds": 9 },
+        { "action": "set_music", "state": "ending" },
+        { "action": "play_radio", "sound_id": "radio.ch7_sunrise", "delay_s": 9 } ] },
+    { "id": "farewell", "when": { "is": "objective_done", "id": "ch7_coast" }, "do": [ { "action": "play_radio", "sound_id": "radio.ch7_farewell", "delay_s": 6 } ] }
+  ],
+
+  "choices": [
+    { "id": "ch7_viaduct", "options": [
+      { "id": "boost", "when": { "all_of": [ { "is": "train_past_s", "s": 5480 }, { "not": { "is": "train_past_s", "s": 5850 } }, { "is": "train_value", "key": "0/boost", "at_least": 0.05 } ] } },
+      { "id": "volley", "when": { "is": "train_past_s", "s": 5850 } } ] }
+  ]
+}

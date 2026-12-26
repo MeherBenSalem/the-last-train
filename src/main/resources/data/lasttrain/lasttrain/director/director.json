@@ -1,0 +1,69 @@
+{
+  "tuning": {
+    "stragglerDistance": 80,
+    "strandedDistance": 140,
+    "stragglerSeconds": 15,
+    "itemSeconds": 10,
+    "leaverSeconds": 20,
+    "calmSeconds": 40,
+    "fightsPerChapter": 1,
+    "moodsPerChapter": 3,
+    "moodGapSeconds": 35
+  },
+  "basics": [
+    { "any": ["ammo_pistol", "ammo_shotgun", "ammo_rifle"], "give": { "ammo_pistol": 3, "ammo_shotgun": 2 }, "whenHurt": false },
+    { "any": ["medical_kit"], "give": { "medical_kit": 2 }, "whenHurt": true }
+  ],
+  "encounters": [
+    { "id": "depot_metal", "chapter": 1, "from_s": 0, "to_s": 112, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "infected.door_bang", "anchor": "depot.spawn_breach_west", "volume": 2 },
+      { "action": "play_sound", "sound": "infected.door_bang", "anchor": "depot.spawn_breach_west", "volume": 2.4, "delay_s": 1.4 } ] },
+    { "id": "depot_scream", "chapter": 1, "from_s": 0, "to_s": 112, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "infected.scream_distant", "anchor": "depot.spawn_yard_chase", "volume": 5 } ] },
+    { "id": "depot_spark", "chapter": 1, "from_s": 0, "to_s": 112, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "ambient.electric_arc", "anchor": "depot.battery_shelf", "volume": 1.5 },
+      { "action": "play_fx", "fx_id": "fx.electrical_arc", "anchor": "depot.battery_shelf" } ] },
+
+    { "id": "city_blast", "chapter": 2, "from_s": 760, "to_s": 1100, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "ambient.explosion_far", "anchor": "city.explosion_building", "volume": 8 },
+      { "action": "play_fx", "fx_id": "fx.explosion_distant", "anchor": "city.explosion_building" } ] },
+    { "id": "city_screams", "chapter": 2, "from_s": 400, "to_s": 900, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "infected.scream_distant", "anchor": "city.rooftop_watchers_b", "volume": 6 },
+      { "action": "play_sound", "sound": "infected.scream_distant", "anchor": "city.explosion_building", "volume": 6, "delay_s": 3.5 } ] },
+    { "id": "city_glass", "chapter": 2, "from_s": 790, "to_s": 850, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "ambient.glass_crunch", "anchor": "city.maint_entrance", "volume": 1.6 } ] },
+    { "id": "city_strays", "chapter": 2, "from_s": 790, "to_s": 850, "kind": "fight", "do": [
+      { "action": "spawn_wave", "anchor": "city.spawn_alley_right", "mob": "crawler", "count": 2, "cap": 6, "target": "player", "tag": "stray" } ] },
+
+    { "id": "forest_presence", "chapter": 3, "from_s": 1260, "to_s": 1790, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "stalker.presence", "anchor": "forest.stalker_spawn_south", "volume": 5 } ] },
+    { "id": "forest_mimic", "chapter": 3, "from_s": 1690, "to_s": 1790, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "stalker.mimic", "anchor": "forest.stalker_spawn_north", "volume": 3 } ] },
+    { "id": "forest_breath", "chapter": 3, "from_s": 1690, "to_s": 1790, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "stalker.breath", "anchor": "forest.fuel_can_shed", "volume": 1.8 } ] },
+    { "id": "forest_strays", "chapter": 3, "from_s": 1690, "to_s": 1790, "kind": "fight", "do": [
+      { "action": "spawn_wave", "anchor": "forest.spawn_woods_ambush", "mob": "infected", "variant": "civilian", "count": 2, "cap": 6, "target": "player", "tag": "stray" } ] },
+
+    { "id": "checkpoint_alarm", "chapter": 4, "from_s": 2300, "to_s": 2420, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "ambient.alarm_military", "anchor": "military.gate_override", "volume": 3 } ] },
+    { "id": "checkpoint_arc", "chapter": 4, "from_s": 2300, "to_s": 2420, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "ambient.electric_arc", "anchor": "military.lab_entrance", "volume": 1.6 },
+      { "action": "play_fx", "fx_id": "fx.electrical_arc", "anchor": "military.lab_entrance" } ] },
+    { "id": "checkpoint_strays", "chapter": 4, "from_s": 2300, "to_s": 2420, "kind": "fight", "do": [
+      { "action": "spawn_wave", "anchor": "military.spawn_lab_infected", "mob": "infected", "variant": "hazmat", "count": 2, "cap": 6, "target": "player", "tag": "stray" } ] },
+
+    { "id": "valley_thunder", "chapter": 5, "from_s": 2900, "to_s": 3700, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "ambient.thunder_near", "anchor": "valley.toxic_fog_zone", "volume": 8 } ] },
+    { "id": "valley_steel", "chapter": 5, "from_s": 3500, "to_s": 3700, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "ambient.machinery", "anchor": "valley.gantry_spawn_b", "volume": 3 } ] },
+
+    { "id": "evac_steps", "chapter": 6, "from_s": 4500, "to_s": 4590, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "colossus.step", "anchor": "evac.colossus_reveal", "volume": 5 },
+      { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "evac.colossus_reveal", "params": { "strength": 0.12, "seconds": 0.8 } },
+      { "action": "play_sound", "sound": "colossus.step", "anchor": "evac.colossus_reveal", "volume": 5, "delay_s": 1.7 } ] },
+    { "id": "evac_groan", "chapter": 6, "from_s": 4500, "to_s": 4590, "kind": "mood", "do": [
+      { "action": "play_sound", "sound": "ambient.debris_small", "anchor": "evac.tremor_debris_zone", "volume": 2.5 } ] },
+    { "id": "evac_strays", "chapter": 6, "from_s": 4500, "to_s": 4590, "kind": "fight", "do": [
+      { "action": "spawn_wave", "anchor": "evac.spawn_concourse_right", "mob": "runner", "count": 2, "cap": 6, "target": "player", "tag": "stray" } ] }
+  ]
+}

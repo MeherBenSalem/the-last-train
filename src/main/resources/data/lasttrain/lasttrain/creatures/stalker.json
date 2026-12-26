@@ -1,0 +1,12 @@
+{
+  "health": 90, "damage": 8, "knockback_resistance": 0.7, "stagger_at": 1000,
+  "reach": 2.3, "attack_pause_s": 2,
+  "walk": 1.7, "run": 6, "chase": 7.2, "chase_top": 7.2, "aboard": 2, "climb": 1, "leave_below": 100,
+  "sight": 48, "hearing": 1.5, "memory_s": 30,
+  "door_damage": 0, "window_damage": 0,
+  "grip": 1, "fall_harm": 0,
+  "watch_min": 17, "watch_max": 30, "watch_s": 7, "stare_s": 0.8, "glimpse_s": 0.6,
+  "quiet_s": 7, "light_fear_s": 18, "light_held_s": 0.6, "mimic_s": 11,
+  "charge_from": 11, "warning_s": 2.2, "charge_s": 4,
+  "isolation": 12, "breaks_off_at": 8, "leaves_health": 3
+}

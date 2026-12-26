@@ -1,0 +1,84 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+version = mod_version
+group = mod_group
+base { archivesName = mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenCentral()
+    exclusiveContent {
+        forRepository { maven { url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' } }
+        filter { includeGroupByRegex 'software\\.bernie.*' }
+    }
+    exclusiveContent {
+        forRepository { maven { url = 'https://maven.maxhenkel.de/repository/public' } }
+        filter { includeGroup 'de.maxhenkel.voicechat' }
+    }
+}
+
+neoForge {
+    version = neo_version
+    parchment {
+        mappingsVersion = parchment_mappings
+        minecraftVersion = parchment_minecraft
+    }
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+        configureEach { logLevel = org.slf4j.event.Level.INFO }
+    }
+    mods { "${mod_id}" { sourceSet sourceSets.main } }
+    unitTest {
+        enable()
+        testedMod = mods."${mod_id}"
+    }
+}
+
+dependencies {
+    implementation "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}"
+    compileOnly "de.maxhenkel.voicechat:voicechat-api:${voicechat_api_version}"
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+// Each team keeps its own language file; they are merged into one here.
+def mergeLang = tasks.register('mergeLang') {
+    def src = fileTree('src/main/lang') { include '*.json' }
+    def out = layout.buildDirectory.file('generated/lang/assets/lasttrain/lang/en_us.json')
+    inputs.files src
+    outputs.file out
+    doLast {
+        def merged = new TreeMap()
+        src.files.sort().each { f ->
+            new groovy.json.JsonSlurper().parse(f).each { k, v ->
+                if (merged.containsKey(k)) throw new GradleException("Duplicate language key ${k} in ${f.name}")
+                merged[k] = v
+            }
+        }
+        out.get().asFile.parentFile.mkdirs()
+        out.get().asFile.setText(groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(merged)), 'UTF-8')
+    }
+}
+sourceSets.main.resources.srcDir files(layout.buildDirectory.dir('generated/lang')).builtBy(mergeLang)
+
+tasks.named('processResources') {
+    def props = [mod_id: mod_id, mod_name: mod_name, mod_version: mod_version, neo_version: neo_version, minecraft_version: minecraft_version]
+    inputs.properties props
+    // One mixin config per team, listed automatically.
+    def mixins = fileTree('src/main/resources') { include 'lasttrain.*.mixins.json' }.files*.name.sort()
+    inputs.property 'mixins', mixins
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand props + [mixin_blocks: mixins.collect { "[[mixins]]\nconfig=\"${it}\"\n" }.join('\n')]
+    }
+}
+tasks.named('test') {
+    useJUnitPlatform()
+    maxHeapSize = '1536m'
+    testLogging { events 'failed'; exceptionFormat 'full' }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

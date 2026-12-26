@@ -1,0 +1,14 @@
+{
+ "about": "Particle number, density and distance come from the player's settings (configuration.ClientSettings). Here: how full the pool may be before a class stops spawning ('share'), its distance factor ('reach'), and what else each preset draws.",
+ "classes": {
+  "LOW": {"share": 0.6, "reach": 0.55},
+  "MED": {"share": 0.78, "reach": 0.85},
+  "HIGH": {"share": 0.92, "reach": 1.2},
+  "CRITICAL": {"share": 1.0, "reach": 5.0}
+ },
+ "presets": {
+  "PERFORMANCE": {"rain": 700, "flakes": 220, "lights": 5, "pieces": 24, "chips": 90, "mist_sprites": 0},
+  "CINEMATIC": {"rain": 2400, "flakes": 700, "lights": 18, "pieces": 64, "chips": 260, "mist_sprites": 26},
+  "ULTRA": {"rain": 4800, "flakes": 1400, "lights": 32, "pieces": 128, "chips": 520, "mist_sprites": 48}
+ }
+}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/cube","textures":{"particle":"lasttrain:block/corrugated_rust_3","down":"lasttrain:block/corrugated_rust_end","up":"lasttrain:block/corrugated_rust_end","north":"lasttrain:block/corrugated_rust_3","south":"lasttrain:block/corrugated_rust_3","west":"lasttrain:block/corrugated_rust_3","east":"lasttrain:block/corrugated_rust_3"}}

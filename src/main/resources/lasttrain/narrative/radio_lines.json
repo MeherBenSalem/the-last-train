@@ -1,0 +1,415 @@
+[
+ {
+  "id": "ch1_wake",
+  "speaker": "Dispatch",
+  "text": "This is the emergency rail service. The final evacuation convoy leaves Military Extraction in sixty minutes. If you can hear this, follow the line east. This message repeats.",
+  "mood": "flat, tired",
+  "degradation": 0.04
+ },
+ {
+  "id": "ch1_status",
+  "speaker": "Yardmaster",
+  "text": "Somebody's moving up there. Good. Listen. The diesel in bay two still turns over. Her name's Marigold. She wants a battery and two cans of fuel.",
+  "mood": "calm, relieved",
+  "degradation": 0.08
+ },
+ {
+  "id": "ch1_battery_hint",
+  "speaker": "Yardmaster",
+  "text": "Battery's on the rack in the back bay. It's a heavy one. Don't drop it on your foot, there's nobody left to stitch you.",
+  "mood": "calm",
+  "degradation": 0.08
+ },
+ {
+  "id": "ch1_fuel_hint",
+  "speaker": "Yardmaster",
+  "text": "Fuel's in the wire cage by the gate. Two cans gets you out of my yard. After that you're running on faith.",
+  "mood": "calm",
+  "degradation": 0.09
+ },
+ {
+  "id": "ch1_ignite_hint",
+  "speaker": "Yardmaster",
+  "text": "That's all she needs. Flip the ignition in the cab. Be ready, though. She's loud, and they aren't deaf.",
+  "mood": "quiet, wary",
+  "degradation": 0.1
+ },
+ {
+  "id": "ch1_breach",
+  "speaker": "Yardmaster",
+  "text": "That woke them. They're coming through the west wall! Somebody get on that gate lever!",
+  "mood": "urgent",
+  "degradation": 0.12
+ },
+ {
+  "id": "ch1_gate_hint",
+  "speaker": "Yardmaster",
+  "text": "The lever's beside the gate. Yellow box. Pull it down and hold it till she bites!",
+  "mood": "urgent",
+  "degradation": 0.12
+ },
+ {
+  "id": "ch1_depart",
+  "speaker": "Yardmaster",
+  "text": "Gate's up and the fence is gone. Everybody aboard! Let the brake off and roll!",
+  "mood": "urgent",
+  "degradation": 0.14
+ },
+ {
+  "id": "ch1_hello",
+  "speaker": "Dispatch",
+  "text": "Wait. Is that an engine? This is Dispatch, at Summit Relay. My name's Wren. I've read that message out for nine days. You're the first wheels I've heard.",
+  "mood": "tired, startled",
+  "degradation": 0.15
+ },
+ {
+  "id": "ch2_secret",
+  "speaker": "Yardmaster",
+  "text": "Yard channel. She can't hear us on this one. Do me a favour. Don't tell Wren I'm out on the line. She thinks I'm in the shelter with the others. There are no others.",
+  "mood": "quiet, tired",
+  "degradation": 0.18
+ },
+ {
+  "id": "ch2_switch",
+  "speaker": "Yardmaster",
+  "text": "Ease her down. The freight switch is jammed ahead. Get into the maintenance building and put the power back, then throw the lever in the signal tower.",
+  "mood": "command",
+  "degradation": 0.2
+ },
+ {
+  "id": "ch2_breaker_hint",
+  "speaker": "Yardmaster",
+  "text": "Breaker's in the basement, right side of the track. I know. I wouldn't want to go down there either.",
+  "mood": "command",
+  "degradation": 0.21
+ },
+ {
+  "id": "ch2_route_hint",
+  "speaker": "Yardmaster",
+  "text": "Your call at that console. Light up the yard so you can see them, or go dark, throw it faster, and crack open the crane bay.",
+  "mood": "command",
+  "degradation": 0.22
+ },
+ {
+  "id": "ch2_fuse",
+  "speaker": "Yardmaster",
+  "text": "You've blown a fuse on the train. Second car. There should be spares with the crates by the platform.",
+  "mood": "urgent",
+  "degradation": 0.24
+ },
+ {
+  "id": "ch2_overrun",
+  "speaker": "Yardmaster",
+  "text": "Tower's live! Watch the alley, watch the plaza. They're coming round behind you!",
+  "mood": "urgent",
+  "degradation": 0.25
+ },
+ {
+  "id": "ch2_clear",
+  "speaker": "Dispatch",
+  "text": "I had a man on this frequency on Tuesday. He got as far as the boulevard. You're past the boulevard. Keep going.",
+  "mood": "tired, warm",
+  "degradation": 0.27
+ },
+ {
+  "id": "ch3_entry",
+  "speaker": "Dispatch",
+  "text": "I lose most people in the trees. So stay with me. If you can't talk, just click the button. One click, I'm here.",
+  "mood": "quiet, nervous",
+  "degradation": 0.29
+ },
+ {
+  "id": "ch3_leak",
+  "speaker": "Yardmaster",
+  "text": "Smell that? That's your fuel going on the ballast. The line's split in the second car. Get a wrench on it.",
+  "mood": "strained",
+  "degradation": 0.31
+ },
+ {
+  "id": "ch3_stall",
+  "speaker": "Dispatch",
+  "text": "Your pressure's gone. You're stopping, aren't you. There's an old filling station right beside you. Take the lights with you. Please.",
+  "mood": "strained",
+  "degradation": 0.33
+ },
+ {
+  "id": "ch3_fuel_hint",
+  "speaker": "Yardmaster",
+  "text": "Three cans lying about in the dark, if you're quiet. Or there's a tanker with a pump. It'll fill you in one go, and everything in that wood will hear it.",
+  "mood": "quiet",
+  "degradation": 0.35
+ },
+ {
+  "id": "ch3_mimic",
+  "speaker": "Unknown",
+  "text": "One click. I'm here. One click. I'm here. Come out where I can see you.",
+  "mood": "flat, whisper",
+  "degradation": 0.52
+ },
+ {
+  "id": "ch3_mimic_warning",
+  "speaker": "Dispatch",
+  "text": "That wasn't me. I haven't touched the key in four minutes. Stay in your lights. Don't answer it.",
+  "mood": "terrified, whisper",
+  "degradation": 0.38
+ },
+ {
+  "id": "ch3_reserve",
+  "speaker": "Yardmaster",
+  "text": "There's a crate by the kerb, near the canopy. I left it for a bad day. I'd say this is one.",
+  "mood": "tired",
+  "degradation": 0.39
+ },
+ {
+  "id": "ch3_restart",
+  "speaker": "Yardmaster",
+  "text": "That's enough fuel. Get in the cab and start her. It hates the headlamps. Give it the headlamps.",
+  "mood": "strained",
+  "degradation": 0.4
+ },
+ {
+  "id": "ch3_military",
+  "speaker": "Dispatch",
+  "text": "You're out. I can breathe. I've picked up a beacon ahead of you, checkpoint zero seven. Same words, over and over. Nobody's changed the tape.",
+  "mood": "quiet, hopeful",
+  "degradation": 0.42
+ },
+ {
+  "id": "ch4_checkpoint",
+  "speaker": "Checkpoint",
+  "text": "Welcome to checkpoint zero seven. You are safe. Lockdown is in effect. The armory and the laboratory are closed. You are safe. You are safe.",
+  "mood": "automated",
+  "degradation": 0.49
+ },
+ {
+  "id": "ch4_generator_hint",
+  "speaker": "Yardmaster",
+  "text": "No power, no gate. The generator's under your feet. Down the bunker stairs, all the way to the end.",
+  "mood": "grim",
+  "degradation": 0.5
+ },
+ {
+  "id": "ch4_containment",
+  "speaker": "Checkpoint",
+  "text": "Power restored. Thank you. Subject nine is awake. Subject nine is awake. Please do not run. It likes it when you run.",
+  "mood": "automated",
+  "degradation": 0.56
+ },
+ {
+  "id": "ch4_brute_down",
+  "speaker": "Yardmaster",
+  "text": "You put that down? You four? There's a vault at the back of the lab. They won't be needing what's in it.",
+  "mood": "tired, awed",
+  "degradation": 0.54
+ },
+ {
+  "id": "ch4_upgrades",
+  "speaker": "Yardmaster",
+  "text": "Weld it all on. The engine kit first. I spent thirty years keeping that locomotive pretty. Make her ugly. Make her mean.",
+  "mood": "warm, tired",
+  "degradation": 0.53
+ },
+ {
+  "id": "ch4_gate_hint",
+  "speaker": "Yardmaster",
+  "text": "The override's in the guard booth, by the gate. Hit it when you're ready to go, and not before.",
+  "mood": "strained",
+  "degradation": 0.54
+ },
+ {
+  "id": "ch4_evac_warning",
+  "speaker": "Dispatch",
+  "text": "I called the evacuation desk again. Somebody picked up. They didn't speak. I could hear them breathing. I can't confirm there's a convoy. Come east anyway.",
+  "mood": "afraid",
+  "degradation": 0.57
+ },
+ {
+  "id": "ch5_entry",
+  "speaker": "Dispatch",
+  "text": "Shut the doors before the green fog. People were calling me from down in that valley, all last week. They all said the same word. I turned them off.",
+  "mood": "afraid, tired",
+  "degradation": 0.61
+ },
+ {
+  "id": "ch5_overheat",
+  "speaker": "Yardmaster",
+  "text": "She's boiling! Coolant in the port, wrench on the manifold, second car. You can't push a hot engine.",
+  "mood": "urgent",
+  "degradation": 0.63
+ },
+ {
+  "id": "ch5_rockslide",
+  "speaker": "Yardmaster",
+  "text": "Track's buried. Winch it clear with the crane, slow and clean. Or there's a charge, and you put the plough through what's left.",
+  "mood": "strained",
+  "degradation": 0.65
+ },
+ {
+  "id": "ch5_horde",
+  "speaker": "Unknown",
+  "text": "We can hear the wheels. We can hear the wheels. Wait for us. Wait for us.",
+  "mood": "flat, quiet",
+  "degradation": 0.74
+ },
+ {
+  "id": "ch5_walk",
+  "speaker": "Yardmaster",
+  "text": "I took the handcar on ahead. Somebody had to look at the bridge before you put a train on it. The bolts are gone. She'll hold you once, if you're quick. Wren's my girl. I should have said.",
+  "mood": "exhausted, quiet",
+  "degradation": 0.67
+ },
+ {
+  "id": "ch5_bridge",
+  "speaker": "Yardmaster",
+  "text": "I see your lamp! Don't brake! Don't you brake, whatever happens behind you! Come on, Marigold! Come on, come",
+  "mood": "panic",
+  "degradation": 0.7
+ },
+ {
+  "id": "ch5_silence",
+  "speaker": "Dispatch",
+  "text": "Who was that? On the yard channel. Somebody say something. He told me he was in the shelter. He told me it was warm.",
+  "mood": "shaken, quiet",
+  "degradation": 0.72
+ },
+ {
+  "id": "ch6_arrive",
+  "speaker": "Dispatch",
+  "text": "You should be able to see the floodlights by now. You should be able to see people. Tell me you can see people.",
+  "mood": "exhausted, quiet",
+  "degradation": 0.74
+ },
+ {
+  "id": "ch6_no_rescue",
+  "speaker": "Flight recorder",
+  "text": "Evacuation aborted. We lost containment. We put four hundred on the platform, and something woke up under the hangar. Nobody is coming. If you have a train, take the emergency tunnel, through the mountain.",
+  "mood": "dying, exhausted",
+  "degradation": 0.78
+ },
+ {
+  "id": "ch6_truth",
+  "speaker": "Dispatch",
+  "text": "So I've been sending people there. Nine days. All right. All right. Switch, tunnel power, blast door. Get those three going, and I'll light the line to the mountain.",
+  "mood": "quiet, shaken",
+  "degradation": 0.79
+ },
+ {
+  "id": "ch6_system_one",
+  "speaker": "Dispatch",
+  "text": "One's up. Did the ground just move? It moved here too.",
+  "mood": "strained",
+  "degradation": 0.8
+ },
+ {
+  "id": "ch6_system_two",
+  "speaker": "Dispatch",
+  "text": "That's two. There's something on your channel, under the static. It's very big, and it's breathing in.",
+  "mood": "afraid",
+  "degradation": 0.82
+ },
+ {
+  "id": "ch6_run",
+  "speaker": "Dispatch",
+  "text": "Run! Get back on the train! Run!",
+  "mood": "panic",
+  "degradation": 0.84
+ },
+ {
+  "id": "ch7_phase1",
+  "speaker": "Dispatch",
+  "text": "Throttle wide open! It's alongside you! There's light under the skin at its shoulders. Shoot the light!",
+  "mood": "urgent",
+  "degradation": 0.87
+ },
+ {
+  "id": "ch7_grapple",
+  "speaker": "Dispatch",
+  "text": "It's got hold of the cars! Hit the chest! Fix that engine, and boost! Don't let it stop you!",
+  "mood": "panic",
+  "degradation": 0.93
+ },
+ {
+  "id": "ch7_viaduct",
+  "speaker": "Dispatch",
+  "text": "I can see you both from the ridge! Burn the boost and outrun it, or slow down and hurt it. Just don't do neither!",
+  "mood": "desperate",
+  "degradation": 0.91
+ },
+ {
+  "id": "ch7_tunnel",
+  "speaker": "Unknown",
+  "text": "One click. I'm here. Wait for us. Wait for us. It was warm. It was warm.",
+  "mood": "flat, whisper",
+  "degradation": 0.97
+ },
+ {
+  "id": "ch7_door",
+  "speaker": "Dispatch",
+  "text": "I've got the blast door! I can hold it till your last car's through! Boost, boost, boost!",
+  "mood": "desperate",
+  "degradation": 0.95
+ },
+ {
+  "id": "ch7_silence",
+  "speaker": "Dispatch",
+  "text": "Train, this is Dispatch. The door's down. Are you there? If you can't talk, just click the button.",
+  "mood": "quiet, afraid",
+  "degradation": 0.35
+ },
+ {
+  "id": "ch7_sunrise",
+  "speaker": "Dispatch",
+  "text": "There you are. That's Marigold. My dad always said he'd bring her round that bend one morning, to show me the river. She's right on time.",
+  "mood": "quiet, warm",
+  "degradation": 0.1
+ },
+ {
+  "id": "ch7_farewell",
+  "speaker": "Dispatch",
+  "text": "This is Wren, at Summit Relay. I'm not going to read the message today. The last train is in. The kettle's on. Come up when you're ready.",
+  "mood": "quiet, tired",
+  "degradation": 0.05
+ },
+ {
+  "id": "any_resupply",
+  "speaker": "Dispatch",
+  "text": "You're running on empty. Try the locker in the living car. People used to hide things in there.",
+  "mood": "tired",
+  "degradation": 0.3
+ },
+ {
+  "id": "any_straggler",
+  "speaker": "Dispatch",
+  "text": "Hold on, I'm counting voices. One of you got left behind. Is everybody on the train now?",
+  "mood": "nervous",
+  "degradation": 0.35
+ },
+ {
+  "id": "any_downed",
+  "speaker": "Dispatch",
+  "text": "Somebody's gone quiet. Get to them. They've still got time if you go now.",
+  "mood": "urgent",
+  "degradation": 0.32
+ },
+ {
+  "id": "any_restore",
+  "speaker": "Dispatch",
+  "text": "No. No, not again. Wake up. Come on. I'm still here. Wake up.",
+  "mood": "shaken, quiet",
+  "degradation": 0.4
+ },
+ {
+  "id": "any_driver",
+  "speaker": "Yardmaster",
+  "text": "She won't drive herself. Brake off, throttle forward. Any of you will do.",
+  "mood": "gruff, tired",
+  "degradation": 0.2
+ },
+ {
+  "id": "any_quiet",
+  "speaker": "Dispatch",
+  "text": "Still here. Just listening. It's nice, hearing the wheels.",
+  "mood": "quiet, tired",
+  "degradation": 0.3
+ }
+]

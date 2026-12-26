@@ -1,0 +1,10 @@
+{
+  "about": "Blocks that come alive wherever they stand in the world. The value is a scenery item without a place; 'dy' is the height above the block's lower face.",
+  "blocks": {
+    "minecraft:campfire": {"kind": "fire", "radius": 0.35, "dy": 0.45},
+    "minecraft:soul_campfire": {"kind": "fire", "radius": 0.35, "dy": 0.45},
+    "minecraft:magma_block": {"kind": "fire", "radius": 0.45, "dy": 1.0, "group": "fires"},
+    "minecraft:redstone_lamp": {"kind": "lamp", "flicker": 0.35, "radius": 9, "color": "#FFC27A", "dy": -0.1, "group": "lamps"},
+    "minecraft:lantern": {"kind": "lamp", "flicker": 0.08, "radius": 6, "color": "#FFB765", "dy": 0.3, "scale": 0.6}
+  }
+}

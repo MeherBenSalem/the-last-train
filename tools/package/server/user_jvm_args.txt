@@ -1,0 +1,5 @@
+# Memory for the server. 4 GB is enough for four players on the finished map.
+-Xms2G
+-Xmx4G
+-XX:+UseG1GC
+-XX:MaxGCPauseMillis=50

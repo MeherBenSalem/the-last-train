@@ -1,0 +1,18 @@
+{
+  "comment": "Speeds in metres per second, times in seconds, distances in blocks. Plates and body have health of their own.",
+  "health": 360,
+  "health_per_player": 0.45,
+  "plates": { "armor_left": 110, "armor_right": 110, "armor_chest": 140 },
+  "share": { "body": 0.45, "head": 0.75, "wound": 1.5, "core": 2.2, "stunned": 1.5, "other": 0.25 },
+  "walk": { "speed": 3.7, "angry_speed": 4.5, "turn": 7.0 },
+  "charge": {
+    "min_range": 6.5, "max_range": 28.0, "speed": 11.5, "turn": 0.7, "telegraph": 1.4, "lock": 0.35, "length": 34.0, "pause_min": 5.0, "pause_max": 8.0,
+    "damage": 9.0, "push": 1.05, "train_damage": 0.05, "stunned": 2.6, "stunned_bare": 4.4, "chain": 2
+  },
+  "slam": { "range": 6.0, "pause": 6.0, "direct": 2.9, "damage": 8.0, "ring_damage": 4.0, "ring_radius": 8.0, "bare_radius": 12.0, "ring_seconds": 0.7, "ring_lift": 0.42 },
+  "swipe": { "range": 3.9, "arc": 65.0, "pause": 2.8, "bare_pause": 1.8, "damage": 6.0, "push": 0.7, "close_in": 2.6, "after_slam": 1.0 },
+  "smash": { "pillar": 9, "height": 10, "hardest": 60.0, "slow": 0.55 },
+  "phase2_health": 0.7,
+  "phase3_health": 0.35,
+  "corpse_seconds": 9.0
+}

@@ -1,0 +1,217 @@
+{
+  "chapter": 8,
+  "title": "card.lasttrain.ch8.title",
+  "subtitle": "card.lasttrain.ch8.subtitle",
+  "retake": { "s": 6470, "speed": 0,
+    "train": [
+      { "action": "train_event", "type": "new_train" },
+      { "action": "train_event", "type": "install", "part": "0/battery_slot" },
+      { "action": "train_event", "type": "install", "part": "0/mount_engine" },
+      { "action": "train_event", "type": "install", "part": "3/mount_turret" },
+      { "action": "train_event", "type": "install", "part": "1/mount_booster" },
+      { "action": "train_event", "type": "install", "part": "0/mount_plow" },
+      { "action": "train_event", "type": "install", "part": "2/mount_armor" },
+      { "action": "train_event", "type": "set_fuel", "value": 0.6 },
+      { "action": "train_event", "type": "ignition", "value": 1 } ],
+    "each": { "improvised_pipe": 1, "flashlight": 1, "medical_kit": 2, "tactical_armor_vest": 1 },
+    "once": { "assault_rifle": 2, "ammo_rifle": 6, "shotgun": 1, "ammo_shotgun": 4, "pistol": 1, "ammo_pistol": 4, "heavy_wrench": 2, "handheld_radio": 1, "repair_kit": 2 } },
+
+  "on_load": [
+    { "action": "hold_train", "anchor": "sunrise.final_stop" },
+    { "action": "hold_train", "anchor": "haven.stop" },
+    { "action": "hold_train", "anchor": "haven.final_stop" },
+    { "action": "set_blocker", "anchor": "haven.sea_gate", "instant": true },
+    { "action": "give_supply", "anchor_or_part": "2/supply_locker", "items": { "ammo_turret": 6, "ammo_rifle": 6, "ammo_shotgun": 4, "coolant_canister": 2, "repair_kit": 4, "medical_kit": 5, "fuel_canister": 1 }, "top_up": true },
+    { "action": "set_music", "state": "suspense", "delay_s": 4 },
+    { "action": "play_sound", "sound": "radio.interference", "anchor": "sunrise.relay_console", "volume": 3, "delay_s": 3 }
+  ],
+  "on_finish": [ { "action": "despawn", "tag": "haven" }, { "action": "despawn", "tag": "haven_brute" } ],
+
+  "usables": [
+    { "anchor": "sunrise.relay_console", "id": "listen", "prompt": "interact.lasttrain.relay_listen", "hold_s": 2,
+      "on_start": [ { "action": "play_sound", "sound": "radio.squelch", "anchor": "sunrise.relay_console", "volume": 2 } ],
+      "on_done": [
+        { "action": "play_sound", "sound": "radio.distorted", "anchor": "sunrise.relay_console", "volume": 3 },
+        { "action": "story_note", "title": "note.lasttrain.relay.title", "text": "note.lasttrain.relay.text" } ] },
+    { "anchor": "sunrise.relay_console", "id": "antenna", "prompt": "interact.lasttrain.relay_antenna", "hold_s": 5,
+      "when": { "is": "interact_done", "anchor": "sunrise.relay_console", "id": "listen" },
+      "on_start": [
+        { "action": "play_sound", "sound": "ambient.switch_motor", "anchor": "sunrise.relay_console", "volume": 3 },
+        { "action": "play_sound", "sound": "radio.interference", "anchor": "sunrise.relay_console", "volume": 3 } ],
+      "on_done": [
+        { "action": "set_prop", "anchor": "sunrise.relay_console", "mode": "on" },
+        { "action": "morse", "text": "morse.lasttrain.haven_calls", "seconds": 20 } ] },
+    { "anchor": "haven.harbour_generator", "prompt": "interact.lasttrain.haven_generator", "hold_s": 4, "runs_s": 5, "takes": { "fuel_canister": 1 },
+      "on_start": [ { "action": "play_sound", "sound": "ambient.generator_start", "anchor": "haven.harbour_generator", "volume": 5 } ],
+      "on_done": [
+        { "action": "set_prop", "anchor": "haven.harbour_generator", "mode": "on", "radius": 7 },
+        { "action": "set_prop", "anchor": "haven.gate_winch", "mode": "on", "radius": 29 },
+        { "action": "play_sound", "sound": "ambient.power_restore", "anchor": "haven.gate_winch", "volume": 5 },
+        { "action": "hint", "text": "hint.lasttrain.ch8_power" } ] },
+    { "anchor": "haven.lighthouse_lamp", "prompt": "interact.lasttrain.haven_lamp", "hold_s": 6,
+      "on_done": [
+        { "action": "set_prop", "anchor": "haven.lighthouse_lamp", "mode": "on", "radius": 7 },
+        { "action": "fx.scenery", "group": "haven_lighthouse", "on": true },
+        { "action": "play_sound", "sound": "ambient.power_restore", "anchor": "haven.lighthouse_lamp", "volume": 8 },
+        { "action": "story_note", "title": "note.lasttrain.lighthouse.title", "text": "note.lasttrain.lighthouse.text", "anchor": "haven.lighthouse_lamp", "delay_s": 1 } ] },
+    { "anchor": "haven.gate_winch", "prompt": "interact.lasttrain.haven_winch", "hold_s": 2, "runs_s": 30, "guard": 6,
+      "needs": { "is": "interact_done", "anchor": "haven.harbour_generator" }, "refusal": "refuse.lasttrain.haven_no_power",
+      "on_start": [
+        { "action": "set_music", "state": "boss" },
+        { "action": "hint", "text": "hint.lasttrain.ch8_winch" },
+        { "action": "play_sound", "sound": "ambient.machinery", "anchor": "haven.gate_winch", "volume": 5 },
+        { "action": "play_sound", "sound": "infected.horde_loop", "anchor": "haven.spawn_line", "volume": 8 },
+        { "action": "spawn_wave", "anchor": "haven.spawn_line", "mob": "infected", "variant": "civilian", "count": 5, "cap": 14, "target": "train", "behaviour": "chase", "tag": "haven", "delay_s": 2 },
+        { "action": "spawn_boss", "anchor": "haven.brute_spawn", "boss_id": "brute", "lane_anchors": ["haven.brute_arena"], "tag": "haven_brute", "plates": false, "delay_s": 5 },
+        { "action": "spawn_wave", "anchor": "haven.spawn_road", "mob": "runner", "count": 4, "cap": 14, "target": "player", "tag": "haven", "delay_s": 9 },
+        { "action": "spawn_wave", "anchor": "haven.spawn_beach", "mob": "crawler", "count": 4, "cap": 14, "target": "player", "tag": "haven", "delay_s": 15,
+          "if": { "not": { "is": "choice_is", "choice": "ch8_light", "option": "first" } } } ],
+      "on_done": [
+        { "action": "clear_blocker", "anchor": "haven.sea_gate" },
+        { "action": "play_sound", "sound": "env.gate_roll", "anchor": "haven.sea_gate", "volume": 8 },
+        { "action": "despawn", "tag": "haven_brute" },
+        { "action": "hint", "text": "hint.lasttrain.ch8_gate_dark", "if": { "not": { "is": "interact_done", "anchor": "haven.lighthouse_lamp" } } } ] }
+  ],
+
+  "supplies": [
+    { "at": "haven.customs_store", "items": { "fuel_canister": 2, "ammo_rifle": 6, "ammo_shotgun": 4, "ammo_turret": 4, "medical_kit": 4, "repair_kit": 2 } },
+    { "at": "haven.chapel", "items": { "medical_kit": 3, "ammo_rifle": 3, "ammo_pistol": 3, "emergency_flare": 4 } }
+  ],
+
+  "objectives": [
+    { "id": "ch8_listen", "markers": ["sunrise.relay_console"], "done": { "is": "interact_done", "anchor": "sunrise.relay_console", "id": "listen" } },
+    { "id": "ch8_antenna", "markers": ["sunrise.relay_console"], "show": { "is": "objective_done", "id": "ch8_listen" },
+      "done": { "is": "interact_done", "anchor": "sunrise.relay_console", "id": "antenna" } },
+    { "id": "ch8_message", "done": { "is": "after", "seconds": 26, "since": "ch8_antenna" } },
+    { "id": "ch8_depart", "done": { "is": "train_past_s", "s": 6530 } },
+    { "id": "ch8_pass", "markers": ["3/turret_mount"], "done": { "is": "train_past_s", "s": 6800 } },
+    { "id": "ch8_gallery", "done": { "is": "train_past_s", "s": 6965 } },
+    { "id": "ch8_descent", "markers": ["haven.stop"], "done": { "is": "train_stopped_at", "anchor": "haven.stop", "tol": 25 } },
+    { "id": "ch8_generator", "markers": ["haven.harbour_generator"], "done": { "is": "interact_done", "anchor": "haven.harbour_generator" },
+      "needs": [ { "item": "fuel_canister", "count": 1, "source": "haven.customs_store", "key": true, "when": { "not": { "is": "interact_started", "anchor": "haven.harbour_generator" } } } ] },
+    { "id": "ch8_lamp", "markers": ["haven.lighthouse_lamp"], "done": { "is": "interact_done", "anchor": "haven.lighthouse_lamp" } },
+    { "id": "ch8_winch", "markers": ["haven.gate_winch"], "show": { "is": "objective_done", "id": "ch8_generator" },
+      "progress": { "goal": 30, "running": "haven.gate_winch" }, "done": { "is": "interact_done", "anchor": "haven.gate_winch" } },
+    { "id": "ch8_chapel", "optional": true, "markers": ["haven.chapel"], "done": { "is": "interact_done", "anchor": "haven.chapel" } },
+    { "id": "ch8_home", "markers": ["haven.final_stop"], "done": { "is": "train_stopped_at", "anchor": "haven.final_stop", "tol": 25 } },
+    { "id": "ch8_quay", "markers": ["haven.quay_view"],
+      "done": { "any_of": [ { "is": "player_in_box", "anchor": "haven.quay_view", "count": 1, "radius": 7 }, { "is": "after", "seconds": 35, "since": "ch8_home" } ] } },
+    { "id": "ch8_answer", "done": { "is": "after", "seconds": 18, "since": "ch8_quay" } }
+  ],
+
+  "steps": [
+    { "id": "relay", "objectives": ["ch8_listen", "ch8_antenna"],
+      "timeouts": [ { "after_s": 45, "repeat_s": 45, "do": [
+        { "action": "play_sound", "sound": "radio.interference", "anchor": "sunrise.relay_console", "volume": 4 }, { "action": "hint", "text": "hint.lasttrain.ch8_relay" } ] } ] },
+    { "id": "message", "objectives": ["ch8_message"],
+      "on_complete": [
+        { "action": "chapter_card", "duration_s": 6 },
+        { "action": "release_train", "anchor": "sunrise.final_stop" },
+        { "action": "train_event", "type": "clear_speed_cap", "source": "sunrise" },
+        { "action": "train_event", "type": "refuel", "value": 0.3 },
+        { "action": "set_music", "state": "exploration" } ] },
+    { "id": "depart", "objectives": ["ch8_depart"],
+      "timeouts": [ { "after_s": 40, "repeat_s": 45, "do": [ { "action": "hint", "text": "hint.lasttrain.ch8_drive", "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] },
+    { "id": "pass", "objectives": ["ch8_pass"],
+      "timeouts": [ { "after_s": 60, "repeat_s": 45, "do": [ { "action": "hint", "text": "hint.lasttrain.ch8_drive", "if": { "is": "train_slower_than", "speed": 1.5 } } ] } ] },
+    { "id": "gallery", "objectives": ["ch8_gallery"],
+      "timeouts": [ { "after_s": 60, "repeat_s": 45, "do": [ { "action": "hint", "text": "hint.lasttrain.ch8_drive", "if": { "is": "train_slower_than", "speed": 1.5 } } ] } ] },
+    { "id": "descent", "objectives": ["ch8_descent"],
+      "timeouts": [ { "after_s": 90, "repeat_s": 45, "do": [ { "action": "hint", "text": "hint.lasttrain.ch8_drive", "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] },
+    { "id": "gate", "objectives": ["ch8_generator", "ch8_lamp", "ch8_winch"], "also": ["ch8_chapel"],
+      "on_start": [
+        { "action": "hint", "text": "hint.lasttrain.ch8_gate" },
+        { "action": "play_sound", "sound": "infected.scream_distant", "anchor": "haven.spawn_beach", "volume": 8, "delay_s": 6 },
+        { "action": "set_music", "state": "combat", "delay_s": 8 },
+        { "action": "spawn_wave", "anchor": "haven.spawn_beach", "mob": "infected", "variant": "civilian", "count": 5, "cap": 12, "target": "player", "tag": "haven", "delay_s": 10 },
+        { "action": "spawn_wave", "anchor": "haven.spawn_beach", "mob": "crawler", "count": 2, "cap": 12, "target": "train", "tag": "haven", "delay_s": 20 } ],
+      "timeouts": [
+        { "after_s": 75, "repeat_s": 45, "do": [
+          { "action": "spawn_wave", "anchor": "haven.spawn_road", "mob": "infected", "variant": "depot_worker", "count": 3, "cap": 9, "target": "player", "tag": "haven" },
+          { "action": "spawn_wave", "anchor": "haven.spawn_line", "mob": "runner", "count": 2, "cap": 9, "target": "train", "tag": "haven", "delay_s": 6 } ] },
+        { "after_s": 100, "repeat_s": 90, "do": [ { "action": "hint", "text": "hint.lasttrain.ch8_gate" } ] } ],
+      "on_complete": [
+        { "action": "release_train", "anchor": "haven.stop" },
+        { "action": "train_event", "type": "set_speed_cap", "value": 5, "source": "haven" },
+        { "action": "despawn", "tag": "haven", "off_train": true, "delay_s": 12 },
+        { "action": "set_music", "state": "ending", "delay_s": 3 },
+        { "action": "hint", "text": "hint.lasttrain.ch8_open" } ] },
+    { "id": "home", "objectives": ["ch8_home"],
+      "timeouts": [ { "after_s": 40, "repeat_s": 45, "do": [ { "action": "hint", "text": "hint.lasttrain.ch8_open", "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] },
+    { "id": "quay", "objectives": ["ch8_quay"] },
+    { "id": "answer", "objectives": ["ch8_answer"],
+      "on_start": [ { "action": "morse", "text": "morse.lasttrain.haven_answers", "seconds": 9 } ],
+      "on_complete": [ { "action": "finish_adventure" } ] }
+  ],
+
+  "triggers": [
+    { "id": "checkpoint", "when": { "is": "train_past_s", "s": 6530 },
+      "do": [ { "action": "save_checkpoint", "id": "cp_ch8_start", "anchor": "pass.start_cp" }, { "action": "play_sound", "sound": "ambient.wind", "anchor": "pass.start_cp", "volume": 6 } ] },
+    { "id": "ridge_left", "when": { "is": "train_past_s", "s": 6550 },
+      "do": [
+        { "action": "begin_sequence", "id": "pass", "max_s": 120 },
+        { "action": "set_music", "state": "chase" },
+        { "action": "play_sound", "sound": "infected.scream_distant", "anchor": "pass.spawn_ridge_left", "volume": 8 },
+        { "action": "hint", "text": "hint.lasttrain.ch8_ridge" },
+        { "action": "spawn_wave", "anchor": "pass.spawn_ridge_left", "mob": "runner", "count": 5, "cap": 12, "spread": 6, "target": "train", "behaviour": "chase", "tag": "pass" } ] },
+    { "id": "ridge_right", "when": { "is": "train_past_s", "s": 6665 },
+      "do": [
+        { "action": "spawn_wave", "anchor": "pass.spawn_ridge_right", "mob": "runner", "count": 5, "cap": 12, "spread": 6, "target": "train", "behaviour": "chase", "tag": "pass" },
+        { "action": "spawn_wave", "anchor": "pass.spawn_ridge_right", "mob": "infected", "variant": "hazmat", "count": 3, "cap": 12, "target": "train", "behaviour": "chase", "tag": "pass", "delay_s": 3 } ] },
+    { "id": "avalanche", "when": { "is": "train_past_s", "s": 6800 },
+      "do": [
+        { "action": "play_sound", "sound": "env.debris_crash", "anchor": "pass.gallery_drop", "volume": 8 },
+        { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "pass.gallery_drop", "params": { "strength": 0.6, "seconds": 3 } },
+        { "action": "play_fx", "fx_id": "fx.dust_cloud", "anchor": "pass.gallery_drop" } ] },
+    { "id": "roof", "when": { "is": "train_past_s", "s": 6800 },
+      "do": [
+        { "action": "spawn_wave", "anchor": "pass.gallery_drop", "mob": "crawler", "count": 5, "cap": 20, "spread": 3, "interval_s": 0.3, "target": "train", "behaviour": "drop", "tag": "pass" },
+        { "action": "spawn_wave", "anchor": "pass.gallery_drop", "mob": "runner", "count": 2, "cap": 20, "spread": 3, "interval_s": 0.3, "target": "train", "behaviour": "drop", "tag": "pass", "delay_s": 2 } ] },
+    { "id": "lake_glimpse", "when": { "is": "train_past_s", "s": 6920 },
+      "do": [ { "action": "spawn_wave", "anchor": "pass.lake_stalker", "mob": "stalker", "behaviour": "glimpse", "count": 1, "cap": 20, "target": "train", "tag": "lake" } ] },
+    { "id": "lake", "when": { "is": "train_past_s", "s": 6970 },
+      "do": [
+        { "action": "end_sequence", "id": "pass" },
+        { "action": "set_music", "state": "suspense" },
+        { "action": "despawn", "tag": "pass", "off_train": true },
+        { "action": "hint", "text": "hint.lasttrain.ch8_lake", "delay_s": 2 } ] },
+    { "id": "coast", "when": { "is": "train_past_s", "s": 7200 },
+      "do": [
+        { "action": "despawn", "tag": "lake" },
+        { "action": "play_sound", "sound": "train.horn_blast", "part": "0/hull", "volume": 6, "delay_s": 3 },
+        { "action": "hint", "text": "hint.lasttrain.ch8_dark", "delay_s": 5 } ] },
+    { "id": "gate_checkpoint", "when": { "is": "train_stopped_at", "anchor": "haven.stop", "tol": 3 },
+      "do": [ { "action": "save_checkpoint", "id": "cp_ch8_haven", "anchor": "haven.stop" } ] },
+    { "id": "noise", "when": { "is": "interact_done", "anchor": "haven.harbour_generator" },
+      "comment": "The second wave comes to the noise of the engine.",
+      "do": [
+        { "action": "play_sound", "sound": "infected.horde_loop", "anchor": "haven.spawn_road", "volume": 8, "delay_s": 3 },
+        { "action": "spawn_wave", "anchor": "haven.spawn_road", "mob": "infected", "variant": "depot_worker", "count": 5, "cap": 12, "target": "player", "tag": "haven", "delay_s": 5 },
+        { "action": "spawn_wave", "anchor": "haven.spawn_beach", "mob": "runner", "count": 3, "cap": 12, "target": "train", "tag": "haven", "delay_s": 11 } ] },
+    { "id": "light", "when": { "is": "interact_done", "anchor": "haven.lighthouse_lamp" }, "do": [ { "action": "hint", "text": "hint.lasttrain.ch8_light", "delay_s": 7 } ] },
+    { "id": "store_note", "when": { "is": "interact_done", "anchor": "haven.customs_store" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.customs.title", "text": "note.lasttrain.customs.text", "anchor": "haven.customs_store" } ] },
+    { "id": "chapel_note", "when": { "is": "interact_done", "anchor": "haven.chapel" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.chapel.title", "text": "note.lasttrain.chapel.text", "anchor": "haven.chapel" } ] },
+    { "id": "windows", "when": { "is": "train_past_s", "s": 7610 },
+      "do": [
+        { "action": "set_prop", "anchor": "haven.final_stop", "mode": "on", "radius": 20 },
+        { "action": "set_prop", "anchor": "haven.final_stop", "mode": "on", "radius": 30, "delay_s": 2 },
+        { "action": "set_prop", "anchor": "haven.final_stop", "mode": "on", "radius": 42, "delay_s": 4 },
+        { "action": "set_prop", "anchor": "haven.final_stop", "mode": "on", "radius": 54, "delay_s": 6 },
+        { "action": "set_prop", "anchor": "haven.final_stop", "mode": "on", "radius": 66, "delay_s": 8 },
+        { "action": "set_prop", "anchor": "haven.final_stop", "mode": "on", "radius": 80, "delay_s": 10 },
+        { "action": "set_prop", "anchor": "haven.final_stop", "mode": "on", "radius": 98, "delay_s": 12 } ] },
+    { "id": "ship", "when": { "is": "objective_done", "id": "ch8_home" },
+      "do": [
+        { "action": "play_sound", "sound": "train.horn_blast", "part": "0/hull", "volume": 6, "delay_s": 2 },
+        { "action": "play_sound", "sound": "train.horn_blast", "anchor": "haven.quay_view", "volume": 10, "pitch": 0.5, "delay_s": 7 },
+        { "action": "hint", "text": "hint.lasttrain.ch8_ship", "delay_s": 8 } ] }
+  ],
+
+  "choices": [
+    { "id": "ch8_light", "options": [
+      { "id": "first", "when": { "is": "interact_done", "anchor": "haven.lighthouse_lamp" } },
+      { "id": "fire", "when": { "is": "interact_started", "anchor": "haven.gate_winch" } } ] }
+  ]
+}

@@ -1,0 +1,1 @@
+# Strings that look like sound ids but are something else. One per line; say what it is.

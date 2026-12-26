@@ -1,0 +1,6 @@
+{
+  "entity.lasttrain.infected": "Infected",
+  "entity.lasttrain.runner": "Runner",
+  "entity.lasttrain.crawler": "Crawler",
+  "entity.lasttrain.stalker": "Stalker"
+}

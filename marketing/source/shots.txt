@@ -1,0 +1,132 @@
+# The published pictures, chapter by chapter. Run with: python marketing/source/capture.py run marketing/source/shots.txt
+op Camera
+gamerule doMobSpawning false
+as lasttrain cinematic on
+
+as lasttrain chapter 1
+as lasttrain cinematic goto depot.cam_intro_pan
+wait 12
+shot depot
+cam 150 9 3 : 95 -1 2
+act {"action":"train_event","type":"install","part":"0/battery_slot"}
+act {"action":"train_event","type":"set_fuel","value":0.9}
+act {"action":"train_event","type":"ignition","value":1}
+act {"action":"train_event","type":"set_controls","headlights":true}
+act {"action":"clear_blocker","anchor":"depot.rail_gate","instant":true}
+wait 5
+lasttrain debug train 128
+wait 1
+shot departure
+
+as lasttrain cinematic goto city.cam_viaduct
+as lasttrain chapter 2
+as lasttrain director off
+lasttrain debug train 640
+act {"action":"train_event","type":"set_controls","headlights":true,"throttle":0}
+wait 12
+shot viaduct
+lasttrain debug train 648
+act {"action":"train_event","type":"set_controls","headlights":true,"throttle":0}
+cam 672 -5 3.5 : 640 1 3
+wait 2
+shot city
+cam 700 -3 9 : 640 2 3
+wait 2
+shot city_line
+
+as lasttrain chapter 3
+as lasttrain director off
+lasttrain debug train 1404
+act {"action":"train_event","type":"set_controls","headlights":true,"throttle":0}
+cam 1420 3.2 1.4 : 1398 0 2.4
+wait 12
+shot forest
+act {"action":"spawn_wave","anchor":"forest.stalker_glimpse_a","mob":"stalker","behaviour":"glimpse","count":1,"cap":12,"target":"train","tag":"glimpse"}
+cam 1376 19 2 : 1382 13 1.5
+wait 2
+shot stalker
+
+as lasttrain chapter 4
+as lasttrain director off
+lasttrain debug train 2352
+act {"action":"train_event","type":"set_controls","headlights":true,"throttle":0}
+cam 2378 -7 3 : 2350 0 2
+wait 12
+shot checkpoint
+lasttrain debug train 2346
+act {"action":"train_event","type":"set_controls","headlights":true,"throttle":0}
+execute positioned 2146.8 70 100 rotated -70 0 run lasttrain boss brute spawn
+wait 2
+execute as @e[type=lasttrain:brute] at @s rotated as @s positioned ^-5 ^2.5 ^8 facing entity @s eyes run tp Camera ~ ~ ~ ~ ~
+wait .6
+shot brute
+as lasttrain boss brute leave
+
+as lasttrain chapter 5
+as lasttrain director off
+lasttrain debug train 3880
+act {"action":"train_event","type":"set_controls","headlights":true,"throttle":0}
+cam 3895 6 3 : 3868 6 2
+wait 12
+act {"action":"spawn_wave","anchor":"valley.horde_lane_left","mob":"runner","count":8,"cap":40,"target":"train","behaviour":"chase","tag":"horde"}
+act {"action":"spawn_wave","anchor":"valley.horde_lane_left","mob":"infected","variant":"hazmat","count":8,"cap":40,"target":"train","behaviour":"chase","tag":"horde"}
+wait 1.5
+shot refinery
+execute as @e[type=lasttrain:infected,limit=1] at @s rotated as @s positioned ^-1 ^0.4 ^5 facing entity @s eyes run tp Camera ~ ~ ~ ~ ~
+shot infected
+cam 3857 0 2.6 : 3845 0 2.2
+wait 1
+shot workshop
+cam 3840 0 2.6 : 3828 0 2.2
+wait 1
+shot living
+cam 3821 0 2.6 : 3809 0 2.2
+wait 1
+shot defence
+cam 3877 0 2.8 : 3890 0 2.2
+wait 1
+shot cab
+
+as lasttrain chapter 7
+as lasttrain director off
+lasttrain debug train 4920
+act {"action":"train_event","type":"set_controls","headlights":true,"throttle":0}
+cam 4916 -9 6.5 : 4880 -10 8
+wait 12
+as lasttrain boss colossus spawn
+wait 4
+shot colossus_train
+cam 4904 -26 3 : 4882 -8 9
+wait .5
+shot colossus
+
+as lasttrain chapter 8
+as lasttrain director off
+lasttrain debug train 6470
+act {"action":"train_event","type":"set_controls","headlights":true,"throttle":0}
+cam 6500 16 7 : 6462 0 2
+wait 12
+shot overlook
+cam 6440 14 9 : 6500 -10 6
+wait 2
+shot sunrise
+lasttrain debug train 6950
+act {"action":"train_event","type":"set_controls","headlights":true,"throttle":0}
+cam 6975 12 5 : 6945 0 2
+wait 12
+shot frozen_lake
+as lasttrain cinematic goto pass.cam_snow
+wait 2
+shot snow_pass
+lasttrain debug train 7552
+act {"action":"train_event","type":"set_controls","headlights":true,"throttle":0}
+as lasttrain cinematic goto haven.cam_lighthouse
+wait 12
+shot lighthouse
+act {"action":"clear_blocker","anchor":"haven.sea_gate","instant":true}
+lasttrain debug train 7668
+as lasttrain cinematic goto haven.cam_ending
+wait 5
+act {"action":"set_prop","anchor":"haven.final_stop","mode":"on","radius":98}
+wait 3
+shot haven

@@ -1,0 +1,108 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "fp_idle": {
+   "loop": true,
+   "animation_length": 4,
+   "bones": {
+    "root": {
+     "rotation": {
+      "0.0": {
+       "post": {
+        "vector": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "lerp_mode": "catmullrom"
+      },
+      "2": {
+       "post": {
+        "vector": [
+         -0.5,
+         -0.2,
+         0.4
+        ]
+       },
+       "lerp_mode": "catmullrom"
+      },
+      "4": {
+       "post": {
+        "vector": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "lerp_mode": "catmullrom"
+      }
+     },
+     "position": {
+      "0.0": {
+       "post": {
+        "vector": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "lerp_mode": "catmullrom"
+      },
+      "2": {
+       "post": {
+        "vector": [
+         0.0,
+         0.07,
+         0.0
+        ]
+       },
+       "lerp_mode": "catmullrom"
+      },
+      "4": {
+       "post": {
+        "vector": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "lerp_mode": "catmullrom"
+      }
+     }
+    }
+   }
+  },
+  "tp_hold": {
+   "loop": true,
+   "animation_length": 2,
+   "bones": {
+    "right_arm": {
+     "rotation": {
+      "0.0": {
+       "post": {
+        "vector": [
+         -46.0,
+         -6.0,
+         0.0
+        ]
+       },
+       "lerp_mode": "catmullrom"
+      },
+      "2": {
+       "post": {
+        "vector": [
+         -46.0,
+         -6.0,
+         0.0
+        ]
+       },
+       "lerp_mode": "catmullrom"
+      }
+     }
+    }
+   }
+  }
+ },
+ "geckolib_format_version": 2
+}

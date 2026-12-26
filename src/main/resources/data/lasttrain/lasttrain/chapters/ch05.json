@@ -1,0 +1,207 @@
+{
+  "chapter": 5,
+  "title": "card.lasttrain.ch5.title",
+  "subtitle": "card.lasttrain.ch5.subtitle",
+  "retake": { "s": 2880, "speed": 9,
+    "train": [
+      { "action": "train_event", "type": "new_train" },
+      { "action": "train_event", "type": "install", "part": "0/battery_slot" },
+      { "action": "train_event", "type": "set_fuel", "value": 0.85 },
+      { "action": "train_event", "type": "ignition", "value": 1 } ],
+    "each": { "improvised_pipe": 1, "flashlight": 1, "medical_kit": 2, "tactical_armor_vest": 1, "emergency_flare": 1 },
+    "once": { "assault_rifle": 2, "ammo_rifle": 6, "shotgun": 1, "ammo_shotgun": 4, "pistol": 1, "ammo_pistol": 5, "heavy_wrench": 2, "handheld_radio": 1, "repair_kit": 3 },
+    "locker": { "ammo_turret": 3, "coolant_canister": 3, "repair_kit": 2, "medical_kit": 2, "fuel_canister": 1 } },
+
+  "on_load": [
+    { "action": "train_event", "type": "install", "part": "0/mount_engine", "comment": "The core upgrades are in place from here on, whatever the crew had time for." },
+    { "action": "train_event", "type": "install", "part": "3/mount_turret" },
+    { "action": "train_event", "type": "install", "part": "1/mount_booster" },
+    { "action": "train_event", "type": "install", "part": "0/mount_plow" },
+    { "action": "train_event", "type": "install", "part": "2/mount_armor" },
+    { "action": "set_blocker", "anchor": "valley.rockslide_blocker", "instant": true },
+    { "action": "hold_train", "anchor": "valley.smelter_stop" },
+    { "action": "set_weather", "time": 14200, "weather": "thunder", "fog_rgb": "#3B342E", "near": 20, "far": 110, "seconds": 15 },
+    { "action": "set_music", "state": "suspense" },
+    { "action": "chapter_card", "duration_s": 6, "delay_s": 2 }
+  ],
+  "on_finish": [ { "action": "release_train", "anchor": "valley.smelter_stop" }, { "action": "despawn", "tag": "horde" }, { "action": "despawn", "tag": "gantry" } ],
+
+  "usables": [
+    { "anchor": "valley.transformer_house", "prompt": "interact.lasttrain.valley_transformer", "hold_s": 4,
+      "on_done": [ { "action": "set_prop", "anchor": "valley.transformer_house", "mode": "on" }, { "action": "set_prop", "anchor": "valley.crane_winch_panel", "mode": "on" },
+        { "action": "play_sound", "sound": "ambient.power_restore", "anchor": "valley.transformer_house", "volume": 4 }, { "action": "hint", "text": "hint.lasttrain.ch5_current" } ] },
+    { "anchor": "valley.powder_store", "prompt": "interact.lasttrain.valley_powder", "hold_s": 4,
+      "on_done": [ { "action": "hint", "text": "hint.lasttrain.ch5_detonator" } ] },
+    { "anchor": "valley.pump_house", "prompt": "interact.lasttrain.valley_pump", "hold_s": 4, "takes": { "fuel_canister": 1 },
+      "on_done": [ { "action": "set_prop", "anchor": "valley.pump_house", "mode": "on" }, { "action": "play_sound", "sound": "ambient.generator_start", "anchor": "valley.pump_house", "volume": 4 },
+        { "action": "hint", "text": "hint.lasttrain.ch5_pressure" } ] },
+    { "anchor": "valley.water_crane", "prompt": "interact.lasttrain.valley_water", "hold_s": 2, "runs_s": 25, "guard": 8,
+      "needs": { "is": "interact_done", "anchor": "valley.pump_house" }, "refusal": "refuse.lasttrain.valley_dry",
+      "on_start": [
+        { "action": "hint", "text": "hint.lasttrain.ch5_water" },
+        { "action": "spawn_wave", "anchor": "valley.spawn_slag_heap", "mob": "infected", "variant": "hazmat", "count": 3, "cap": 10, "target": "player", "tag": "horde", "delay_s": 5 },
+        { "action": "spawn_wave", "anchor": "valley.spawn_slag_heap", "mob": "crawler", "count": 2, "cap": 10, "target": "player", "tag": "horde", "delay_s": 16 } ],
+      "on_done": [ { "action": "play_sound", "sound": "ambient.switch_motor", "anchor": "valley.water_crane", "volume": 3 } ] },
+    { "anchor": "valley.bent_rail", "prompt": "interact.lasttrain.valley_rail", "hold_s": 8, "tool": "heavy_wrench",
+      "needs": { "any_of": [ { "is": "interact_done", "anchor": "valley.crane_winch_panel" }, { "is": "interact_done", "anchor": "valley.rockslide_charge" } ] },
+      "refusal": "refuse.lasttrain.valley_rocks",
+      "on_done": [ { "action": "play_sound", "sound": "env.debris_crash", "anchor": "valley.bent_rail", "volume": 2 } ] },
+    { "anchor": "valley.crane_winch_panel", "prompt": "interact.lasttrain.valley_winch", "hold_s": 3, "runs_s": 35, "guard": 9,
+      "when": { "not": { "is": "interact_started", "anchor": "valley.rockslide_charge" } },
+      "needs": { "is": "interact_done", "anchor": "valley.transformer_house" }, "refusal": "refuse.lasttrain.valley_no_current",
+      "on_start": [
+        { "action": "begin_sequence", "id": "winch", "max_s": 120 },
+        { "action": "set_music", "state": "combat" },
+        { "action": "set_prop", "anchor": "valley.crane_winch_panel", "mode": "on" },
+        { "action": "play_sound", "sound": "ambient.machinery", "anchor": "valley.crane_winch_panel", "volume": 4 },
+        { "action": "hint", "text": "hint.lasttrain.ch5_winch_running" },
+        { "action": "spawn_wave", "anchor": "valley.horde_lane_right", "mob": "infected", "variant": "hazmat", "count": 4, "cap": 12, "target": "player", "tag": "horde", "delay_s": 5 },
+        { "action": "spawn_wave", "anchor": "valley.horde_lane_left", "mob": "crawler", "count": 2, "cap": 12, "target": "player", "tag": "horde", "delay_s": 18 } ],
+      "on_done": [
+        { "action": "trigger_collapse", "zone_anchor": "valley.rockslide_blocker", "pattern": "clear_blocker" },
+        { "action": "clear_blocker", "anchor": "valley.rockslide_blocker" },
+        { "action": "end_sequence", "id": "winch" } ] },
+    { "anchor": "valley.rockslide_charge", "prompt": "interact.lasttrain.valley_charge", "hold_s": 3, "runs_s": 10,
+      "when": { "not": { "is": "interact_started", "anchor": "valley.crane_winch_panel" } },
+      "needs": { "is": "interact_done", "anchor": "valley.powder_store" }, "refusal": "refuse.lasttrain.valley_no_detonator",
+      "on_start": [
+        { "action": "hint", "text": "hint.lasttrain.ch5_charge_set" },
+        { "action": "play_sound", "sound": "train.warning_beep", "anchor": "valley.rockslide_charge", "volume": 2 },
+        { "action": "play_sound", "sound": "train.warning_beep", "anchor": "valley.rockslide_charge", "volume": 2, "delay_s": 3 },
+        { "action": "play_sound", "sound": "train.warning_beep", "anchor": "valley.rockslide_charge", "volume": 2, "delay_s": 6 },
+        { "action": "play_sound", "sound": "train.warning_beep", "anchor": "valley.rockslide_charge", "volume": 2, "delay_s": 8 } ],
+      "on_done": [
+        { "action": "play_fx", "fx_id": "fx.explosion_distant", "anchor": "valley.rockslide_blocker" },
+        { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "valley.rockslide_blocker", "params": { "strength": 0.8, "seconds": 1.6 } },
+        { "action": "play_sound", "sound": "env.rockslide_blast", "anchor": "valley.rockslide_blocker", "volume": 6 },
+        { "action": "trigger_collapse", "zone_anchor": "valley.rockslide_blocker", "pattern": "clear_blocker" },
+        { "action": "clear_blocker", "anchor": "valley.rockslide_blocker" },
+        { "action": "train_event", "type": "damage_part", "part": "0/hull", "value": 0.15 },
+        { "action": "spawn_wave", "anchor": "valley.horde_lane_right", "mob": "runner", "count": 4, "cap": 14, "target": "train", "tag": "horde", "delay_s": 3 } ] }
+  ],
+  "supplies": [
+    { "at": "valley.smelter_supplies", "items": { "coolant_canister": 4, "repair_kit": 4, "ammo_turret": 4, "ammo_rifle": 4, "ammo_shotgun": 3, "medical_kit": 4, "emergency_flare": 4, "fuel_canister": 2, "heavy_wrench": 1 } },
+    { "at": "valley.foreman_office", "items": { "ammo_rifle": 4, "medical_kit": 2 } },
+    { "at": "valley.casting_hall", "items": { "ammo_shotgun": 4, "repair_kit": 2, "ammo_turret": 2 } }
+  ],
+
+  "objectives": [
+    { "id": "ch5_descend", "done": { "any_of": [ { "is": "train_past_s", "s": 3560 }, { "is": "interact_started", "anchor": "valley.crane_winch_panel" }, { "is": "interact_started", "anchor": "valley.rockslide_charge" } ] } },
+    { "id": "ch5_cool_engine", "markers": ["1/cooling_manifold", "0/coolant_port"],
+      "show": { "is": "flag", "flag": "overheated" },
+      "done": { "any_of": [ { "is": "part_state", "part": "1/cooling_manifold", "state": "repaired" }, { "is": "train_past_s", "s": 3760 } ] },
+      "needs": [
+        { "item": "coolant_canister", "source": "2/supply_locker", "key": true, "when": { "is": "flag", "flag": "overheated" } },
+        { "item": "repair_kit", "source": "2/supply_locker", "key": true, "when": { "is": "flag", "flag": "overheated" } } ] },
+    { "id": "ch5_clear_slide", "markers": ["valley.transformer_house", "valley.powder_store", "valley.crane_winch_panel", "valley.rockslide_charge"],
+      "done": { "any_of": [ { "is": "interact_done", "anchor": "valley.crane_winch_panel" }, { "is": "interact_done", "anchor": "valley.rockslide_charge" }, { "is": "train_past_s", "s": 3700 } ] } },
+    { "id": "ch5_water", "markers": ["valley.pump_house", "valley.water_crane"],
+      "done": { "any_of": [ { "is": "interact_done", "anchor": "valley.water_crane" }, { "is": "train_past_s", "s": 3700 } ] },
+      "progress": { "goal": 25, "running": "valley.water_crane" },
+      "needs": [ { "item": "fuel_canister", "source": "valley.smelter_supplies", "key": true, "when": { "all_of": [ { "is": "train_past_s", "s": 3560 }, { "not": { "is": "interact_done", "anchor": "valley.pump_house" } } ] } } ] },
+    { "id": "ch5_rail", "markers": ["valley.bent_rail"], "show": { "is": "objective_done", "id": "ch5_clear_slide" },
+      "done": { "any_of": [ { "is": "interact_done", "anchor": "valley.bent_rail" }, { "is": "train_past_s", "s": 3700 } ] },
+      "needs": [ { "item": "heavy_wrench", "source": "valley.smelter_supplies", "key": true, "when": { "is": "train_past_s", "s": 3560 } } ] },
+    { "id": "ch5_search", "optional": true, "markers": ["valley.foreman_office", "valley.casting_hall"],
+      "done": { "all_of": [ { "is": "interact_done", "anchor": "valley.foreman_office" }, { "is": "interact_done", "anchor": "valley.casting_hall" } ] },
+      "progress": { "goal": 2, "count": [ { "is": "interact_done", "anchor": "valley.foreman_office" }, { "is": "interact_done", "anchor": "valley.casting_hall" } ] } },
+    { "id": "ch5_survive_horde", "markers": ["3/turret_mount"], "done": { "is": "train_past_s", "s": 4120 } },
+    { "id": "ch5_cross_bridge", "markers": ["0/boost"], "done": { "is": "train_past_s", "s": 4450 } }
+  ],
+
+  "steps": [
+    { "id": "descend", "objectives": ["ch5_descend"], "also": ["ch5_cool_engine"],
+      "timeouts": [ { "after_s": 150, "repeat_s": 90, "do": [ { "action": "play_radio", "sound_id": "radio.any_driver", "repeat": true, "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] },
+    { "id": "rockslide", "objectives": ["ch5_clear_slide", "ch5_water", "ch5_rail"], "also": ["ch5_cool_engine", "ch5_search"],
+      "on_complete": [ { "action": "release_train", "anchor": "valley.smelter_stop" }, { "action": "hint", "text": "hint.lasttrain.ch5_free" } ],
+      "timeouts": [
+        { "after_s": 90, "repeat_s": 90, "do": [ { "action": "hint", "text": "hint.lasttrain.ch5_slide" } ] },
+        { "after_s": 200, "repeat_s": 120, "do": [ { "action": "play_radio", "sound_id": "radio.ch5_rockslide", "repeat": true } ] } ] },
+    { "id": "horde", "objectives": ["ch5_survive_horde"], "also": ["ch5_cool_engine"],
+      "timeouts": [ { "after_s": 60, "repeat_s": 60, "do": [ { "action": "play_radio", "sound_id": "radio.any_driver", "repeat": true, "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] },
+    { "id": "bridge", "objectives": ["ch5_cross_bridge"],
+      "timeouts": [ { "after_s": 45, "repeat_s": 60, "do": [ { "action": "play_radio", "sound_id": "radio.any_driver", "repeat": true, "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] }
+  ],
+
+  "triggers": [
+    { "id": "note_foreman_office", "when": { "is": "interact_done", "anchor": "valley.foreman_office" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.foreman_office.title", "text": "note.lasttrain.foreman_office.text", "anchor": "valley.foreman_office", "delay_s": 0.5 } ] },
+    { "id": "note_casting_hall", "when": { "is": "interact_done", "anchor": "valley.casting_hall" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.casting_hall.title", "text": "note.lasttrain.casting_hall.text", "anchor": "valley.casting_hall", "delay_s": 0.5 } ] },
+    { "id": "checkpoint", "when": { "is": "train_past_s", "s": 2880 }, "do": [ { "action": "save_checkpoint", "id": "cp_ch5_entry", "anchor": "valley.entry_cp" } ] },
+    { "id": "valley_opens", "when": { "is": "train_past_s", "s": 2890 }, "do": [ { "action": "play_radio", "sound_id": "radio.ch5_entry" } ] },
+    { "id": "fog_in", "when": { "is": "train_past_s", "s": 2950 },
+      "do": [
+        { "action": "set_weather", "time": 14200, "weather": "thunder", "fog_rgb": "#556136", "near": 14, "far": 80, "seconds": 8 },
+        { "action": "play_fx", "fx_id": "fx.toxic_fog", "anchor": "valley.toxic_fog_zone" } ] },
+    { "id": "gantry_a", "when": { "is": "train_past_s", "s": 3150 },
+      "do": [
+        { "action": "begin_sequence", "id": "gantries", "max_s": 90 },
+        { "action": "set_music", "state": "combat" },
+        { "action": "spawn_wave", "anchor": "valley.gantry_spawn_a", "mob": "crawler", "count": 4, "cap": 14, "target": "train", "behaviour": "drop", "tag": "gantry" } ] },
+    { "id": "gantry_b", "when": { "is": "train_past_s", "s": 3395 },
+      "do": [
+        { "action": "spawn_wave", "anchor": "valley.gantry_spawn_b", "mob": "runner", "count": 4, "cap": 14, "target": "train", "behaviour": "drop", "tag": "gantry" },
+        { "action": "spawn_wave", "anchor": "valley.gantry_spawn_b", "mob": "infected", "variant": "hazmat", "count": 2, "cap": 14, "target": "train", "behaviour": "drop", "tag": "gantry", "delay_s": 1 } ] },
+    { "id": "overheat", "when": { "is": "train_past_s", "s": 3450 },
+      "do": [
+        { "action": "train_event", "type": "overheat" },
+        { "action": "set_flag", "flag": "overheated" },
+        { "action": "play_radio", "sound_id": "radio.ch5_overheat", "delay_s": 2 } ] },
+    { "id": "fog_out", "when": { "is": "train_past_s", "s": 3555 },
+      "do": [ { "action": "set_weather", "time": 14200, "weather": "thunder", "fog_rgb": "#3B342E", "near": 20, "far": 110, "seconds": 8 }, { "action": "end_sequence", "id": "gantries" } ] },
+    { "id": "slide_ahead", "when": { "is": "train_past_s", "s": 3600 },
+      "do": [ { "action": "set_music", "state": "suspense" }, { "action": "play_radio", "sound_id": "radio.ch5_rockslide" } ] },
+    { "id": "slide_gone", "when": { "is": "objective_done", "id": "ch5_clear_slide" },
+      "do": [ { "action": "play_radio", "sound_id": "radio.ch5_walk", "delay_s": 5 } ] },
+
+    { "id": "horde", "when": { "is": "train_past_s", "s": 3700 },
+      "do": [
+        { "action": "begin_sequence", "id": "horde", "max_s": 200 },
+        { "action": "set_music", "state": "chase" },
+        { "action": "play_sound", "sound": "infected.horde_loop", "anchor": "valley.horde_lane_left", "volume": 8 },
+        { "action": "spawn_wave", "anchor": "valley.horde_lane_left", "mob": "infected", "variant": "hazmat", "count": 5, "cap": 14, "target": "train", "behaviour": "chase", "tag": "horde" },
+        { "action": "spawn_wave", "anchor": "valley.horde_lane_right", "mob": "runner", "count": 3, "cap": 14, "target": "train", "behaviour": "chase", "tag": "horde", "delay_s": 4 } ] },
+    { "id": "horde_2", "when": { "is": "train_past_s", "s": 3790 },
+      "do": [
+        { "action": "play_radio", "sound_id": "radio.ch5_horde" },
+        { "action": "spawn_wave", "anchor": "valley.horde_lane_right", "mob": "infected", "variant": "depot_worker", "count": 5, "cap": 14, "target": "train", "behaviour": "chase", "tag": "horde" },
+        { "action": "spawn_wave", "anchor": "valley.horde_lane_left", "mob": "crawler", "count": 3, "cap": 14, "target": "train", "behaviour": "chase", "tag": "horde", "delay_s": 5 } ] },
+    { "id": "horde_3", "when": { "is": "train_past_s", "s": 3880 },
+      "do": [
+        { "action": "play_fx", "fx_id": "fx.explosion_distant", "anchor": "valley.horde_lane_left" },
+        { "action": "play_sound", "sound": "env.explosion_distant", "anchor": "valley.horde_lane_left", "volume": 8 },
+        { "action": "spawn_wave", "anchor": "valley.horde_lane_left", "mob": "runner", "count": 5, "cap": 14, "target": "train", "behaviour": "chase", "tag": "horde" },
+        { "action": "spawn_wave", "anchor": "valley.horde_lane_right", "mob": "crawler", "count": 3, "cap": 14, "target": "train", "behaviour": "chase", "tag": "horde", "delay_s": 5 } ] },
+    { "id": "boulders", "when": { "is": "train_past_s", "s": 3930 },
+      "do": [
+        { "action": "trigger_collapse", "zone_anchor": "valley.rockfall_zone", "pattern": "boulders" },
+        { "action": "play_sound", "sound": "env.debris_crash", "anchor": "valley.rockfall_zone", "volume": 6, "delay_s": 1 },
+        { "action": "train_event", "type": "damage_part", "part": "1/door_right", "value": 0.25, "delay_s": 3 } ] },
+    { "id": "horde_4", "when": { "is": "train_past_s", "s": 3990 },
+      "do": [ { "action": "spawn_wave", "anchor": "valley.horde_lane_right", "mob": "infected", "variant": "civilian", "count": 4, "cap": 14, "target": "train", "behaviour": "chase", "tag": "horde" } ] },
+
+    { "id": "bridge", "when": { "is": "train_past_s", "s": 4130 },
+      "do": [
+        { "action": "begin_sequence", "id": "bridge", "max_s": 120 },
+        { "action": "play_sound", "sound": "ambient.bridge_groan", "anchor": "valley.bridge_zone", "volume": 8 },
+        { "action": "play_radio", "sound_id": "radio.ch5_bridge", "delay_s": 2 },
+        { "action": "despawn", "tag": "horde", "off_train": true, "delay_s": 4 } ] },
+    { "id": "span_1", "when": { "is": "train_past_s", "s": 4262 },
+      "do": [ { "action": "trigger_collapse", "zone_anchor": "valley.bridge_zone", "pattern": "span", "index": 1, "delay_s": 2.5 }, { "action": "play_sound", "sound": "env.bridge_collapse", "anchor": "valley.bridge_zone", "volume": 8, "delay_s": 2.5 } ] },
+    { "id": "span_2", "when": { "is": "train_past_s", "s": 4317 },
+      "do": [ { "action": "trigger_collapse", "zone_anchor": "valley.bridge_zone", "pattern": "span", "index": 2, "delay_s": 2.5 }, { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "valley.bridge_zone", "params": { "strength": 0.5, "seconds": 2 }, "delay_s": 2.5 } ] },
+    { "id": "span_3", "when": { "is": "train_past_s", "s": 4372 },
+      "do": [ { "action": "trigger_collapse", "zone_anchor": "valley.bridge_zone", "pattern": "span", "index": 3, "delay_s": 2.5 }, { "action": "play_sound", "sound": "env.bridge_collapse", "anchor": "valley.bridge_zone", "volume": 8, "delay_s": 2.5 } ] },
+    { "id": "quiet_after", "when": { "is": "train_past_s", "s": 4400 }, "do": [ { "action": "play_radio", "sound_id": "radio.ch5_silence" } ] },
+    { "id": "span_4", "when": { "is": "train_past_s", "s": 4427 },
+      "comment": "The chapter ends 23 blocks later, about when this span would fall. It therefore falls at once.",
+      "do": [ { "action": "trigger_collapse", "zone_anchor": "valley.bridge_zone", "pattern": "span", "index": 4 }, { "action": "play_fx", "fx_id": "fx.dust_cloud", "anchor": "valley.bridge_zone" } ] }
+  ],
+
+  "choices": [
+    { "id": "ch5_slide", "options": [
+      { "id": "winch", "when": { "is": "interact_done", "anchor": "valley.crane_winch_panel" } },
+      { "id": "charge", "when": { "is": "interact_done", "anchor": "valley.rockslide_charge" } } ] }
+  ]
+}

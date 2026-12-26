@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","textures":{"p":"lasttrain:block/cable_bundle","e":"lasttrain:block/cable_bundle_end","particle":"lasttrain:block/cable_bundle"},"elements":[{"from":[6.5,0,6.5],"to":[9.5,16,9.5],"faces":{"down":{"texture":"#p"},"up":{"texture":"#p"},"north":{"texture":"#p"},"south":{"texture":"#p"},"west":{"texture":"#p"},"east":{"texture":"#p"}}}]}

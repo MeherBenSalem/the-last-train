@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/template_glass_pane_post","render_type":"minecraft:cutout_mipped","textures":{"pane":"lasttrain:block/chainlink_torn_2","edge":"lasttrain:block/chainlink_torn_edge"}}

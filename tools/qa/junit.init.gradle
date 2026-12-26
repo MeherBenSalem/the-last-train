@@ -1,0 +1,24 @@
+// Adds JUnit and the NeoForge unit-test launcher without editing build.gradle.
+//   ./gradlew --init-script tools/qa/junit.init.gradle test
+allprojects { p ->
+    p.afterEvaluate {
+        def neo = p.extensions.findByName('neoForge')
+        if (neo == null || p.configurations.testImplementation.dependencies.any { it.group == 'org.junit.jupiter' }) {
+            return
+        }
+        neo.unitTest {
+            enable()
+            testedMod = neo.mods.getByName(p.property('mod_id'))
+        }
+        p.dependencies {
+            testImplementation platform('org.junit:junit-bom:5.11.4')
+            testImplementation 'org.junit.jupiter:junit-jupiter'
+            testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+        }
+        p.tasks.named('test') {
+            useJUnitPlatform()
+            maxHeapSize = '1536m'
+            testLogging { events 'failed'; exceptionFormat 'full' }
+        }
+    }
+}

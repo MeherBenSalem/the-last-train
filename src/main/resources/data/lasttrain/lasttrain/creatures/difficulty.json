@@ -1,0 +1,10 @@
+{
+  "health_1": 0.75, "damage_1": 0.7, "pause_1": 1.5, "bash_1": 0.6, "attackers_1": 1, "frost_1": 0,
+  "health_2": 0.85, "damage_2": 0.85, "pause_2": 1.2, "bash_2": 0.8, "attackers_2": 2, "frost_2": 0,
+  "health_3": 1, "damage_3": 1, "pause_3": 1, "bash_3": 1, "attackers_3": 2, "frost_3": 0,
+  "health_4": 1.1, "damage_4": 1.15, "pause_4": 0.85, "bash_4": 1.2, "attackers_4": 2, "frost_4": 0,
+  "health_5": 1.15, "damage_5": 1.2, "pause_5": 0.8, "bash_5": 1.3, "attackers_5": 2, "frost_5": 0,
+  "health_6": 1.25, "damage_6": 1.3, "pause_6": 0.7, "bash_6": 1.4, "attackers_6": 3, "frost_6": 0,
+  "health_7": 1.25, "damage_7": 1.3, "pause_7": 0.7, "bash_7": 1.4, "attackers_7": 3, "frost_7": 0,
+  "health_8": 1.35, "damage_8": 1.35, "pause_8": 0.65, "bash_8": 1.5, "attackers_8": 3, "frost_8": 1
+}

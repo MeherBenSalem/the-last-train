@@ -1,0 +1,16 @@
+{
+ "chapters": [
+  7
+ ],
+ "plans": [
+  "plan.json"
+ ],
+ "world": "run/map/world",
+ "limit_s": 2400,
+ "stall_s": 240,
+ "chaos": [
+  {"name": "two players go down in the boss fight", "when": {"objective": "ch7_phase1", "after_s": 20}, "do": {"down": [3, 4]}, "expect": {"standing": [3, 4], "settle_s": 3, "within_s": 90}},
+  {"name": "the driver drops out during the grapple", "when": {"objective": "ch7_grapple", "after_s": 10}, "do": {"disconnect": [1], "for_s": 8}, "expect": {"aboard": [1], "settle_s": 12, "within_s": 60}},
+  {"name": "the server crashes on the viaduct", "when": {"objective": "ch7_viaduct", "after_s": 10}, "do": {"kill_server": true}, "expect": {"objective": "ch7_viaduct", "within_s": 600}}
+ ]
+}

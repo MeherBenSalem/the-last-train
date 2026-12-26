@@ -1,0 +1,199 @@
+{
+  "chapter": 3,
+  "title": "card.lasttrain.ch3.title",
+  "subtitle": "card.lasttrain.ch3.subtitle",
+  "retake": { "s": 1240, "speed": 7,
+    "train": [
+      { "action": "train_event", "type": "new_train" },
+      { "action": "train_event", "type": "install", "part": "0/battery_slot" },
+      { "action": "train_event", "type": "set_fuel", "value": 0.5 },
+      { "action": "train_event", "type": "ignition", "value": 1 } ],
+    "each": { "improvised_pipe": 1, "flashlight": 1, "medical_kit": 1, "emergency_flare": 2 },
+    "once": { "pistol": 1, "ammo_pistol": 5, "shotgun": 1, "ammo_shotgun": 2, "heavy_wrench": 2, "crowbar": 1, "handheld_radio": 1, "repair_kit": 2 },
+    "locker": { "medical_kit": 2, "repair_kit": 1 } },
+
+  "on_load": [
+    { "action": "set_weather", "weather": "clear", "seconds": 25 },
+    { "action": "set_music", "state": "suspense" },
+    { "action": "chapter_card", "duration_s": 6, "delay_s": 2 },
+    { "action": "hold_train", "anchor": "forest.fuel_station_stop" }
+  ],
+  "on_finish": [
+    { "action": "release_train", "anchor": "forest.fuel_station_stop" },
+    { "action": "despawn", "tag": "stalker" },
+    { "action": "despawn", "tag": "woods" }
+  ],
+
+  "usables": [
+    { "anchor": "forest.tanker_pump", "prompt": "interact.lasttrain.forest_tanker", "hold_s": 2, "runs_s": 25, "guard": 9,
+      "comment": "With the line still split the fuel would drain away again and could not be pumped twice.",
+      "when": { "all_of": [ { "is": "flag", "flag": "stalled" }, { "not": { "is": "objective_done", "id": "ch3_get_fuel" } } ] },
+      "needs": { "is": "part_state", "part": "1/fuel_line", "state": "working" }, "refusal": "refuse.lasttrain.forest_line_leaks",
+      "on_start": [
+        { "action": "begin_sequence", "id": "tanker", "max_s": 120 },
+        { "action": "set_prop", "anchor": "forest.tanker_pump", "mode": "on" },
+        { "action": "set_music", "state": "combat" },
+        { "action": "play_sound", "sound": "ambient.generator_start", "anchor": "forest.tanker_pump", "volume": 4 },
+        { "action": "hint", "text": "hint.lasttrain.ch3_pump_running" },
+        { "action": "spawn_wave", "anchor": "forest.stalker_spawn_north", "mob": "stalker", "behaviour": "lunge", "count": 1, "cap": 12, "target": "player", "tag": "stalker", "delay_s": 13 } ],
+      "on_done": [
+        { "action": "set_prop", "anchor": "forest.tanker_pump", "mode": "off" },
+        { "action": "train_event", "type": "set_fuel", "value": 1.0 },
+        { "action": "train_event", "type": "efficiency", "value": 0.15 },
+        { "action": "end_sequence", "id": "tanker", "delay_s": 5 } ] },
+    { "anchor": "forest.substation_breaker", "prompt": "interact.lasttrain.forest_substation", "hold_s": 5, "takes": { "spare_fuse": 1 },
+      "when": { "is": "flag", "flag": "stalled" },
+      "on_done": [
+        { "action": "set_prop", "anchor": "forest.substation_breaker", "mode": "on" },
+        { "action": "set_prop", "anchor": "forest.derailer", "mode": "on" },
+        { "action": "set_prop", "anchor": "forest.station_pump", "mode": "on" },
+        { "action": "play_sound", "sound": "ambient.power_restore", "anchor": "forest.substation_breaker", "volume": 3 },
+        { "action": "hint", "text": "hint.lasttrain.ch3_power" },
+        { "action": "spawn_wave", "anchor": "forest.spawn_woods_ambush", "mob": "infected", "variant": "civilian", "count": 3, "cap": 9, "target": "player", "tag": "woods", "delay_s": 6 } ] },
+    { "anchor": "forest.station_pump", "prompt": "interact.lasttrain.forest_pump", "hold_s": 2, "runs_s": 25, "guard": 9,
+      "when": { "all_of": [ { "is": "flag", "flag": "stalled" }, { "not": { "is": "objective_done", "id": "ch3_get_fuel" } } ] },
+      "needs": { "is": "interact_done", "anchor": "forest.substation_breaker" }, "refusal": "refuse.lasttrain.forest_no_power",
+      "on_start": [
+        { "action": "play_sound", "sound": "ambient.machinery", "anchor": "forest.station_pump", "volume": 3 },
+        { "action": "hint", "text": "hint.lasttrain.ch3_station_pump" },
+        { "action": "spawn_wave", "anchor": "forest.stalker_spawn_south", "mob": "crawler", "count": 3, "cap": 9, "target": "player", "tag": "woods", "delay_s": 6 } ],
+      "on_done": [ { "action": "give_supply", "anchor_or_part": "forest.fuel_can_forecourt", "items": { "fuel_canister": 2 } }, { "action": "hint", "text": "hint.lasttrain.ch3_cans_full" } ] },
+    { "anchor": "forest.derailer", "prompt": "interact.lasttrain.forest_derailer", "hold_s": 3, "runs_s": 30, "guard": 9,
+      "comment": "The motor is old and loud. It keeps the crew at the front of the train while the others bring the fuel.",
+      "needs": { "is": "interact_done", "anchor": "forest.substation_breaker" }, "refusal": "refuse.lasttrain.forest_derailer",
+      "on_start": [
+        { "action": "play_sound", "sound": "ambient.switch_motor", "anchor": "forest.derailer", "volume": 4 },
+        { "action": "hint", "text": "hint.lasttrain.ch3_derailer_running" },
+        { "action": "spawn_wave", "anchor": "forest.spawn_woods_ambush", "mob": "infected", "variant": "depot_worker", "count": 4, "cap": 10, "target": "player", "tag": "woods", "delay_s": 5, "if": { "not": { "is": "interact_done", "anchor": "forest.lookout_lamp" } } },
+        { "action": "spawn_wave", "anchor": "forest.spawn_woods_ambush", "mob": "infected", "variant": "depot_worker", "count": 2, "cap": 10, "target": "player", "tag": "woods", "delay_s": 9, "if": { "is": "interact_done", "anchor": "forest.lookout_lamp" } },
+        { "action": "spawn_wave", "anchor": "forest.stalker_spawn_south", "mob": "runner", "count": 2, "cap": 10, "target": "player", "tag": "woods", "delay_s": 17 } ],
+      "on_done": [
+        { "action": "play_sound", "sound": "ambient.switch_motor", "anchor": "forest.derailer", "volume": 3 },
+        { "action": "hint", "text": "hint.lasttrain.ch3_derailer_open" } ] },
+    { "anchor": "forest.lookout_lamp", "prompt": "interact.lasttrain.forest_lookout", "hold_s": 3,
+      "when": { "all_of": [ { "is": "flag", "flag": "stalled" }, { "not": { "is": "interact_started", "anchor": "forest.derailer" } } ] },
+      "on_done": [ { "action": "set_prop", "anchor": "forest.lookout_lamp", "mode": "on" }, { "action": "hint", "text": "hint.lasttrain.ch3_lookout" } ] },
+    { "anchor": "forest.ranger_radio", "prompt": "interact.lasttrain.forest_ranger", "hold_s": 1.5,
+      "when": { "is": "flag", "flag": "stalled" },
+      "on_done": [ { "action": "play_sound", "sound": "radio.interference", "anchor": "forest.ranger_radio", "volume": 1.5 } ] }
+  ],
+  "supplies": [
+    { "at": "forest.fuel_can_forecourt", "items": { "fuel_canister": 1, "emergency_flare": 2 } },
+    { "at": "forest.fuel_can_shed", "items": { "fuel_canister": 1, "coolant_canister": 2, "repair_kit": 1 } },
+    { "at": "forest.fuel_can_cabin", "items": { "fuel_canister": 1, "medical_kit": 2, "ammo_pistol": 2 } },
+    { "at": "forest.reserve_fuel_box", "items": { "fuel_canister": 3 }, "open": { "is": "flag", "flag": "reserve_open" }, "refusal": "refuse.lasttrain.forest_reserve" },
+    { "at": "forest.garage_locker", "items": { "spare_fuse": 2, "repair_kit": 1, "coolant_canister": 1, "crowbar": 1 } },
+    { "at": "forest.camper", "items": { "ammo_pistol": 3, "medical_kit": 1, "emergency_flare": 3 } },
+    { "at": "forest.shop_roof", "items": { "ammo_shotgun": 3, "repair_kit": 1 } }
+  ],
+
+  "objectives": [
+    { "id": "ch3_ride", "done": { "any_of": [ { "is": "flag", "flag": "stalled" }, { "is": "train_past_s", "s": 1760 } ] } },
+    { "id": "ch3_seal_leak", "markers": ["1/fuel_line"],
+      "show": { "is": "flag", "flag": "leaking" },
+      "done": { "any_of": [ { "is": "part_state", "part": "1/fuel_line", "state": "repaired" }, { "is": "train_past_s", "s": 1760 } ] },
+      "needs": [ { "item": "repair_kit", "source": "2/supply_locker", "key": true, "when": { "is": "flag", "flag": "leaking" } } ] },
+    { "id": "ch3_get_fuel", "markers": ["forest.fuel_can_forecourt", "forest.fuel_can_shed", "forest.fuel_can_cabin", "forest.tanker_pump"],
+      "comment": "Fuel poured in before the line is sealed runs out again, so both must hold together.",
+      "done": { "any_of": [
+        { "all_of": [ { "is": "flag", "flag": "stalled" }, { "is": "part_state", "part": "1/fuel_line", "state": "working" }, { "is": "train_value", "key": "fuel", "at_least": 0.85 } ] },
+        { "is": "train_past_s", "s": 1760 } ] },
+      "progress": { "goal": 3, "value": "fuel", "from": 0.1, "to": 0.88 },
+      "needs": [ { "item": "fuel_canister", "count": 3, "source": "forest.fuel_can_forecourt", "key": true, "when": { "is": "flag", "flag": "stalled" } } ] },
+    { "id": "ch3_power", "markers": ["forest.garage_locker", "forest.substation_breaker"],
+      "show": { "is": "flag", "flag": "stalled" },
+      "done": { "any_of": [ { "is": "interact_done", "anchor": "forest.substation_breaker" }, { "is": "train_past_s", "s": 1760 } ] },
+      "needs": [ { "item": "spare_fuse", "source": "forest.garage_locker", "key": true, "when": { "is": "flag", "flag": "stalled" } } ] },
+    { "id": "ch3_derailer", "markers": ["forest.derailer"],
+      "show": { "is": "interact_done", "anchor": "forest.substation_breaker" },
+      "done": { "any_of": [ { "is": "interact_done", "anchor": "forest.derailer" }, { "is": "train_past_s", "s": 1760 } ] },
+      "progress": { "goal": 30, "running": "forest.derailer" } },
+    { "id": "ch3_lookout", "optional": true, "markers": ["forest.lookout_lamp"],
+      "show": { "not": { "is": "interact_started", "anchor": "forest.derailer" } },
+      "done": { "is": "interact_done", "anchor": "forest.lookout_lamp" } },
+    { "id": "ch3_search", "optional": true, "markers": ["forest.camper", "forest.shop_roof", "forest.ranger_radio"],
+      "done": { "all_of": [ { "is": "interact_done", "anchor": "forest.camper" }, { "is": "interact_done", "anchor": "forest.shop_roof" }, { "is": "interact_done", "anchor": "forest.ranger_radio" } ] },
+      "progress": { "goal": 3, "count": [ { "is": "interact_done", "anchor": "forest.camper" }, { "is": "interact_done", "anchor": "forest.shop_roof" }, { "is": "interact_done", "anchor": "forest.ranger_radio" } ] } },
+    { "id": "ch3_restart", "markers": ["0/ignition"],
+      "done": { "is": "train_past_s", "s": 2120 } }
+  ],
+
+  "steps": [
+    { "id": "ride", "objectives": ["ch3_ride"], "also": ["ch3_seal_leak"],
+      "comment": "The leak is listed as soon as it opens, but driving on with it is allowed.",
+      "timeouts": [ { "after_s": 150, "repeat_s": 90, "do": [ { "action": "play_radio", "sound_id": "radio.any_driver", "repeat": true, "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] },
+    { "id": "hunt", "objectives": ["ch3_seal_leak", "ch3_get_fuel", "ch3_power", "ch3_derailer", "ch3_lookout", "ch3_search"],
+      "timeouts": [
+        { "after_s": 75, "repeat_s": 100, "do": [ { "action": "hint", "text": "hint.lasttrain.ch3_garage", "if": { "not": { "is": "interact_done", "anchor": "forest.substation_breaker" } } } ] },
+        { "after_s": 120, "repeat_s": 80, "do": [ { "action": "hint", "text": "hint.lasttrain.ch3_derailer", "if": { "all_of": [ { "is": "interact_done", "anchor": "forest.substation_breaker" }, { "not": { "is": "interact_started", "anchor": "forest.derailer" } } ] } } ] },
+        { "after_s": 40, "do": [ { "action": "play_radio", "sound_id": "radio.ch3_fuel_hint" } ] },
+        { "after_s": 90, "repeat_s": 100, "do": [ { "action": "play_radio", "sound_id": "radio.ch3_leak", "repeat": true, "if": { "not": { "is": "part_state", "part": "1/fuel_line", "state": "working" } } } ] },
+        { "after_s": 240, "do": [
+          { "action": "set_flag", "flag": "reserve_open" },
+          { "action": "set_prop", "anchor": "forest.reserve_fuel_box", "mode": "on" },
+          { "action": "play_radio", "sound_id": "radio.ch3_reserve" },
+          { "action": "hint", "text": "hint.lasttrain.ch3_reserve" } ] } ] },
+    { "id": "restart", "objectives": ["ch3_restart"],
+      "on_start": [ { "action": "play_radio", "sound_id": "radio.ch3_restart" } ],
+      "timeouts": [ { "after_s": 60, "repeat_s": 75, "do": [ { "action": "hint", "text": "hint.lasttrain.ch3_restart", "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] }
+  ],
+
+  "triggers": [
+    { "id": "note_camper", "when": { "is": "interact_done", "anchor": "forest.camper" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.camper.title", "text": "note.lasttrain.camper.text", "anchor": "forest.camper", "delay_s": 0.5 } ] },
+    { "id": "note_shop_roof", "when": { "is": "interact_done", "anchor": "forest.shop_roof" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.shop_roof.title", "text": "note.lasttrain.shop_roof.text", "anchor": "forest.shop_roof", "delay_s": 0.5 } ] },
+    { "id": "note_ranger_radio", "when": { "is": "interact_done", "anchor": "forest.ranger_radio" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.ranger_radio.title", "text": "note.lasttrain.ranger_radio.text", "anchor": "forest.ranger_radio", "delay_s": 0.5 } ] },
+    { "id": "note_lookout_lamp", "when": { "is": "interact_done", "anchor": "forest.lookout_lamp" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.lookout_lamp.title", "text": "note.lasttrain.lookout_lamp.text", "anchor": "forest.lookout_lamp", "delay_s": 0.5 } ] },
+    { "id": "checkpoint", "when": { "is": "train_past_s", "s": 1240 }, "do": [ { "action": "save_checkpoint", "id": "cp_ch3_entry", "anchor": "forest.entry_cp" } ] },
+    { "id": "one_click", "when": { "is": "train_past_s", "s": 1250 }, "do": [ { "action": "play_radio", "sound_id": "radio.ch3_entry" } ] },
+    { "id": "glimpse_a", "when": { "is": "train_past_s", "s": 1335 },
+      "do": [ { "action": "spawn_wave", "anchor": "forest.stalker_glimpse_a", "mob": "stalker", "behaviour": "glimpse", "count": 1, "cap": 12, "target": "train", "tag": "glimpse" } ] },
+    { "id": "leak", "when": { "is": "train_past_s", "s": 1350 },
+      "comment": "The leak slows the train to a crawl just before the first glimpse. The radio waits until that moment has passed.",
+      "do": [
+        { "action": "train_event", "type": "leak_fuel" },
+        { "action": "set_flag", "flag": "leaking" },
+        { "action": "play_radio", "sound_id": "radio.ch3_leak", "delay_s": 16 } ] },
+    { "id": "glimpse_a_gone", "when": { "is": "train_past_s", "s": 1450 }, "do": [ { "action": "despawn", "tag": "glimpse" } ] },
+    { "id": "glimpse_b", "when": { "is": "train_past_s", "s": 1500 },
+      "do": [
+        { "action": "spawn_wave", "anchor": "forest.stalker_glimpse_b", "mob": "stalker", "behaviour": "glimpse", "count": 1, "cap": 12, "target": "train", "tag": "glimpse" },
+        { "action": "play_sound", "sound": "stalker.mimic", "anchor": "forest.stalker_glimpse_b", "volume": 3, "delay_s": 4 } ] },
+    { "id": "stall", "when": { "is": "train_past_s", "s": 1700 },
+      "do": [
+        { "action": "despawn", "tag": "glimpse" },
+        { "action": "train_event", "type": "force_stop", "value": 0.1 },
+        { "action": "set_flag", "flag": "stalled" },
+        { "action": "play_radio", "sound_id": "radio.ch3_stall", "delay_s": 5 } ] },
+    { "id": "ambush", "when": { "any_of": [ { "is": "interact_started", "anchor": "forest.tanker_pump" }, { "all_of": [ { "is": "flag", "flag": "stalled" }, { "is": "after", "seconds": 60, "since": "stall" } ] } ] },
+      "comment": "Comes to every crew, whichever way it gets its fuel.",
+      "do": [
+        { "action": "set_music", "state": "combat" },
+        { "action": "spawn_wave", "anchor": "forest.spawn_woods_ambush", "mob": "infected", "variant": "civilian", "count": 5, "cap": 12, "target": "player", "tag": "woods", "delay_s": 3 },
+        { "action": "spawn_wave", "anchor": "forest.spawn_woods_ambush", "mob": "crawler", "count": 3, "cap": 12, "target": "player", "tag": "woods", "delay_s": 9 },
+        { "action": "spawn_wave", "anchor": "forest.spawn_woods_ambush", "mob": "infected", "variant": "depot_worker", "count": 3, "cap": 12, "target": "player", "tag": "woods", "delay_s": 16 } ] },
+    { "id": "stalker_hunts", "when": { "all_of": [ { "is": "flag", "flag": "stalled" }, { "is": "after", "seconds": 25, "since": "stall" } ] },
+      "do": [ { "action": "spawn_wave", "anchor": "forest.stalker_spawn_north", "mob": "stalker", "behaviour": "prowl", "zone": "forest.stalker_prowl_zone", "retreat": ["forest.stalker_spawn_north", "forest.stalker_spawn_south"], "count": 1, "cap": 12, "target": "player", "tag": "stalker" } ] },
+    { "id": "mimic", "calm": true, "when": { "all_of": [ { "is": "after", "seconds": 75, "since": "stall" }, { "is": "train_slower_than", "speed": 0.5 } ] },
+      "do": [
+        { "action": "play_radio", "sound_id": "radio.ch3_mimic" },
+        { "action": "play_radio", "sound_id": "radio.ch3_mimic_warning", "delay_s": 14 } ] },
+    { "id": "engine_back", "when": { "all_of": [ { "is": "after", "seconds": 5, "since": "stall" }, { "is": "part_state", "part": "0/ignition", "state": "on" }, { "is": "objective_done", "id": "ch3_derailer" } ] },
+      "do": [ { "action": "release_train", "anchor": "forest.fuel_station_stop" } ] },
+    { "id": "out_of_the_trees", "when": { "is": "train_past_s", "s": 1880 },
+      "do": [
+        { "action": "despawn", "tag": "stalker" },
+        { "action": "despawn", "tag": "woods" },
+        { "action": "set_music", "state": "exploration" },
+        { "action": "play_radio", "sound_id": "radio.ch3_military", "delay_s": 6 } ] }
+  ],
+
+  "choices": [
+    { "id": "ch3_fuel", "options": [
+      { "id": "tanker", "when": { "is": "interact_started", "anchor": "forest.tanker_pump" } },
+      { "id": "canisters", "when": { "is": "objective_done", "id": "ch3_get_fuel" } } ] }
+  ]
+}

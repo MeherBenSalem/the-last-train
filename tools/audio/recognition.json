@@ -1,0 +1,297 @@
+{
+  "any_downed": {
+    "errors": 0,
+    "hypothesis": "SOMEBODY'S GONE QUIET GET TO THEM THEY'VE STILL GOT TIME IF YOU GO NOW",
+    "words": 14
+  },
+  "any_driver": {
+    "errors": 1,
+    "hypothesis": "SHE WON'T DRIVE HERSELF BREAK OFF THROTTLE FORWARD ANY OF YOU WILL DO",
+    "words": 13
+  },
+  "any_quiet": {
+    "errors": 1,
+    "hypothesis": "STILL HERE JUST LISTENING IT'S NICE HEARING ME WHEELS",
+    "words": 9
+  },
+  "any_restore": {
+    "errors": 0,
+    "hypothesis": "NO NO NOT AGAIN WAKE UP COME ON I'M STILL HERE WAKE UP",
+    "words": 13
+  },
+  "any_resupply": {
+    "errors": 0,
+    "hypothesis": "YOU'RE RUNNING ON EMPTY TRY THE LOCKER IN THE LIVING CAR PEOPLE USED TO HIDE THINGS IN THERE",
+    "words": 18
+  },
+  "any_straggler": {
+    "errors": 0,
+    "hypothesis": "HOLD ON I'M COUNTING VOICES ONE OF YOU GOT LEFT BEHIND IS EVERYBODY ON THE TRAIN NOW",
+    "words": 17
+  },
+  "ch1_battery_hint": {
+    "errors": 2,
+    "hypothesis": "BATTERIES ON THE WRECK IN THE BACK BAY IT'S A HEAVY ONE DON'T DROP IT ON YOUR FOOT THERE'S NOBODY LEFT TO STITCH YOU",
+    "words": 24
+  },
+  "ch1_breach": {
+    "errors": 0,
+    "hypothesis": "THAT WOKE THEM THEY'RE COMING THROUGH THE WEST WALL SOMEBODY GET ON THAT GATE LEVER",
+    "words": 15
+  },
+  "ch1_depart": {
+    "errors": 3,
+    "hypothesis": "GATES UP AND THE FENCE IS GONE EVERYBODY ABOARD LET THEE BREAK OFF AND ROLL",
+    "words": 15
+  },
+  "ch1_fuel_hint": {
+    "errors": 2,
+    "hypothesis": "FUELS IN THE WIRE CAGE BY THE GATE TWO KINS GETS YOU OUT OF MY YARD AFTER THAT YOU'RE RUNNING ON FAITH",
+    "words": 22
+  },
+  "ch1_gate_hint": {
+    "errors": 1,
+    "hypothesis": "THE LEVERS BESIDE THE GATE YELLOW BOX PULL IT DOWN AND HOLD IT TILL SHE BITES",
+    "words": 16
+  },
+  "ch1_hello": {
+    "errors": 1,
+    "hypothesis": "WAIT IS THAT AN ENGINE THIS IS DESPATCH AT SUMMIT RELAY MY NAME'S WREN I'VE READ THAT MESSAGE OUT FOR NINE DAYS YOU'RE THE FIRST WHEELS I'VE HEARD",
+    "words": 28
+  },
+  "ch1_ignite_hint": {
+    "errors": 0,
+    "hypothesis": "THAT'S ALL SHE NEEDS FLIP THE IGNITION IN THE CAB BE READY THOUGH SHE'S LOUD AND THEY AREN'T DEAF",
+    "words": 19
+  },
+  "ch1_status": {
+    "errors": 2,
+    "hypothesis": "SOMEBODY'S MOVING UP THERE GOOD LISTEN THE DESIL IN BAY TOO STILL TURNS OVER HER NAME'S MARIGOLD SHE WANTS A BATTERY AND TWO CANS OF FUEL",
+    "words": 26
+  },
+  "ch1_wake": {
+    "errors": 0,
+    "hypothesis": "THIS IS THE EMERGENCY RAIL SERVICE THE FINAL EVACUATION CONVOY LEAVES MILITARY EXTRACTION IN SIXTY MINUTES IF YOU CAN HEAR THIS FOLLOW THE LINE EAST THIS MESSAGE REPEATS",
+    "words": 28
+  },
+  "ch2_breaker_hint": {
+    "errors": 1,
+    "hypothesis": "BREAKERS IN THE BASEMENT RIGHT SIDE OF THE TRACK I KNOW I WOULDN'T WANT TO GO DOWN THERE EITHER",
+    "words": 19
+  },
+  "ch2_clear": {
+    "errors": 0,
+    "hypothesis": "I HAD A MAN ON THIS FREQUENCY ON TUESDAY HE GOT AS FAR AS THE BOULEVARD YOU'RE PAST THE BOULEVARD KEEP GOING",
+    "words": 22
+  },
+  "ch2_fuse": {
+    "errors": 0,
+    "hypothesis": "YOU'VE BLOWN A FUSE ON THE TRAIN SECOND CAR THERE SHOULD BE SPARES WITH THE CRATES BY THE PLATFORM",
+    "words": 19
+  },
+  "ch2_overrun": {
+    "errors": 2,
+    "hypothesis": "TOWERS LIVE WATCH THE ALLEY WATCH THEE PLAZA THEY'RE COMING ROUND BEHIND YOU",
+    "words": 13
+  },
+  "ch2_route_hint": {
+    "errors": 1,
+    "hypothesis": "YOUR CALL AT THAT CONSOL LIGHT UP THE YARD SO YOU CAN SEE THEM OR GO DARK THROW IT FASTER AND CRACK OPEN THE CRANE BAY",
+    "words": 26
+  },
+  "ch2_secret": {
+    "errors": 1,
+    "hypothesis": "YARD CHANNEL SHE CAN'T HEAR US ON THIS ONE DO ME A FAVOR DON'T TELL WREN I'M OUT ON THE LINE SHE THINKS I'M IN THE SHELTER WITH THE OTHERS THERE ARE NO OTHERS",
+    "words": 34
+  },
+  "ch2_switch": {
+    "errors": 2,
+    "hypothesis": "EASE HER DOWN THE FREIGHT SWITCHES JAMMED AHEAD GET INTO THE MAINTENANCE BUILDING AND PUT THE POWER BACK THEN THROW THE LEVER IN THE SIGNAL TOWER",
+    "words": 27
+  },
+  "ch3_entry": {
+    "errors": 0,
+    "hypothesis": "I LOSE MOST PEOPLE IN THE TREES SO STAY WITH ME IF YOU CAN'T TALK JUST CLICK THE BUTTON ONE CLICK I'M HERE",
+    "words": 23
+  },
+  "ch3_fuel_hint": {
+    "errors": 2,
+    "hypothesis": "THREE KINS LYING ABOUT IN THE DARK IF YOU'RE QUIET OR THERE'S A TANKER WITH A PUMP IT'LL FILL YOU AND ONE GO AND EVERYTHING IN THAT WOOD WILL HEAR IT",
+    "words": 31
+  },
+  "ch3_leak": {
+    "errors": 1,
+    "hypothesis": "SMELL THAT THAT'S YOUR FUEL GOING ON THE BALLAST THE LINE SPLIT IN THE SECOND CAR GET A WRENCH ON IT",
+    "words": 21
+  },
+  "ch3_military": {
+    "errors": 3,
+    "hypothesis": "YOU'RE OUT I CAN BREATHE I'VE PICKED UP A BEACON AHEAD OF YOU CHECK POINT ZERO'S SEVEN SAME WORDS OVER AND OVER NOBODY'S CHANGED THE TAPE",
+    "words": 25
+  },
+  "ch3_mimic": {
+    "errors": 0,
+    "hypothesis": "ONE CLICK I'M HERE ONE CLICK I'M HERE COME OUT WHERE I CAN SEE YOU",
+    "words": 15
+  },
+  "ch3_mimic_warning": {
+    "errors": 0,
+    "hypothesis": "THAT WASN'T ME I HAVEN'T TOUCHED THE KEY IN FOUR MINUTES STAY IN YOUR LIGHTS DON'T ANSWER IT",
+    "words": 18
+  },
+  "ch3_reserve": {
+    "errors": 1,
+    "hypothesis": "THERE'S A CRATE BY THE CURB NEAR THE CANOPY I LEFT IT FOR A BAD DAY I'D SAY THIS IS ONE",
+    "words": 21
+  },
+  "ch3_restart": {
+    "errors": 4,
+    "hypothesis": "THAT'S ENOUGH FUEL GET IN THE CAB AND START HER IT HATES THE HEAD LAMPS GIVE IT THE HEAD LAMPS",
+    "words": 18
+  },
+  "ch3_stall": {
+    "errors": 0,
+    "hypothesis": "YOUR PRESSURE'S GONE YOU'RE STOPPING AREN'T YOU THERE'S AN OLD FILLING STATION RIGHT BESIDE YOU TAKE THE LIGHTS WITH YOU PLEASE",
+    "words": 21
+  },
+  "ch4_brute_down": {
+    "errors": 1,
+    "hypothesis": "YOU PUT THAT DOWN YOU FOUR THERE'S A VAULT AT THE BACK OF THE LAB THEY WON'T BE KNEADING WHAT'S IN IT",
+    "words": 22
+  },
+  "ch4_checkpoint": {
+    "errors": 2,
+    "hypothesis": "WELCOME TO CHECK POINT ZERO SEVEN YOU ARE SAFE LOCKDOWN IS IN EFFECT THE ARMORY AND THE LABORATORY ARE CLOSED YOU ARE SAFE YOU ARE SAFE",
+    "words": 25
+  },
+  "ch4_containment": {
+    "errors": 0,
+    "hypothesis": "POWER RESTORED THANK YOU SUBJECT NINE IS AWAKE SUBJECT NINE IS AWAKE PLEASE DO NOT RUN IT LIKES IT WHEN YOU RUN",
+    "words": 22
+  },
+  "ch4_evac_warning": {
+    "errors": 0,
+    "hypothesis": "I CALLED THE EVACUATION DESK AGAIN SOMEBODY PICKED UP THEY DIDN'T SPEAK I COULD HEAR THEM BREATHING I CAN'T CONFIRM THERE'S A CONVOY COME EAST ANYWAY",
+    "words": 26
+  },
+  "ch4_gate_hint": {
+    "errors": 3,
+    "hypothesis": "THE OVERRIDES AND THE GUARD BOOTH BY THEE GATE HIT IT WHEN YOU'RE READY TO GO AND NOT BEFORE",
+    "words": 19
+  },
+  "ch4_generator_hint": {
+    "errors": 2,
+    "hypothesis": "NO POWER NO GAIT THE GENERATORS UNDER YOUR FEET DOWN THE BUNKER STAIRS ALL THE WAY TO THE END",
+    "words": 19
+  },
+  "ch4_upgrades": {
+    "errors": 2,
+    "hypothesis": "WE'LL DID ALL ON THE ENGINE KIT FIRST I SPENT THIRTY YEARS KEEPING THAT LOCOMOTIVE PRETTY MAKE HER UGLY MAKE HER MEAN",
+    "words": 22
+  },
+  "ch5_bridge": {
+    "errors": 2,
+    "hypothesis": "I SEE YOUR LAMP DON'T BREAK DON'T YOU BREAK WHATEVER HAPPENS BEHIND YOU COME ON MARIGOLD COME ON COME",
+    "words": 19
+  },
+  "ch5_entry": {
+    "errors": 0,
+    "hypothesis": "SHUT THE DOORS BEFORE THE GREEN FOG PEOPLE WERE CALLING ME FROM DOWN IN THAT VALLEY ALL LAST WEEK THEY ALL SAID THE SAME WORD I TURNED THEM OFF",
+    "words": 29
+  },
+  "ch5_horde": {
+    "errors": 0,
+    "hypothesis": "WE CAN HEAR THE WHEELS WE CAN HEAR THE WHEELS WAIT FOR US WAIT FOR US",
+    "words": 16
+  },
+  "ch5_overheat": {
+    "errors": 2,
+    "hypothesis": "SHE'S BOILING COOL INTO THE PORT WRENCH ON THE MANIFOLD SECOND CAR YOU CAN'T PUSH A HOT ENGINE",
+    "words": 18
+  },
+  "ch5_rockslide": {
+    "errors": 2,
+    "hypothesis": "TRACKS BURIED WHEN IT CLEAR WITH THE CRANE SLOW AND CLEAN OR THERE'S A CHARGE AND YOU PUT THE PLOUGH THROUGH WHAT'S LEFT",
+    "words": 23
+  },
+  "ch5_silence": {
+    "errors": 1,
+    "hypothesis": "WHO WAS THAT ON THE YARD CHANNEL SOMEBODY SAYS SOMETHING HE TOLD ME HE WAS IN THE SHELTER HE TOLD ME IT WAS WARM",
+    "words": 24
+  },
+  "ch5_walk": {
+    "errors": 1,
+    "hypothesis": "I TOOK THE HANDCAR ON AHEAD SOMEBODY HAD TO LOOK AT THE BRIDGE BEFORE YOU PUT A TRAIN ON IT THE BOLTS ARE GONE SHE'LL HOLD YOU ONCE IF YOU'RE QUICK REN'S MY GIRL I SHOULD HAVE SAID",
+    "words": 38
+  },
+  "ch6_arrive": {
+    "errors": 2,
+    "hypothesis": "YOU SHOULD BE ABLE TO SEE THE FLOOD LIGHTS BY NOW YOU SHOULD BE ABLE TO SEE PEOPLE TELL ME YOU CAN SEE PEOPLE",
+    "words": 23
+  },
+  "ch6_no_rescue": {
+    "errors": 2,
+    "hypothesis": "EVACUATION ABOARDED WE LOST CONTAINMENT WE PUT FOUR HUNDRED ON THE PLATFORM AND SOMETHING WOKE UP UNDER THE HANGER NOBODY IS COMING IF YOU HAVE A TRAIN TAKE THE EMERGENCY TUNNEL THROUGH THE MOUNTAIN",
+    "words": 34
+  },
+  "ch6_run": {
+    "errors": 0,
+    "hypothesis": "RUN GET BACK ON THE TRAIN RUN",
+    "words": 7
+  },
+  "ch6_system_one": {
+    "errors": 0,
+    "hypothesis": "ONE'S UP DID THE GROUND JUST MOVE IT MOVED HERE TOO",
+    "words": 11
+  },
+  "ch6_system_two": {
+    "errors": 1,
+    "hypothesis": "THAT'S TOO THERE'S SOMETHING ON YOUR CHANNEL UNDER THE STATIC IT'S VERY BIG AND IT'S BREATHING IN",
+    "words": 17
+  },
+  "ch6_truth": {
+    "errors": 1,
+    "hypothesis": "SO I'VE BEEN SENDING PEOPLE THERE NINE DAYS ALL RIGHT ALL RIGHT SWEET TUNNEL POWER BLAST DOOR GET THOSE THREE GOING AND I'LL LIGHT THE LINE TO THE MOUNTAIN",
+    "words": 29
+  },
+  "ch7_door": {
+    "errors": 2,
+    "hypothesis": "I'VE GOT THE BLAST STORE I CAN HOLD IT TILL YOUR LAST CAR'S THROUGH BOOST BOOST BOAST",
+    "words": 17
+  },
+  "ch7_farewell": {
+    "errors": 3,
+    "hypothesis": "THIS IS WREN AT SUMMIT RELAY I'M NOT GOING TO READ THE MESSAGE TO DAY THE LAST TRAIN IS IN THE KETTLES ON COME UP WHEN YOU'RE READY",
+    "words": 27
+  },
+  "ch7_grapple": {
+    "errors": 2,
+    "hypothesis": "IT'S GOT HOLD OF THEE CARS HIT THEE CHEST FIX THAT ENGINE AND BOOST DON'T LET IT STOP YOU",
+    "words": 19
+  },
+  "ch7_phase1": {
+    "errors": 1,
+    "hypothesis": "THROTTLE WIDE OPEN IT'S ALONGSIDE YOU THERE'S LIGHT UNDER THE SKIN AT ITS SHOULDERS SHOOT THEE LIGHT",
+    "words": 17
+  },
+  "ch7_silence": {
+    "errors": 2,
+    "hypothesis": "TRAIN THIS IS DESPATCH THE DOORS DOWN ARE YOU THERE IF YOU CAN'T TALK JUST CLICK THE BUTTON",
+    "words": 18
+  },
+  "ch7_sunrise": {
+    "errors": 1,
+    "hypothesis": "THERE YOU ARE THAT'S MARIGOLD MY DAD ALWAYS SAID HE'D BRING HER ROUND THE BEND ONE MORNING TO SHOW ME THE RIVER SHE'S RIGHT ON TIME",
+    "words": 26
+  },
+  "ch7_tunnel": {
+    "errors": 1,
+    "hypothesis": "ONE CLICK I'M HERE WAIT FOR US WAIT FOR US IT WAS ONE IT WAS WARM",
+    "words": 16
+  },
+  "ch7_viaduct": {
+    "errors": 1,
+    "hypothesis": "I CAN SEE YOU BOTH FROM THE RIDGE BURN ME BOOST AND OUTRUN IT OR SLOW DOWN AND HURT IT JUST DON'T DO NEITHER",
+    "words": 24
+  }
+}

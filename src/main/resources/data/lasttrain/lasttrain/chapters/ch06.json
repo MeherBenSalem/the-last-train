@@ -1,0 +1,166 @@
+{
+  "chapter": 6,
+  "title": "card.lasttrain.ch6.title",
+  "subtitle": "card.lasttrain.ch6.subtitle",
+  "retake": { "s": 4550, "speed": 0,
+    "train": [
+      { "action": "train_event", "type": "new_train" },
+      { "action": "train_event", "type": "install", "part": "0/battery_slot" },
+      { "action": "train_event", "type": "install", "part": "0/mount_engine" },
+      { "action": "train_event", "type": "install", "part": "3/mount_turret" },
+      { "action": "train_event", "type": "install", "part": "1/mount_booster" },
+      { "action": "train_event", "type": "install", "part": "0/mount_plow" },
+      { "action": "train_event", "type": "install", "part": "2/mount_armor" },
+      { "action": "train_event", "type": "set_fuel", "value": 0.7 },
+      { "action": "train_event", "type": "ignition", "value": 1 } ],
+    "each": { "improvised_pipe": 1, "flashlight": 1, "medical_kit": 2, "tactical_armor_vest": 1, "emergency_flare": 1 },
+    "once": { "assault_rifle": 2, "ammo_rifle": 6, "shotgun": 1, "ammo_shotgun": 4, "pistol": 1, "ammo_pistol": 4, "heavy_wrench": 2, "handheld_radio": 1, "repair_kit": 3 },
+    "locker": { "ammo_turret": 3, "coolant_canister": 3, "repair_kit": 2, "medical_kit": 2 } },
+
+  "on_load": [
+    { "action": "set_blocker", "anchor": "evac.departure_gate", "instant": true },
+    { "action": "hold_train", "anchor": "evac.terminal_stop" },
+    { "action": "set_weather", "weather": "ash", "seconds": 12 },
+    { "action": "set_music", "state": "suspense" },
+    { "action": "chapter_card", "duration_s": 6, "delay_s": 3 }
+  ],
+  "on_finish": [
+    { "action": "release_train", "anchor": "evac.terminal_stop" },
+    { "action": "despawn", "tag": "concourse", "off_train": true },
+    { "action": "train_event", "type": "grant_boost", "if": { "is": "choice_is", "choice": "ch6_boot", "option": "overcharge" } }
+  ],
+
+  "usables": [
+    { "anchor": "evac.wrecked_heli_radio", "prompt": "interact.lasttrain.evac_radio", "hold_s": 1 },
+    { "anchor": "evac.registry", "prompt": "interact.lasttrain.evac_registry", "hold_s": 3 },
+    { "anchor": "evac.security_office", "prompt": "interact.lasttrain.evac_card", "hold_s": 3,
+      "on_done": [ { "action": "hint", "text": "hint.lasttrain.ch6_card" }, { "action": "play_sound", "sound": "radio.squelch", "anchor": "evac.security_office", "volume": 1 } ] },
+    { "anchor": "evac.drain_pump", "prompt": "interact.lasttrain.evac_pump", "hold_s": 2, "runs_s": 30, "guard": 9,
+      "on_start": [
+        { "action": "set_prop", "anchor": "evac.drain_pump", "mode": "on", "radius": 4 },
+        { "action": "play_sound", "sound": "ambient.generator_start", "anchor": "evac.drain_pump", "volume": 4 },
+        { "action": "hint", "text": "hint.lasttrain.ch6_pump" },
+        { "action": "spawn_wave", "anchor": "evac.spawn_gate_breach", "mob": "infected", "variant": "hazmat", "count": 3, "cap": 9, "target": "player", "tag": "concourse", "delay_s": 7 },
+        { "action": "spawn_wave", "anchor": "evac.spawn_gate_breach", "mob": "runner", "count": 2, "cap": 9, "target": "player", "tag": "concourse", "delay_s": 19 } ],
+      "on_done": [ { "action": "hint", "text": "hint.lasttrain.ch6_dry" } ] },
+    { "anchor": "evac.points_clamp", "prompt": "interact.lasttrain.evac_clamp", "hold_s": 5, "tool": "heavy_wrench",
+      "needs": { "is": "interact_done", "anchor": "evac.switch_console" }, "refusal": "refuse.lasttrain.evac_clamp",
+      "on_done": [ { "action": "play_sound", "sound": "ambient.switch_motor", "anchor": "evac.points_clamp", "volume": 3 } ] },
+    { "anchor": "evac.service_post", "prompt": "interact.lasttrain.evac_service", "hold_s": 5,
+      "on_done": [ { "action": "train_event", "type": "refuel", "value": 0.35 }, { "action": "play_sound", "sound": "ambient.switch_motor", "anchor": "evac.service_post", "volume": 2 } ] },
+    { "anchor": "evac.switch_console", "prompt": "interact.lasttrain.evac_switch", "hold_s": 3,
+      "needs": { "is": "interact_done", "anchor": "evac.registry" }, "refusal": "refuse.lasttrain.evac_cabin", "on_done": [ { "action": "set_prop", "anchor": "evac.switch_console", "mode": "on" } ] },
+    { "anchor": "evac.power_substation", "prompt": "interact.lasttrain.evac_power", "hold_s": 3,
+      "needs": { "is": "interact_done", "anchor": "evac.drain_pump" }, "refusal": "refuse.lasttrain.evac_flooded", "on_done": [ { "action": "set_prop", "anchor": "evac.power_substation", "mode": "on" } ] },
+    { "anchor": "evac.blastdoor_booth", "id": "overcharge", "side": "left", "prompt": "interact.lasttrain.evac_overcharge", "hold_s": 2,
+      "needs": { "all_of": [ { "is": "interact_done", "anchor": "evac.power_substation" }, { "is": "interact_done", "anchor": "evac.security_office" } ] }, "refusal": "refuse.lasttrain.evac_booth",
+      "on_done": [
+        { "action": "set_prop", "anchor": "evac.blastdoor_booth", "mode": "fault" },
+        { "action": "play_sound", "sound": "env.electric_spark", "anchor": "evac.blastdoor_booth", "volume": 3 },
+        { "action": "play_fx", "fx_id": "fx.electrical_arc", "anchor": "evac.blastdoor_booth" } ] },
+    { "anchor": "evac.blastdoor_booth", "id": "safe", "side": "right", "prompt": "interact.lasttrain.evac_safe_boot", "hold_s": 2, "runs_s": 25,
+      "needs": { "all_of": [ { "is": "interact_done", "anchor": "evac.power_substation" }, { "is": "interact_done", "anchor": "evac.security_office" } ] }, "refusal": "refuse.lasttrain.evac_booth",
+      "comment": "Nobody has to stay: the crew holds the concourse while it boots.",
+      "on_start": [ { "action": "hint", "text": "hint.lasttrain.ch6_booting" }, { "action": "play_sound", "sound": "ambient.switch_motor", "anchor": "evac.blastdoor_booth", "volume": 2 } ],
+      "on_done": [ { "action": "set_prop", "anchor": "evac.blastdoor_booth", "mode": "on" } ] }
+  ],
+  "supplies": [
+    { "at": "evac.emergency_cache", "items": { "ammo_turret": 5, "ammo_rifle": 6, "ammo_shotgun": 4, "ammo_pistol": 4, "medical_kit": 6, "coolant_canister": 4, "repair_kit": 4, "emergency_flare": 4, "heavy_wrench": 1 } },
+    { "at": "evac.screening_ward", "items": { "medical_kit": 4, "ammo_rifle": 3, "tactical_armor_vest": 1 } }
+  ],
+
+  "objectives": [
+    { "id": "ch6_arrive", "markers": ["evac.terminal_stop"],
+      "done": { "any_of": [
+        { "is": "train_stopped_at", "anchor": "evac.terminal_stop", "tol": 30 },
+        { "is": "flag", "flag": "system_1" },
+        { "is": "interact_done", "anchor": "evac.wrecked_heli_radio" } ] } },
+    { "id": "ch6_heli_radio", "markers": ["evac.wrecked_heli_radio"],
+      "done": { "any_of": [
+        { "is": "interact_done", "anchor": "evac.wrecked_heli_radio" }, { "is": "interact_started", "anchor": "evac.switch_console" },
+        { "is": "interact_started", "anchor": "evac.power_substation" }, { "is": "interact_started", "anchor": "evac.blastdoor_booth", "id": "safe" },
+        { "is": "interact_started", "anchor": "evac.blastdoor_booth", "id": "overcharge" } ] },
+      "on_done": [ { "action": "play_radio", "sound_id": "radio.ch6_no_rescue" }, { "action": "play_radio", "sound_id": "radio.ch6_truth" } ] },
+    { "id": "ch6_registry", "markers": ["evac.registry"], "done": { "any_of": [ { "is": "interact_done", "anchor": "evac.registry" }, { "is": "interact_done", "anchor": "evac.switch_console" } ] } },
+    { "id": "ch6_card", "markers": ["evac.security_office"], "done": { "any_of": [ { "is": "interact_done", "anchor": "evac.security_office" }, { "is": "interact_done", "anchor": "evac.blastdoor_booth" } ] } },
+    { "id": "ch6_drain", "markers": ["evac.drain_pump"], "done": { "any_of": [ { "is": "interact_done", "anchor": "evac.drain_pump" }, { "is": "interact_done", "anchor": "evac.power_substation" } ] },
+      "progress": { "goal": 30, "running": "evac.drain_pump" } },
+    { "id": "ch6_clamp", "markers": ["evac.points_clamp"], "show": { "is": "interact_done", "anchor": "evac.switch_console" },
+      "done": { "is": "interact_done", "anchor": "evac.points_clamp" },
+      "needs": [ { "item": "heavy_wrench", "source": "evac.emergency_cache", "key": true } ] },
+    { "id": "ch6_service", "optional": true, "markers": ["evac.service_post"], "done": { "is": "interact_done", "anchor": "evac.service_post" } },
+    { "id": "ch6_ward", "optional": true, "markers": ["evac.screening_ward"], "done": { "is": "interact_done", "anchor": "evac.screening_ward" } },
+    { "id": "ch6_switch", "markers": ["evac.switch_console"], "show": { "is": "interact_done", "anchor": "evac.registry" }, "done": { "is": "interact_done", "anchor": "evac.switch_console" } },
+    { "id": "ch6_power", "markers": ["evac.power_substation"], "show": { "is": "interact_done", "anchor": "evac.drain_pump" }, "done": { "is": "interact_done", "anchor": "evac.power_substation" } },
+    { "id": "ch6_blastdoor", "markers": ["evac.blastdoor_booth"],
+      "show": { "all_of": [ { "is": "interact_done", "anchor": "evac.power_substation" }, { "is": "interact_done", "anchor": "evac.security_office" } ] }, "done": { "is": "interact_done", "anchor": "evac.blastdoor_booth" },
+      "progress": { "goal": 25, "running": "evac.blastdoor_booth#safe" } },
+    { "id": "ch6_escape", "markers": ["0/throttle"], "done": { "is": "train_past_s", "s": 4600 } }
+  ],
+
+  "steps": [
+    { "id": "arrive", "objectives": ["ch6_arrive"],
+      "on_start": [ { "action": "play_radio", "sound_id": "radio.ch6_arrive", "delay_s": 6 } ],
+      "timeouts": [ { "after_s": 60, "repeat_s": 60, "do": [ { "action": "play_radio", "sound_id": "radio.any_driver", "repeat": true, "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] },
+    { "id": "wreck", "objectives": ["ch6_heli_radio"], "also": ["ch6_registry", "ch6_switch", "ch6_drain", "ch6_power", "ch6_card", "ch6_blastdoor", "ch6_service", "ch6_ward"],
+      "timeouts": [ { "after_s": 60, "finish": true, "do": [] } ] },
+    { "id": "systems", "objectives": ["ch6_registry", "ch6_switch", "ch6_clamp", "ch6_drain", "ch6_power", "ch6_card", "ch6_blastdoor", "ch6_service", "ch6_ward"],
+      "timeouts": [ { "after_s": 120, "repeat_s": 90, "do": [ { "action": "hint", "text": "hint.lasttrain.ch6_systems" } ] } ] },
+    { "id": "launch", "objectives": ["ch6_escape"],
+      "timeouts": [
+        { "after_s": 25, "repeat_s": 30, "do": [ { "action": "play_sound", "sound": "train.horn_blast", "part": "0/horn", "volume": 3, "if": { "is": "train_slower_than", "speed": 0.5 } }, { "action": "play_radio", "sound_id": "radio.ch6_run", "repeat": true, "if": { "is": "train_slower_than", "speed": 0.5 } } ] },
+        { "after_s": 60, "repeat_s": 60, "do": [ { "action": "hint", "text": "hint.lasttrain.ch6_drive", "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] }
+  ],
+
+  "triggers": [
+    { "id": "note_screening_ward", "when": { "is": "interact_done", "anchor": "evac.screening_ward" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.screening_ward.title", "text": "note.lasttrain.screening_ward.text", "anchor": "evac.screening_ward", "delay_s": 0.5 } ] },
+    { "id": "note_service_post", "when": { "is": "interact_done", "anchor": "evac.service_post" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.service_post.title", "text": "note.lasttrain.service_post.text", "anchor": "evac.service_post", "delay_s": 0.5 } ] },
+    { "id": "note_registry", "when": { "is": "interact_done", "anchor": "evac.registry" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.registry.title", "text": "note.lasttrain.registry.text", "anchor": "evac.registry", "delay_s": 0.5 } ] },
+    { "id": "checkpoint", "when": { "is": "train_stopped_at", "anchor": "evac.terminal_stop", "tol": 3 }, "do": [ { "action": "save_checkpoint", "id": "cp_ch6_entry", "anchor": "evac.terminal_stop" } ] },
+    { "id": "system_1", "when": { "any_of": [ { "is": "interact_done", "anchor": "evac.switch_console" }, { "is": "interact_done", "anchor": "evac.power_substation" }, { "is": "interact_done", "anchor": "evac.blastdoor_booth" } ] },
+      "do": [
+        { "action": "set_flag", "flag": "system_1" },
+        { "action": "begin_sequence", "id": "concourse", "max_s": 300 },
+        { "action": "set_music", "state": "combat", "delay_s": 2 },
+        { "action": "play_radio", "sound_id": "radio.ch6_system_one", "delay_s": 3 },
+        { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "evac.tremor_debris_zone", "params": { "strength": 0.4, "seconds": 3 }, "delay_s": 2 },
+        { "action": "trigger_collapse", "zone_anchor": "evac.tremor_debris_zone", "pattern": "tremor", "index": 1, "delay_s": 2 },
+        { "action": "spawn_wave", "anchor": "evac.spawn_concourse_left", "mob": "infected", "variant": "civilian", "count": 3, "cap": 10, "target": "player", "tag": "concourse", "delay_s": 5 },
+        { "action": "spawn_wave", "anchor": "evac.spawn_concourse_right", "mob": "runner", "count": 2, "cap": 10, "target": "player", "tag": "concourse", "delay_s": 9 } ] },
+    { "id": "system_2", "when": { "any_of": [
+        { "all_of": [ { "is": "interact_done", "anchor": "evac.switch_console" }, { "is": "interact_done", "anchor": "evac.power_substation" } ] },
+        { "all_of": [ { "is": "interact_done", "anchor": "evac.switch_console" }, { "is": "interact_done", "anchor": "evac.blastdoor_booth" } ] },
+        { "all_of": [ { "is": "interact_done", "anchor": "evac.power_substation" }, { "is": "interact_done", "anchor": "evac.blastdoor_booth" } ] } ] },
+      "do": [
+        { "action": "play_radio", "sound_id": "radio.ch6_system_two", "delay_s": 3 },
+        { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "evac.tremor_debris_zone", "params": { "strength": 0.6, "seconds": 4 }, "delay_s": 2 },
+        { "action": "trigger_collapse", "zone_anchor": "evac.tremor_debris_zone", "pattern": "tremor", "index": 2, "delay_s": 2 },
+        { "action": "spawn_wave", "anchor": "evac.spawn_concourse_right", "mob": "infected", "variant": "hazmat", "count": 4, "cap": 10, "target": "train", "tag": "concourse", "delay_s": 5 },
+        { "action": "spawn_wave", "anchor": "evac.spawn_concourse_right", "mob": "crawler", "count": 4, "cap": 10, "target": "train", "tag": "concourse", "delay_s": 10 } ] },
+    { "id": "awakening", "when": { "all_of": [ { "is": "interact_done", "anchor": "evac.points_clamp" }, { "is": "interact_done", "anchor": "evac.switch_console" }, { "is": "interact_done", "anchor": "evac.power_substation" }, { "is": "interact_done", "anchor": "evac.blastdoor_booth" } ] },
+      "do": [
+        { "action": "begin_sequence", "id": "colossus", "max_s": 240 },
+        { "action": "clear_blocker", "anchor": "evac.departure_gate", "instant": true, "if": { "is": "choice_is", "choice": "ch6_boot", "option": "overcharge" } },
+        { "action": "clear_blocker", "anchor": "evac.departure_gate", "if": { "not": { "is": "choice_is", "choice": "ch6_boot", "option": "overcharge" } } },
+        { "action": "release_train", "anchor": "evac.terminal_stop" },
+        { "action": "set_music", "state": "boss", "delay_s": 3 },
+        { "action": "spawn_boss", "anchor": "evac.colossus_reveal", "boss_id": "colossus", "mode": "reveal", "lane_anchors": [], "tag": "colossus", "delay_s": 3 },
+        { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "evac.colossus_reveal", "params": { "strength": 1.0, "seconds": 5 }, "delay_s": 3 },
+        { "action": "trigger_collapse", "zone_anchor": "evac.tremor_debris_zone", "pattern": "tremor", "index": 3, "delay_s": 4 },
+        { "action": "play_radio", "sound_id": "radio.ch6_run", "delay_s": 7 },
+        { "action": "spawn_wave", "anchor": "evac.spawn_concourse_left", "mob": "infected", "variant": "civilian", "count": 3, "cap": 10, "target": "player", "tag": "concourse", "delay_s": 6 },
+        { "action": "spawn_wave", "anchor": "evac.spawn_concourse_left", "mob": "runner", "count": 4, "cap": 10, "target": "player", "tag": "concourse", "delay_s": 9 } ] }
+  ],
+
+  "choices": [
+    { "id": "ch6_boot", "options": [
+      { "id": "overcharge", "when": { "is": "interact_done", "anchor": "evac.blastdoor_booth", "id": "overcharge" },
+        "do": [
+          { "action": "spawn_wave", "anchor": "evac.spawn_concourse_left", "mob": "runner", "count": 3, "cap": 12, "target": "player", "tag": "concourse", "delay_s": 2 },
+          { "action": "spawn_wave", "anchor": "evac.spawn_concourse_right", "mob": "runner", "count": 3, "cap": 12, "target": "player", "tag": "concourse", "delay_s": 3 } ] },
+      { "id": "safe", "when": { "is": "interact_started", "anchor": "evac.blastdoor_booth", "id": "safe" } } ] }
+  ]
+}

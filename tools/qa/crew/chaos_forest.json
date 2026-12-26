@@ -1,0 +1,17 @@
+{
+ "chapters": [
+  3
+ ],
+ "plans": [
+  "plan.json"
+ ],
+ "world": "run/map/world",
+ "limit_s": 1800,
+ "stall_s": 240,
+ "chaos": [
+  {"name": "separated: one player is left 160 blocks behind the moving train", "when": {"s": 1500}, "do": {"strand": [4]}, "expect": {"aboard": [4], "settle_s": 45, "within_s": 240}},
+  {"name": "the repair kit is lost", "when": {"objective": "ch3_seal_leak", "after_s": 8}, "do": {"lose_items": "repair_kit"}, "expect": {"objective": "ch3_seal_leak", "within_s": 240}},
+  {"name": "the server crashes while the crew looks for fuel", "when": {"objective": "ch3_get_fuel", "after_s": 25}, "do": {"kill_server": true}, "expect": {"objective": "ch3_get_fuel", "within_s": 480}},
+  {"name": "a player goes down alone in the forest", "when": {"objective": "ch3_get_fuel", "after_s": 60}, "do": {"down": [1]}, "expect": {"standing": [1], "settle_s": 3, "within_s": 90}}
+ ]
+}

@@ -1,0 +1,178 @@
+{
+  "chapter": 4,
+  "title": "card.lasttrain.ch4.title",
+  "subtitle": "card.lasttrain.ch4.subtitle",
+  "retake": { "s": 2190, "speed": 7,
+    "train": [
+      { "action": "train_event", "type": "new_train" },
+      { "action": "train_event", "type": "install", "part": "0/battery_slot" },
+      { "action": "train_event", "type": "set_fuel", "value": 0.8 },
+      { "action": "train_event", "type": "ignition", "value": 1 } ],
+    "each": { "improvised_pipe": 1, "flashlight": 1, "medical_kit": 2, "emergency_flare": 1 },
+    "once": { "pistol": 1, "ammo_pistol": 5, "shotgun": 1, "ammo_shotgun": 3, "heavy_wrench": 2, "crowbar": 1, "handheld_radio": 1, "repair_kit": 2 },
+    "locker": { "medical_kit": 2, "coolant_canister": 2, "repair_kit": 1 } },
+
+  "on_load": [
+    { "action": "set_blocker", "anchor": "military.blast_gate", "instant": true },
+    { "action": "hold_train", "anchor": "military.checkpoint_stop" },
+    { "action": "set_weather", "time": 16500, "weather": "clear", "fog_rgb": "#25303B", "near": 20, "far": 115, "seconds": 20 },
+    { "action": "set_music", "state": "suspense" },
+    { "action": "chapter_card", "duration_s": 6, "delay_s": 2 }
+  ],
+  "on_finish": [
+    { "action": "release_train", "anchor": "military.checkpoint_stop" },
+    { "action": "despawn", "tag": "brute" },
+    { "action": "despawn", "tag": "lab" }
+  ],
+
+  "usables": [
+    { "anchor": "military.generator_switch", "prompt": "interact.lasttrain.military_generator", "hold_s": 3 },
+    { "anchor": "military.gate_override", "prompt": "interact.lasttrain.military_override", "hold_s": 2,
+      "needs": { "all_of": [ { "is": "interact_done", "anchor": "military.generator_switch" }, { "is": "part_state", "part": "0/mount_engine", "state": "installed" }, { "is": "interact_done", "anchor": "military.gate_hydraulics" } ] },
+      "refusal": "refuse.lasttrain.military_override" },
+    { "anchor": "military.barracks_desk", "prompt": "interact.lasttrain.military_card", "hold_s": 3,
+      "on_done": [ { "action": "hint", "text": "hint.lasttrain.ch4_card" } ] },
+    { "anchor": "military.siren_box", "prompt": "interact.lasttrain.military_siren", "hold_s": 4,
+      "when": { "is": "interact_done", "anchor": "military.generator_switch" },
+      "on_done": [ { "action": "play_sound", "sound": "ambient.switch_motor", "anchor": "military.siren_box", "volume": 2 }, { "action": "hint", "text": "hint.lasttrain.ch4_quiet" } ] },
+    { "anchor": "military.gantry_hoist", "prompt": "interact.lasttrain.military_hoist", "hold_s": 2, "runs_s": 30, "guard": 9,
+      "needs": { "is": "interact_done", "anchor": "military.generator_switch" }, "refusal": "refuse.lasttrain.military_no_power",
+      "on_start": [
+        { "action": "set_prop", "anchor": "military.gantry_hoist", "mode": "on" },
+        { "action": "play_sound", "sound": "ambient.machinery", "anchor": "military.gantry_hoist", "volume": 4 },
+        { "action": "hint", "text": "hint.lasttrain.ch4_hoist" } ],
+      "on_done": [ { "action": "hint", "text": "hint.lasttrain.ch4_crate" }, { "action": "play_sound", "sound": "env.debris_crash", "anchor": "military.gantry_crate", "volume": 2 } ] },
+    { "anchor": "military.gate_hydraulics", "prompt": "interact.lasttrain.military_hydraulics", "hold_s": 6,
+      "on_done": [ { "action": "set_prop", "anchor": "military.gate_hydraulics", "mode": "on" }, { "action": "play_sound", "sound": "ambient.switch_motor", "anchor": "military.gate_hydraulics", "volume": 3 } ] }
+  ],
+  "supplies": [
+    { "at": "military.armory_rack", "items": { "assault_rifle": 2, "ammo_rifle": 6, "tactical_armor_vest": 4, "medical_kit": 4 } },
+    { "at": "military.supply_bunker",
+      "items": { "upgrade_kit_engine": 1, "upgrade_kit_booster": 1, "upgrade_kit_armor": 1, "ammo_turret": 3, "coolant_canister": 3, "repair_kit": 4, "fuel_canister": 2 },
+      "open": { "all_of": [ { "is": "interact_done", "anchor": "military.generator_switch" }, { "is": "interact_done", "anchor": "military.barracks_desk" } ] }, "refusal": "refuse.lasttrain.military_bunker" },
+    { "at": "military.gantry_crate", "items": { "upgrade_kit_turret": 1, "upgrade_kit_plow": 1, "ammo_turret": 3 },
+      "open": { "is": "interact_done", "anchor": "military.gantry_hoist" }, "refusal": "refuse.lasttrain.military_crate" },
+    { "at": "military.lab_office", "items": { "medical_kit": 3, "ammo_shotgun": 3 } },
+    { "at": "military.signals_truck", "items": { "ammo_rifle": 4, "repair_kit": 2, "emergency_flare": 3 } },
+    { "at": "military.lab_vault",
+      "items": { "upgrade_kit_cooling": 1, "upgrade_kit_windows": 1, "upgrade_kit_roofcage": 1, "upgrade_kit_floodlights": 1, "upgrade_kit_fueltank": 1, "upgrade_kit_storage": 1, "ammo_rifle": 4, "ammo_shotgun": 3, "medical_kit": 3 },
+      "open": { "is": "entity_dead", "tag": "brute" }, "refusal": "refuse.lasttrain.military_vault" }
+  ],
+
+  "objectives": [
+    { "id": "ch4_approach", "markers": ["military.checkpoint_stop"],
+      "done": { "any_of": [ { "is": "train_stopped_at", "anchor": "military.checkpoint_stop", "tol": 25 }, { "is": "interact_done", "anchor": "military.generator_switch" }, { "is": "train_past_s", "s": 2440 } ] } },
+    { "id": "ch4_armory", "optional": true, "markers": ["military.armory_rack"], "done": { "is": "interact_done", "anchor": "military.armory_rack" } },
+    { "id": "ch4_generator", "markers": ["military.lab_entrance", "military.generator_switch"], "done": { "is": "interact_done", "anchor": "military.generator_switch" } },
+    { "id": "ch4_brute", "markers": ["military.gate_override"],
+      "done": { "any_of": [ { "is": "entity_dead", "tag": "brute" }, { "is": "interact_done", "anchor": "military.gate_override" } ] } },
+    { "id": "ch4_core_upgrades", "markers": ["military.supply_bunker", "military.gantry_crate", "0/mount_engine", "3/mount_turret", "1/mount_booster", "0/mount_plow", "2/mount_armor"],
+      "done": { "any_of": [
+        { "is": "interact_done", "anchor": "military.gate_override" },
+        { "all_of": [
+          { "is": "part_state", "part": "0/mount_engine", "state": "installed" }, { "is": "part_state", "part": "3/mount_turret", "state": "installed" },
+          { "is": "part_state", "part": "1/mount_booster", "state": "installed" }, { "is": "part_state", "part": "0/mount_plow", "state": "installed" },
+          { "is": "part_state", "part": "2/mount_armor", "state": "installed" } ] } ] },
+      "progress": { "goal": 5, "count": [
+        { "is": "part_state", "part": "0/mount_engine", "state": "installed" }, { "is": "part_state", "part": "3/mount_turret", "state": "installed" },
+        { "is": "part_state", "part": "1/mount_booster", "state": "installed" }, { "is": "part_state", "part": "0/mount_plow", "state": "installed" },
+        { "is": "part_state", "part": "2/mount_armor", "state": "installed" } ] },
+      "needs": [
+        { "item": "upgrade_kit_engine", "source": "military.supply_bunker", "key": true, "when": { "all_of": [ { "is": "interact_done", "anchor": "military.generator_switch" }, { "not": { "is": "part_state", "part": "0/mount_engine", "state": "installed" } } ] } },
+        { "item": "upgrade_kit_turret", "source": "military.gantry_crate", "key": true, "when": { "all_of": [ { "is": "interact_done", "anchor": "military.gantry_hoist" }, { "not": { "is": "part_state", "part": "3/mount_turret", "state": "installed" } } ] } },
+        { "item": "upgrade_kit_booster", "source": "military.supply_bunker", "key": true, "when": { "all_of": [ { "is": "interact_done", "anchor": "military.generator_switch" }, { "not": { "is": "part_state", "part": "1/mount_booster", "state": "installed" } } ] } },
+        { "item": "upgrade_kit_plow", "source": "military.gantry_crate", "key": true, "when": { "all_of": [ { "is": "interact_done", "anchor": "military.gantry_hoist" }, { "not": { "is": "part_state", "part": "0/mount_plow", "state": "installed" } } ] } },
+        { "item": "upgrade_kit_armor", "source": "military.supply_bunker", "key": true, "when": { "all_of": [ { "is": "interact_done", "anchor": "military.generator_switch" }, { "not": { "is": "part_state", "part": "2/mount_armor", "state": "installed" } } ] } } ] },
+    { "id": "ch4_card", "markers": ["military.barracks_desk"], "done": { "any_of": [ { "is": "interact_done", "anchor": "military.barracks_desk" }, { "is": "interact_done", "anchor": "military.supply_bunker" }, { "is": "interact_done", "anchor": "military.gate_override" } ] } },
+    { "id": "ch4_siren", "markers": ["military.siren_box"], "show": { "is": "interact_done", "anchor": "military.generator_switch" }, "done": { "any_of": [ { "is": "interact_done", "anchor": "military.siren_box" }, { "is": "interact_done", "anchor": "military.gate_override" } ] } },
+    { "id": "ch4_hoist", "markers": ["military.gantry_hoist"], "show": { "is": "interact_done", "anchor": "military.generator_switch" }, "done": { "any_of": [ { "is": "interact_done", "anchor": "military.gantry_hoist" }, { "is": "interact_done", "anchor": "military.gate_override" } ] },
+      "progress": { "goal": 30, "running": "military.gantry_hoist" } },
+    { "id": "ch4_hydraulics", "markers": ["military.gate_hydraulics"], "show": { "is": "objective_done", "id": "ch4_hoist" }, "done": { "is": "interact_done", "anchor": "military.gate_hydraulics" } },
+    { "id": "ch4_search", "optional": true, "markers": ["military.lab_office", "military.signals_truck"],
+      "done": { "all_of": [ { "is": "interact_done", "anchor": "military.lab_office" }, { "is": "interact_done", "anchor": "military.signals_truck" } ] },
+      "progress": { "goal": 2, "count": [ { "is": "interact_done", "anchor": "military.lab_office" }, { "is": "interact_done", "anchor": "military.signals_truck" } ] } },
+    { "id": "ch4_fortress", "optional": true, "markers": ["military.lab_vault"],
+      "show": { "is": "entity_dead", "tag": "brute" },
+      "done": { "all_of": [
+        { "is": "part_state", "part": "1/mount_cooling", "state": "installed" }, { "is": "part_state", "part": "2/mount_windows", "state": "installed" },
+        { "is": "part_state", "part": "3/mount_roofcage", "state": "installed" }, { "is": "part_state", "part": "0/mount_floodlights", "state": "installed" },
+        { "is": "part_state", "part": "1/mount_fueltank", "state": "installed" }, { "is": "part_state", "part": "2/mount_storage", "state": "installed" } ] },
+      "progress": { "goal": 6, "count": [
+        { "is": "part_state", "part": "1/mount_cooling", "state": "installed" }, { "is": "part_state", "part": "2/mount_windows", "state": "installed" },
+        { "is": "part_state", "part": "3/mount_roofcage", "state": "installed" }, { "is": "part_state", "part": "0/mount_floodlights", "state": "installed" },
+        { "is": "part_state", "part": "1/mount_fueltank", "state": "installed" }, { "is": "part_state", "part": "2/mount_storage", "state": "installed" } ] } },
+    { "id": "ch4_open_gate", "markers": ["military.gate_override", "0/throttle"], "done": { "is": "train_past_s", "s": 2800 } }
+  ],
+
+  "steps": [
+    { "id": "arrive", "objectives": ["ch4_approach"],
+      "timeouts": [ { "after_s": 120, "repeat_s": 90, "do": [ { "action": "play_radio", "sound_id": "radio.any_driver", "repeat": true, "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] },
+    { "id": "descend", "objectives": ["ch4_generator", "ch4_card", "ch4_armory", "ch4_search"],
+      "timeouts": [ { "after_s": 45, "repeat_s": 100, "do": [ { "action": "play_radio", "sound_id": "radio.ch4_generator_hint", "repeat": true } ] } ] },
+    { "id": "breach", "objectives": ["ch4_brute", "ch4_siren", "ch4_hoist", "ch4_core_upgrades", "ch4_hydraulics", "ch4_fortress", "ch4_search"],
+      "timeouts": [
+        { "after_s": 60, "repeat_s": 35, "do": [
+          { "action": "play_sound", "sound": "env.alarm_military", "anchor": "military.siren_box", "volume": 6, "if": { "not": { "is": "interact_done", "anchor": "military.siren_box" } } },
+          { "action": "spawn_wave", "anchor": "military.spawn_motor_pool", "mob": "infected", "variant": "depot_worker", "count": 3, "cap": 8, "target": "player", "tag": "lab", "if": { "not": { "is": "interact_done", "anchor": "military.siren_box" } } } ] },
+        { "after_s": 60, "repeat_s": 90, "do": [ { "action": "hint", "text": "hint.lasttrain.ch4_siren", "if": { "not": { "is": "interact_done", "anchor": "military.siren_box" } } } ] },
+        { "after_s": 100, "repeat_s": 120, "do": [ { "action": "hint", "text": "hint.lasttrain.ch4_choice", "if": { "not": { "is": "entity_dead", "tag": "brute" } } } ] },
+        { "after_s": 210, "repeat_s": 150, "do": [ { "action": "play_radio", "sound_id": "radio.ch4_gate_hint", "repeat": true } ] } ] },
+    { "id": "leave", "objectives": ["ch4_open_gate", "ch4_fortress"],
+      "on_start": [ { "action": "play_radio", "sound_id": "radio.ch4_gate_hint", "if": { "not": { "is": "interact_done", "anchor": "military.gate_override" } } } ],
+      "timeouts": [ { "after_s": 90, "repeat_s": 90, "do": [ { "action": "play_radio", "sound_id": "radio.any_driver", "repeat": true, "if": { "all_of": [ { "is": "interact_done", "anchor": "military.gate_override" }, { "is": "train_slower_than", "speed": 0.5 } ] } } ] } ] }
+  ],
+
+  "triggers": [
+    { "id": "note_lab_office", "when": { "is": "interact_done", "anchor": "military.lab_office" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.lab_office.title", "text": "note.lasttrain.lab_office.text", "anchor": "military.lab_office", "delay_s": 0.5 } ] },
+    { "id": "note_signals_truck", "when": { "is": "interact_done", "anchor": "military.signals_truck" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.signals_truck.title", "text": "note.lasttrain.signals_truck.text", "anchor": "military.signals_truck", "delay_s": 0.5 } ] },
+    { "id": "checkpoint", "when": { "is": "train_past_s", "s": 2190 }, "do": [ { "action": "save_checkpoint", "id": "cp_ch4_entry", "anchor": "military.entry_cp" } ] },
+    { "id": "greeting", "when": { "is": "train_past_s", "s": 2330 },
+      "do": [ { "action": "play_radio", "sound_id": "radio.ch4_checkpoint" }, { "action": "set_prop", "anchor": "military.gate_override", "mode": "on" } ] },
+    { "id": "containment", "when": { "is": "interact_done", "anchor": "military.generator_switch" },
+      "do": [
+        { "action": "save_checkpoint", "id": "cp_ch4_generator", "anchor": "military.generator_switch" },
+        { "action": "begin_sequence", "id": "brute", "max_s": 420 },
+        { "action": "set_prop", "anchor": "military.generator_switch", "mode": "on" },
+        { "action": "play_sound", "sound": "ambient.generator_start", "anchor": "military.generator_switch", "volume": 3 },
+        { "action": "set_prop", "anchor": "military.supply_bunker", "mode": "on" },
+        { "action": "play_radio", "sound_id": "radio.ch4_containment", "delay_s": 2 },
+        { "action": "play_sound", "sound": "env.alarm_military", "anchor": "military.brute_containment", "volume": 5, "delay_s": 3 },
+        { "action": "play_sound", "sound": "train.window_break", "anchor": "military.brute_containment", "volume": 4, "delay_s": 5 },
+        { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "military.brute_containment", "params": { "strength": 0.6, "seconds": 2 }, "delay_s": 5 },
+        { "action": "spawn_boss", "anchor": "military.brute_containment", "boss_id": "brute", "mode": "fight", "lane_anchors": ["military.brute_arena"], "tag": "brute", "delay_s": 5 },
+        { "action": "set_music", "state": "boss", "delay_s": 5 },
+        { "action": "spawn_wave", "anchor": "military.spawn_lab_infected", "mob": "infected", "variant": "hazmat", "count": 4, "cap": 10, "target": "player", "tag": "lab", "delay_s": 9 },
+        { "action": "spawn_wave", "anchor": "military.spawn_lab_infected", "mob": "infected", "variant": "depot_worker", "count": 4, "cap": 12, "target": "player", "tag": "lab", "delay_s": 14 },
+        { "action": "spawn_wave", "anchor": "military.spawn_lab_infected", "mob": "crawler", "count": 4, "cap": 12, "target": "player", "tag": "lab", "delay_s": 20 },
+        { "action": "spawn_wave", "anchor": "military.spawn_motor_pool", "mob": "infected", "variant": "depot_worker", "count": 4, "cap": 12, "target": "train", "tag": "lab", "delay_s": 28 },
+        { "action": "hint", "text": "hint.lasttrain.ch4_choice", "delay_s": 16 } ] },
+    { "id": "brute_down", "when": { "is": "entity_dead", "tag": "brute" },
+      "do": [
+        { "action": "end_sequence", "id": "brute" },
+        { "action": "set_music", "state": "exploration", "delay_s": 2 },
+        { "action": "set_prop", "anchor": "military.lab_vault", "mode": "on" },
+        { "action": "play_radio", "sound_id": "radio.ch4_brute_down", "delay_s": 3 } ] },
+    { "id": "kits_found", "when": { "is": "interact_done", "anchor": "military.supply_bunker" },
+      "do": [ { "action": "play_radio", "sound_id": "radio.ch4_upgrades" } ] },
+    { "id": "gate_opens", "when": { "is": "interact_done", "anchor": "military.gate_override" },
+      "do": [
+        { "action": "clear_blocker", "anchor": "military.blast_gate" },
+        { "action": "release_train", "anchor": "military.checkpoint_stop" },
+        { "action": "play_sound", "sound": "env.alarm_military", "anchor": "military.blast_gate", "volume": 4 } ] },
+    { "id": "away", "when": { "is": "train_past_s", "s": 2530 },
+      "do": [
+        { "action": "end_sequence" },
+        { "action": "despawn", "tag": "brute" },
+        { "action": "despawn", "tag": "lab" },
+        { "action": "set_music", "state": "exploration" },
+        { "action": "play_radio", "sound_id": "radio.ch4_evac_warning", "delay_s": 5 } ] }
+  ],
+
+  "choices": [
+    { "id": "ch4_brute", "options": [
+      { "id": "fight", "when": { "is": "entity_dead", "tag": "brute" } },
+      { "id": "run", "when": { "is": "interact_done", "anchor": "military.gate_override" } } ] }
+  ]
+}

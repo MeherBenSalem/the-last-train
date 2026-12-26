@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/block","textures":{"p":"lasttrain:block/pipe_steel","e":"lasttrain:block/pipe_steel_end","particle":"lasttrain:block/pipe_steel"},"elements":[{"from":[4,4,4],"to":[12,12,12],"faces":{"down":{"texture":"#p"},"up":{"texture":"#p"},"north":{"texture":"#p"},"south":{"texture":"#p"},"west":{"texture":"#p"},"east":{"texture":"#p"}}}]}

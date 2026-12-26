@@ -1,0 +1,1 @@
+{"variants":{"axis=y":{"model":"lasttrain:block/truss"},"axis=z":{"model":"lasttrain:block/truss","x":90},"axis=x":{"model":"lasttrain:block/truss","x":90,"y":90}}}

@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.thelasttrain.cinematics.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["CameraMixin", "ClientLevelDataMixin", "RecordingPlayerMixin", "WeatherMixin"],
+  "injectors": {"defaultRequire": 1}
+}

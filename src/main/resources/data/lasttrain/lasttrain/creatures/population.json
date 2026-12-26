@@ -1,0 +1,13 @@
+{
+  "hard_limit": 24,
+  "activation_distance": 80,
+  "forget_distance": 130,
+  "behind_train": 44,
+  "behind_train_watched": 28,
+  "spawn_distance": 7,
+  "give_up_distance": 55,
+  "stranded_s": 7,
+  "spare_after_down_s": 4,
+  "scream_pause_s": 9,
+  "routes_per_tick": 2
+}

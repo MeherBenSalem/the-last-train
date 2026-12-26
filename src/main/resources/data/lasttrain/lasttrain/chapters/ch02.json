@@ -1,0 +1,196 @@
+{
+  "chapter": 2,
+  "title": "card.lasttrain.ch2.title",
+  "subtitle": "card.lasttrain.ch2.subtitle",
+  "retake": { "s": 400, "speed": 7,
+    "train": [
+      { "action": "train_event", "type": "new_train" },
+      { "action": "train_event", "type": "install", "part": "0/battery_slot" },
+      { "action": "train_event", "type": "set_fuel", "value": 0.65 },
+      { "action": "train_event", "type": "ignition", "value": 1 } ],
+    "each": { "improvised_pipe": 1, "flashlight": 1, "medical_kit": 1, "emergency_flare": 1 },
+    "once": { "pistol": 1, "ammo_pistol": 3, "heavy_wrench": 2, "crowbar": 1, "handheld_radio": 1, "repair_kit": 2 },
+    "locker": { "fuel_canister": 1, "medical_kit": 1 } },
+
+  "on_load": [
+    { "action": "set_blocker", "anchor": "city.switch_blocker", "instant": true },
+    { "action": "set_weather", "time": 11800, "weather": "ash", "fog_rgb": "#5C5349", "near": 24, "far": 130, "seconds": 20 },
+    { "action": "set_music", "state": "exploration" },
+    { "action": "chapter_card", "duration_s": 6, "delay_s": 2 }
+  ],
+  "on_finish": [ { "action": "despawn", "tag": "yard" }, { "action": "despawn", "tag": "boulevard" } ],
+
+  "usables": [
+    { "anchor": "city.breaker_panel", "prompt": "interact.lasttrain.city_breaker", "hold_s": 3 },
+    { "anchor": "city.power_choice_console", "id": "floodlights", "side": "left", "prompt": "interact.lasttrain.city_floodlights", "hold_s": 1.5,
+      "needs": { "is": "interact_done", "anchor": "city.breaker_panel" }, "refusal": "refuse.lasttrain.city_no_power" },
+    { "anchor": "city.power_choice_console", "id": "override", "side": "right", "prompt": "interact.lasttrain.city_override", "hold_s": 1.5,
+      "needs": { "is": "interact_done", "anchor": "city.breaker_panel" }, "refusal": "refuse.lasttrain.city_no_power" },
+    { "anchor": "city.relay_fusebox", "prompt": "interact.lasttrain.city_relay", "hold_s": 4, "takes": { "spare_fuse": 1 },
+      "needs": { "is": "interact_done", "anchor": "city.breaker_panel" }, "refusal": "refuse.lasttrain.city_relay_dead",
+      "on_done": [ { "action": "set_prop", "anchor": "city.relay_fusebox", "mode": "on" }, { "action": "play_sound", "sound": "ambient.power_restore", "anchor": "city.relay_fusebox", "volume": 2 } ] },
+    { "anchor": "city.crane_controls", "prompt": "interact.lasttrain.city_crane", "hold_s": 3, "runs_s": 35, "guard": 9,
+      "needs": { "is": "interact_done", "anchor": "city.breaker_panel" }, "refusal": "refuse.lasttrain.city_crane_dead",
+      "on_start": [
+        { "action": "set_prop", "anchor": "city.crane_controls", "mode": "on" },
+        { "action": "play_sound", "sound": "ambient.machinery", "anchor": "city.crane_controls", "volume": 4 },
+        { "action": "hint", "text": "hint.lasttrain.ch2_crane_running" },
+        { "action": "spawn_wave", "anchor": "city.spawn_crane_street", "mob": "infected", "variant": "civilian", "count": 4, "cap": 10, "target": "player", "tag": "yard", "delay_s": 6 },
+        { "action": "spawn_wave", "anchor": "city.spawn_crane_street", "mob": "runner", "count": 2, "cap": 10, "target": "player", "tag": "yard", "delay_s": 18 } ],
+      "on_done": [
+        { "action": "play_sound", "sound": "env.debris_crash", "anchor": "city.crane_controls", "volume": 3 },
+        { "action": "hint", "text": "hint.lasttrain.ch2_points_free" } ] },
+    { "anchor": "city.points_crank", "prompt": "interact.lasttrain.city_points", "hold_s": 6, "tool": "heavy_wrench",
+      "needs": { "is": "interact_done", "anchor": "city.crane_controls" }, "refusal": "refuse.lasttrain.city_points_blocked",
+      "on_done": [ { "action": "set_prop", "anchor": "city.points_crank", "mode": "on" }, { "action": "play_sound", "sound": "ambient.switch_motor", "anchor": "city.points_crank", "volume": 3 } ] },
+    { "anchor": "city.signal_tower_lever", "prompt": "interact.lasttrain.city_lever", "hold_s": 2.5,
+      "needs": { "all_of": [ { "is": "flag", "flag": "tower_live" }, { "is": "interact_done", "anchor": "city.relay_fusebox" }, { "is": "interact_done", "anchor": "city.points_crank" } ] },
+      "refusal": "refuse.lasttrain.city_tower_dead" }
+  ],
+  "supplies": [
+    { "at": "city.yard_supplies", "items": { "spare_fuse": 3, "heavy_wrench": 1, "medical_kit": 3, "repair_kit": 2, "ammo_pistol": 4, "emergency_flare": 4 } },
+    { "at": "city.crane_salvage_cache", "items": { "shotgun": 1, "ammo_shotgun": 3, "repair_kit": 1 },
+      "open": { "is": "choice_is", "choice": "ch2_power", "option": "override" }, "refusal": "refuse.lasttrain.city_crane_locked" },
+    { "at": "city.pharmacy", "items": { "medical_kit": 4, "emergency_flare": 2 } },
+    { "at": "city.flat", "items": { "ammo_pistol": 4, "repair_kit": 1, "flashlight": 1 } },
+    { "at": "city.police_van", "items": { "ammo_pistol": 4, "ammo_shotgun": 2, "tactical_armor_vest": 1 } }
+  ],
+
+  "objectives": [
+    { "id": "ch2_stop_yard", "markers": ["city.yard_stop"],
+      "done": { "any_of": [
+        { "is": "train_stopped_at", "anchor": "city.yard_stop", "tol": 19 },
+        { "is": "interact_done", "anchor": "city.breaker_panel" },
+        { "is": "train_past_s", "s": 860 } ] } },
+    { "id": "ch2_breaker", "markers": ["city.maint_entrance", "city.breaker_panel"],
+      "done": { "is": "interact_done", "anchor": "city.breaker_panel" } },
+    { "id": "ch2_power_route", "markers": ["city.power_choice_console"],
+      "done": { "is": "interact_done", "anchor": "city.power_choice_console" } },
+    { "id": "ch2_relay", "markers": ["city.yard_supplies", "city.relay_fusebox"],
+      "done": { "is": "interact_done", "anchor": "city.relay_fusebox" },
+      "needs": [ { "item": "spare_fuse", "source": "city.yard_supplies", "key": true } ] },
+    { "id": "ch2_crane", "markers": ["city.crane_controls"],
+      "done": { "is": "interact_done", "anchor": "city.crane_controls" },
+      "progress": { "goal": 35, "running": "city.crane_controls" } },
+    { "id": "ch2_points", "markers": ["city.points_crank"],
+      "show": { "is": "interact_done", "anchor": "city.crane_controls" },
+      "done": { "is": "interact_done", "anchor": "city.points_crank" },
+      "needs": [ { "item": "heavy_wrench", "source": "city.yard_supplies", "key": true } ] },
+    { "id": "ch2_search", "optional": true, "markers": ["city.pharmacy", "city.flat", "city.police_van"],
+      "done": { "all_of": [ { "is": "interact_done", "anchor": "city.pharmacy" }, { "is": "interact_done", "anchor": "city.flat" }, { "is": "interact_done", "anchor": "city.police_van" } ] },
+      "progress": { "goal": 3, "count": [ { "is": "interact_done", "anchor": "city.pharmacy" }, { "is": "interact_done", "anchor": "city.flat" }, { "is": "interact_done", "anchor": "city.police_van" } ] } },
+    { "id": "ch2_switch", "markers": ["city.signal_tower_lever"],
+      "done": { "is": "interact_done", "anchor": "city.signal_tower_lever" } },
+    { "id": "ch2_repair_fuse", "optional": true, "markers": ["1/fuse_box", "city.yard_supplies"],
+      "show": { "is": "flag", "flag": "fuse_blown" },
+      "done": { "is": "part_state", "part": "1/fuse_box", "state": "repaired" },
+      "needs": [ { "item": "spare_fuse", "source": "city.yard_supplies", "key": true, "when": { "is": "flag", "flag": "fuse_blown" } } ] },
+    { "id": "ch2_exit", "markers": ["0/throttle"],
+      "done": { "is": "train_past_s", "s": 1170 } }
+  ],
+
+  "steps": [
+    { "id": "approach", "objectives": ["ch2_stop_yard"],
+      "timeouts": [ { "after_s": 150, "repeat_s": 90, "do": [ { "action": "play_radio", "sound_id": "radio.any_driver", "repeat": true, "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] },
+    { "id": "breaker", "objectives": ["ch2_breaker"], "also": ["ch2_search"],
+      "timeouts": [ { "after_s": 60, "repeat_s": 100, "do": [ { "action": "play_radio", "sound_id": "radio.ch2_breaker_hint", "repeat": true } ] } ] },
+    { "id": "route", "objectives": ["ch2_power_route", "ch2_repair_fuse"], "also": ["ch2_relay", "ch2_crane", "ch2_search"],
+      "on_start": [ { "action": "play_radio", "sound_id": "radio.ch2_route_hint", "delay_s": 1 } ],
+      "timeouts": [ { "after_s": 60, "repeat_s": 60, "do": [ { "action": "hint", "text": "hint.lasttrain.ch2_route" } ] } ] },
+    { "id": "yard", "objectives": ["ch2_relay", "ch2_crane", "ch2_points", "ch2_repair_fuse", "ch2_search"],
+      "timeouts": [
+        { "after_s": 60, "repeat_s": 75, "do": [ { "action": "hint", "text": "hint.lasttrain.ch2_yard" } ] },
+        { "after_s": 70, "repeat_s": 45, "do": [ { "action": "spawn_wave", "anchor": "city.spawn_plaza_left", "mob": "infected", "variant": "civilian", "count": 3, "cap": 7, "target": "train", "tag": "yard" } ] } ] },
+    { "id": "switch", "objectives": ["ch2_switch", "ch2_repair_fuse", "ch2_search"],
+      "timeouts": [
+        { "after_s": 75, "repeat_s": 60, "do": [ { "action": "hint", "text": "hint.lasttrain.ch2_switch" } ] },
+        { "after_s": 80, "repeat_s": 40, "do": [ { "action": "spawn_wave", "anchor": "city.spawn_plaza_left", "mob": "infected", "variant": "civilian", "count": 3, "cap": 8, "target": "train", "tag": "yard" } ] } ] },
+    { "id": "exit", "objectives": ["ch2_exit", "ch2_repair_fuse"],
+      "timeouts": [ { "after_s": 45, "repeat_s": 60, "do": [ { "action": "play_radio", "sound_id": "radio.any_driver", "repeat": true, "if": { "is": "train_slower_than", "speed": 0.5 } } ] } ] }
+  ],
+
+  "triggers": [
+    { "id": "note_pharmacy", "when": { "is": "interact_done", "anchor": "city.pharmacy" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.pharmacy.title", "text": "note.lasttrain.pharmacy.text", "anchor": "city.pharmacy", "delay_s": 0.5 } ] },
+    { "id": "note_flat", "when": { "is": "interact_done", "anchor": "city.flat" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.flat.title", "text": "note.lasttrain.flat.text", "anchor": "city.flat", "delay_s": 0.5 } ] },
+    { "id": "note_police_van", "when": { "is": "interact_done", "anchor": "city.police_van" },
+      "do": [ { "action": "story_note", "title": "note.lasttrain.police_van.title", "text": "note.lasttrain.police_van.text", "anchor": "city.police_van", "delay_s": 0.5 } ] },
+    { "id": "checkpoint", "when": { "is": "train_past_s", "s": 400 }, "do": [ { "action": "save_checkpoint", "id": "cp_ch2_entry", "anchor": "city.entry_cp" } ] },
+    { "id": "secret", "when": { "is": "train_past_s", "s": 440 }, "do": [ { "action": "play_radio", "sound_id": "radio.ch2_secret" } ] },
+    { "id": "watchers", "when": { "is": "train_past_s", "s": 480 },
+      "do": [
+        { "action": "spawn_wave", "anchor": "city.rooftop_watchers_a", "mob": "infected", "variant": "civilian", "behaviour": "watch", "count": 3, "cap": 12, "target": "train", "tag": "watchers" },
+        { "action": "spawn_wave", "anchor": "city.rooftop_watchers_b", "mob": "infected", "variant": "civilian", "behaviour": "watch", "count": 3, "cap": 12, "target": "train", "tag": "watchers" },
+        { "action": "play_sound", "sound": "infected.scream_distant", "anchor": "city.rooftop_watchers_a", "volume": 6, "delay_s": 5 } ] },
+    { "id": "facade", "when": { "is": "train_past_s", "s": 612 },
+      "do": [
+        { "action": "trigger_collapse", "zone_anchor": "city.debris_drop_zone", "pattern": "facade" },
+        { "action": "play_fx", "fx_id": "fx.falling_debris", "anchor": "city.debris_drop_zone" },
+        { "action": "play_fx", "fx_id": "fx.dust_cloud", "anchor": "city.debris_drop_zone", "delay_s": 1.5 },
+        { "action": "play_sound", "sound": "env.debris_crash", "anchor": "city.debris_drop_zone", "volume": 4, "delay_s": 1 } ] },
+    { "id": "explosion", "when": { "is": "train_past_s", "s": 672 },
+      "do": [
+        { "action": "play_fx", "fx_id": "fx.explosion_distant", "anchor": "city.explosion_building" },
+        { "action": "play_sound", "sound": "env.explosion_distant", "anchor": "city.explosion_building", "volume": 8, "delay_s": 0.4 },
+        { "action": "play_fx", "fx_id": "fx.camera_shake", "anchor": "city.explosion_building", "params": { "strength": 0.3, "seconds": 1.2 }, "delay_s": 0.4 } ] },
+    { "id": "switch_ahead", "when": { "is": "train_past_s", "s": 705 },
+      "do": [ { "action": "play_radio", "sound_id": "radio.ch2_switch" }, { "action": "despawn", "tag": "watchers", "delay_s": 14 } ] },
+
+    { "id": "breaker_on", "when": { "is": "interact_done", "anchor": "city.breaker_panel" },
+      "do": [
+        { "action": "set_prop", "anchor": "city.breaker_panel", "mode": "on" },
+        { "action": "play_sound", "sound": "ambient.power_restore", "anchor": "city.breaker_panel", "volume": 2 },
+        { "action": "begin_sequence", "id": "yard_siege", "max_s": 240 },
+        { "action": "set_music", "state": "combat", "delay_s": 3 },
+        { "action": "spawn_wave", "anchor": "city.spawn_alley_right", "mob": "infected", "variant": "civilian", "count": 4, "cap": 10, "target": "train", "tag": "yard", "delay_s": 4 },
+        { "action": "spawn_wave", "anchor": "city.spawn_alley_right", "mob": "infected", "variant": "depot_worker", "count": 2, "cap": 10, "target": "player", "tag": "yard", "delay_s": 7 },
+        { "action": "spawn_wave", "anchor": "city.spawn_alley_right", "mob": "crawler", "count": 3, "cap": 10, "target": "train", "tag": "yard", "delay_s": 11 },
+        { "action": "train_event", "type": "damage_part", "part": "1/fuse_box", "delay_s": 15 },
+        { "action": "set_flag", "flag": "fuse_blown", "delay_s": 15 },
+        { "action": "play_radio", "sound_id": "radio.ch2_fuse", "delay_s": 17, "if": { "not": { "is": "part_state", "part": "1/fuse_box", "state": "repaired" } } } ] },
+    { "id": "tower_live", "when": { "is": "flag", "flag": "tower_live" },
+      "do": [
+        { "action": "set_prop", "anchor": "city.signal_tower_lever", "mode": "on" },
+        { "action": "play_radio", "sound_id": "radio.ch2_overrun" },
+        { "action": "hint", "text": "hint.lasttrain.ch2_tower_live" } ] },
+    { "id": "switch_thrown", "when": { "is": "interact_done", "anchor": "city.signal_tower_lever" },
+      "do": [
+        { "action": "clear_blocker", "anchor": "city.switch_blocker" },
+        { "action": "end_sequence", "id": "yard_siege", "delay_s": 15 } ] },
+
+    { "id": "boulevard", "when": { "is": "train_past_s", "s": 900 },
+      "do": [
+        { "action": "begin_sequence", "id": "boulevard", "max_s": 60 },
+        { "action": "set_music", "state": "chase" },
+        { "action": "spawn_wave", "anchor": "city.spawn_boulevard_chase", "mob": "runner", "count": 6, "cap": 12, "target": "train", "behaviour": "chase", "tag": "boulevard" } ] },
+    { "id": "city_clear", "when": { "is": "train_past_s", "s": 1080 },
+      "do": [
+        { "action": "end_sequence", "id": "boulevard" },
+        { "action": "set_music", "state": "exploration" },
+        { "action": "play_radio", "sound_id": "radio.ch2_clear" } ] }
+  ],
+
+  "choices": [
+    { "id": "ch2_power", "options": [
+      { "id": "floodlights", "when": { "is": "interact_done", "anchor": "city.power_choice_console", "id": "floodlights" },
+        "do": [
+          { "action": "set_prop", "anchor": "city.power_choice_console", "mode": "on" },
+          { "action": "set_prop", "anchor": "city.yard_stop", "mode": "on", "radius": 40 },
+          { "action": "set_flag", "flag": "tower_live", "delay_s": 45 },
+          { "action": "spawn_wave", "anchor": "city.spawn_plaza_left", "mob": "infected", "variant": "civilian", "count": 4, "cap": 12, "target": "train", "tag": "yard", "delay_s": 5 },
+          { "action": "spawn_wave", "anchor": "city.spawn_plaza_left", "mob": "runner", "count": 4, "cap": 12, "target": "train", "tag": "yard", "delay_s": 12 },
+          { "action": "train_event", "type": "damage_part", "part": "2/door_left", "value": 0.6, "delay_s": 20 } ] },
+      { "id": "override", "when": { "is": "interact_done", "anchor": "city.power_choice_console", "id": "override" },
+        "do": [
+          { "action": "set_prop", "anchor": "city.power_choice_console", "mode": "fault" },
+          { "action": "set_prop", "anchor": "city.yard_stop", "mode": "off", "radius": 40 },
+          { "action": "set_prop", "anchor": "city.crane_salvage_cache", "mode": "on" },
+          { "action": "set_flag", "flag": "tower_live", "delay_s": 15 },
+          { "action": "hint", "text": "hint.lasttrain.ch2_crane_open", "delay_s": 2 },
+          { "action": "spawn_wave", "anchor": "city.spawn_alley_right", "mob": "runner", "count": 3, "cap": 12, "target": "player", "tag": "yard", "delay_s": 1 },
+          { "action": "spawn_wave", "anchor": "city.spawn_plaza_left", "mob": "infected", "variant": "civilian", "count": 4, "cap": 12, "target": "train", "tag": "yard", "delay_s": 5 },
+          { "action": "spawn_wave", "anchor": "city.spawn_plaza_left", "mob": "runner", "count": 4, "cap": 12, "target": "train", "tag": "yard", "delay_s": 12 },
+          { "action": "train_event", "type": "damage_part", "part": "2/door_left", "value": 0.6, "delay_s": 20 } ] } ] }
+  ]
+}

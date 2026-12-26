@@ -1,0 +1,4261 @@
+{
+  "amb.city_distant_screams": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/scream_distant_1"
+      },
+      {
+        "name": "lasttrain:infected/scream_distant_2"
+      },
+      {
+        "name": "lasttrain:infected/scream_distant_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.amb.city_distant_screams"
+  },
+  "amb.forest_night": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/forest_night",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.amb.forest_night"
+  },
+  "amb.rain_roof": {
+    "sounds": [
+      {
+        "name": "lasttrain:amb/rain_roof"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.amb.rain_roof"
+  },
+  "amb.sunrise_meadow": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/sunrise",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.amb.sunrise_meadow"
+  },
+  "amb.tunnel_rumble": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/tunnel",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.amb.tunnel_rumble"
+  },
+  "amb.valley_industrial": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/valley",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.amb.valley_industrial"
+  },
+  "amb.wind_window": {
+    "sounds": [
+      {
+        "name": "lasttrain:amb/wind_window"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.amb.wind_window"
+  },
+  "ambient.alarm_containment": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/alarm_containment"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.alarm_containment"
+  },
+  "ambient.alarm_military": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/alarm_military"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.alarm_military"
+  },
+  "ambient.blast_door": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/blast_door"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.blast_door"
+  },
+  "ambient.bridge_collapse": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/bridge_collapse",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.bridge_collapse"
+  },
+  "ambient.bridge_groan": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/bridge_groan_1"
+      },
+      {
+        "name": "lasttrain:ambient/bridge_groan_2"
+      },
+      {
+        "name": "lasttrain:ambient/bridge_groan_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.bridge_groan"
+  },
+  "ambient.city": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/city",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.city"
+  },
+  "ambient.city_fire": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/city_fire",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.city_fire"
+  },
+  "ambient.collapse": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/collapse_1"
+      },
+      {
+        "name": "lasttrain:ambient/collapse_2"
+      },
+      {
+        "name": "lasttrain:ambient/collapse_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.collapse"
+  },
+  "ambient.debris_large": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/debris_large_1"
+      },
+      {
+        "name": "lasttrain:ambient/debris_large_2"
+      },
+      {
+        "name": "lasttrain:ambient/debris_large_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.debris_large"
+  },
+  "ambient.debris_small": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/debris_small_1"
+      },
+      {
+        "name": "lasttrain:ambient/debris_small_2"
+      },
+      {
+        "name": "lasttrain:ambient/debris_small_3"
+      },
+      {
+        "name": "lasttrain:ambient/debris_small_4"
+      },
+      {
+        "name": "lasttrain:ambient/debris_small_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.debris_small"
+  },
+  "ambient.depot": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/depot",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.depot"
+  },
+  "ambient.drip": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/drip_1"
+      },
+      {
+        "name": "lasttrain:ambient/drip_2"
+      },
+      {
+        "name": "lasttrain:ambient/drip_3"
+      },
+      {
+        "name": "lasttrain:ambient/drip_4"
+      },
+      {
+        "name": "lasttrain:ambient/drip_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.drip"
+  },
+  "ambient.electric_arc": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/electric_arc_1"
+      },
+      {
+        "name": "lasttrain:ambient/electric_arc_2"
+      },
+      {
+        "name": "lasttrain:ambient/electric_arc_3"
+      },
+      {
+        "name": "lasttrain:ambient/electric_arc_4"
+      },
+      {
+        "name": "lasttrain:ambient/electric_arc_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.electric_arc"
+  },
+  "ambient.electric_hum": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/electric_hum"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.electric_hum"
+  },
+  "ambient.evac": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/evac",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.evac"
+  },
+  "ambient.explosion_far": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/explosion_far_1"
+      },
+      {
+        "name": "lasttrain:ambient/explosion_far_2"
+      },
+      {
+        "name": "lasttrain:ambient/explosion_far_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.explosion_far"
+  },
+  "ambient.explosion_near": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/explosion_near_1"
+      },
+      {
+        "name": "lasttrain:ambient/explosion_near_2"
+      },
+      {
+        "name": "lasttrain:ambient/explosion_near_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.explosion_near"
+  },
+  "ambient.forest_dread": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/forest_dread",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.forest_dread"
+  },
+  "ambient.forest_night": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/forest_night",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.forest_night"
+  },
+  "ambient.generator_start": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/generator_start"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.generator_start"
+  },
+  "ambient.glass_crunch": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/glass_crunch_1"
+      },
+      {
+        "name": "lasttrain:ambient/glass_crunch_2"
+      },
+      {
+        "name": "lasttrain:ambient/glass_crunch_3"
+      },
+      {
+        "name": "lasttrain:ambient/glass_crunch_4"
+      },
+      {
+        "name": "lasttrain:ambient/glass_crunch_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.glass_crunch"
+  },
+  "ambient.lab": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/lab",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.lab"
+  },
+  "ambient.machinery": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/machinery"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.machinery"
+  },
+  "ambient.military": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/military",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.military"
+  },
+  "ambient.power_restore": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/power_restore"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.power_restore"
+  },
+  "ambient.rail_switch": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/rail_switch_1"
+      },
+      {
+        "name": "lasttrain:ambient/rail_switch_2"
+      },
+      {
+        "name": "lasttrain:ambient/rail_switch_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.rail_switch"
+  },
+  "ambient.rain_heavy": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/rain_heavy",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.rain_heavy"
+  },
+  "ambient.rain_light": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/rain_light",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.rain_light"
+  },
+  "ambient.rain_roof": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/rain_roof",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.rain_roof"
+  },
+  "ambient.searchlight_hum": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/searchlight_hum"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.searchlight_hum"
+  },
+  "ambient.sunrise": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/sunrise",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.sunrise"
+  },
+  "ambient.switch_motor": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/switch_motor"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.switch_motor"
+  },
+  "ambient.thunder_far": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/thunder_far_1"
+      },
+      {
+        "name": "lasttrain:ambient/thunder_far_2",
+        "stream": true
+      },
+      {
+        "name": "lasttrain:ambient/thunder_far_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.thunder_far"
+  },
+  "ambient.thunder_near": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/thunder_near_1"
+      },
+      {
+        "name": "lasttrain:ambient/thunder_near_2",
+        "stream": true
+      },
+      {
+        "name": "lasttrain:ambient/thunder_near_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.thunder_near"
+  },
+  "ambient.toxic": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/toxic",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.toxic"
+  },
+  "ambient.tunnel": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/tunnel",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.tunnel"
+  },
+  "ambient.valley": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/valley",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.valley"
+  },
+  "ambient.wind": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/wind",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.wind"
+  },
+  "ambient.wind_train": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/wind_train",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ambient.wind_train"
+  },
+  "boss.brute_armor_break": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/armor_break_1"
+      },
+      {
+        "name": "lasttrain:brute/armor_break_2"
+      },
+      {
+        "name": "lasttrain:brute/armor_break_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.boss.brute_armor_break"
+  },
+  "boss.brute_charge": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/charge_1"
+      },
+      {
+        "name": "lasttrain:brute/charge_2"
+      },
+      {
+        "name": "lasttrain:brute/charge_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.boss.brute_charge"
+  },
+  "boss.brute_roar": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/roar_1"
+      },
+      {
+        "name": "lasttrain:brute/roar_2"
+      },
+      {
+        "name": "lasttrain:brute/roar_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.boss.brute_roar"
+  },
+  "boss.brute_step": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/step_1"
+      },
+      {
+        "name": "lasttrain:brute/step_2"
+      },
+      {
+        "name": "lasttrain:brute/step_3"
+      },
+      {
+        "name": "lasttrain:brute/step_4"
+      },
+      {
+        "name": "lasttrain:brute/step_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.boss.brute_step"
+  },
+  "boss.colossus_roar": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/roar_1"
+      },
+      {
+        "name": "lasttrain:colossus/roar_2"
+      },
+      {
+        "name": "lasttrain:colossus/roar_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.boss.colossus_roar"
+  },
+  "boss.colossus_sever": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/tunnel_scream",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.boss.colossus_sever"
+  },
+  "boss.colossus_slam": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/slam_1"
+      },
+      {
+        "name": "lasttrain:colossus/slam_2"
+      },
+      {
+        "name": "lasttrain:colossus/slam_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.boss.colossus_slam"
+  },
+  "boss.colossus_step": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/step_1"
+      },
+      {
+        "name": "lasttrain:colossus/step_2"
+      },
+      {
+        "name": "lasttrain:colossus/step_3"
+      },
+      {
+        "name": "lasttrain:colossus/step_4"
+      },
+      {
+        "name": "lasttrain:colossus/step_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.boss.colossus_step"
+  },
+  "boss.colossus_weakpoint": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/weakpoint_hit_1"
+      },
+      {
+        "name": "lasttrain:colossus/weakpoint_hit_2"
+      },
+      {
+        "name": "lasttrain:colossus/weakpoint_hit_3"
+      },
+      {
+        "name": "lasttrain:colossus/weakpoint_hit_4"
+      },
+      {
+        "name": "lasttrain:colossus/weakpoint_hit_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.boss.colossus_weakpoint"
+  },
+  "brute.armor_break": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/armor_break_1"
+      },
+      {
+        "name": "lasttrain:brute/armor_break_2"
+      },
+      {
+        "name": "lasttrain:brute/armor_break_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.brute.armor_break"
+  },
+  "brute.charge": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/charge_1"
+      },
+      {
+        "name": "lasttrain:brute/charge_2"
+      },
+      {
+        "name": "lasttrain:brute/charge_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.brute.charge"
+  },
+  "brute.death": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/death"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.brute.death"
+  },
+  "brute.hurt": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/hurt_1"
+      },
+      {
+        "name": "lasttrain:brute/hurt_2"
+      },
+      {
+        "name": "lasttrain:brute/hurt_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.brute.hurt"
+  },
+  "brute.idle": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/idle_1"
+      },
+      {
+        "name": "lasttrain:brute/idle_2"
+      },
+      {
+        "name": "lasttrain:brute/idle_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.brute.idle"
+  },
+  "brute.phase": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/phase"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.brute.phase"
+  },
+  "brute.roar": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/roar_1"
+      },
+      {
+        "name": "lasttrain:brute/roar_2"
+      },
+      {
+        "name": "lasttrain:brute/roar_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.brute.roar"
+  },
+  "brute.slam": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/slam_1"
+      },
+      {
+        "name": "lasttrain:brute/slam_2"
+      },
+      {
+        "name": "lasttrain:brute/slam_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.brute.slam"
+  },
+  "brute.step": {
+    "sounds": [
+      {
+        "name": "lasttrain:brute/step_1"
+      },
+      {
+        "name": "lasttrain:brute/step_2"
+      },
+      {
+        "name": "lasttrain:brute/step_3"
+      },
+      {
+        "name": "lasttrain:brute/step_4"
+      },
+      {
+        "name": "lasttrain:brute/step_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.brute.step"
+  },
+  "colossus.awaken": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/awaken",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.awaken"
+  },
+  "colossus.breath": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/breath_1"
+      },
+      {
+        "name": "lasttrain:colossus/breath_2"
+      },
+      {
+        "name": "lasttrain:colossus/breath_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.breath"
+  },
+  "colossus.climb": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/climb_1"
+      },
+      {
+        "name": "lasttrain:colossus/climb_2"
+      },
+      {
+        "name": "lasttrain:colossus/climb_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.climb"
+  },
+  "colossus.fall": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/fall"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.fall"
+  },
+  "colossus.hurt": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/hurt_1"
+      },
+      {
+        "name": "lasttrain:colossus/hurt_2"
+      },
+      {
+        "name": "lasttrain:colossus/hurt_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.hurt"
+  },
+  "colossus.roar": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/roar_1"
+      },
+      {
+        "name": "lasttrain:colossus/roar_2"
+      },
+      {
+        "name": "lasttrain:colossus/roar_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.roar"
+  },
+  "colossus.run_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/run_loop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.run_loop"
+  },
+  "colossus.slam": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/slam_1"
+      },
+      {
+        "name": "lasttrain:colossus/slam_2"
+      },
+      {
+        "name": "lasttrain:colossus/slam_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.slam"
+  },
+  "colossus.step": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/step_1"
+      },
+      {
+        "name": "lasttrain:colossus/step_2"
+      },
+      {
+        "name": "lasttrain:colossus/step_3"
+      },
+      {
+        "name": "lasttrain:colossus/step_4"
+      },
+      {
+        "name": "lasttrain:colossus/step_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.step"
+  },
+  "colossus.swipe": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/swipe_1"
+      },
+      {
+        "name": "lasttrain:colossus/swipe_2"
+      },
+      {
+        "name": "lasttrain:colossus/swipe_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.swipe"
+  },
+  "colossus.tunnel_scream": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/tunnel_scream",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.tunnel_scream"
+  },
+  "colossus.weakpoint_hit": {
+    "sounds": [
+      {
+        "name": "lasttrain:colossus/weakpoint_hit_1"
+      },
+      {
+        "name": "lasttrain:colossus/weakpoint_hit_2"
+      },
+      {
+        "name": "lasttrain:colossus/weakpoint_hit_3"
+      },
+      {
+        "name": "lasttrain:colossus/weakpoint_hit_4"
+      },
+      {
+        "name": "lasttrain:colossus/weakpoint_hit_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.colossus.weakpoint_hit"
+  },
+  "crawler.alert": {
+    "sounds": [
+      {
+        "name": "lasttrain:crawler/alert_1"
+      },
+      {
+        "name": "lasttrain:crawler/alert_2"
+      },
+      {
+        "name": "lasttrain:crawler/alert_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.crawler.alert"
+  },
+  "crawler.attack": {
+    "sounds": [
+      {
+        "name": "lasttrain:crawler/attack_1"
+      },
+      {
+        "name": "lasttrain:crawler/attack_2"
+      },
+      {
+        "name": "lasttrain:crawler/attack_3"
+      },
+      {
+        "name": "lasttrain:crawler/attack_4"
+      },
+      {
+        "name": "lasttrain:crawler/attack_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.crawler.attack"
+  },
+  "crawler.death": {
+    "sounds": [
+      {
+        "name": "lasttrain:crawler/death_1"
+      },
+      {
+        "name": "lasttrain:crawler/death_2"
+      },
+      {
+        "name": "lasttrain:crawler/death_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.crawler.death"
+  },
+  "crawler.hiss": {
+    "sounds": [
+      {
+        "name": "lasttrain:crawler/hiss_1"
+      },
+      {
+        "name": "lasttrain:crawler/hiss_2"
+      },
+      {
+        "name": "lasttrain:crawler/hiss_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.crawler.hiss"
+  },
+  "crawler.hurt": {
+    "sounds": [
+      {
+        "name": "lasttrain:crawler/hurt_1"
+      },
+      {
+        "name": "lasttrain:crawler/hurt_2"
+      },
+      {
+        "name": "lasttrain:crawler/hurt_3"
+      },
+      {
+        "name": "lasttrain:crawler/hurt_4"
+      },
+      {
+        "name": "lasttrain:crawler/hurt_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.crawler.hurt"
+  },
+  "crawler.idle": {
+    "sounds": [
+      {
+        "name": "lasttrain:crawler/idle_1"
+      },
+      {
+        "name": "lasttrain:crawler/idle_2"
+      },
+      {
+        "name": "lasttrain:crawler/idle_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.crawler.idle"
+  },
+  "crawler.skitter": {
+    "sounds": [
+      {
+        "name": "lasttrain:crawler/skitter_1"
+      },
+      {
+        "name": "lasttrain:crawler/skitter_2"
+      },
+      {
+        "name": "lasttrain:crawler/skitter_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.crawler.skitter"
+  },
+  "crawler.step": {
+    "sounds": [
+      {
+        "name": "lasttrain:crawler/step_1"
+      },
+      {
+        "name": "lasttrain:crawler/step_2"
+      },
+      {
+        "name": "lasttrain:crawler/step_3"
+      },
+      {
+        "name": "lasttrain:crawler/step_4"
+      },
+      {
+        "name": "lasttrain:crawler/step_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.crawler.step"
+  },
+  "env.alarm_military": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/alarm_military"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.env.alarm_military"
+  },
+  "env.blast_door_slam": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/blast_door"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.env.blast_door_slam"
+  },
+  "env.bridge_collapse": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/bridge_collapse",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.env.bridge_collapse"
+  },
+  "env.debris_crash": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/debris_large_1"
+      },
+      {
+        "name": "lasttrain:ambient/debris_large_2"
+      },
+      {
+        "name": "lasttrain:ambient/debris_large_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.env.debris_crash"
+  },
+  "env.electric_spark": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/electric_arc_1"
+      },
+      {
+        "name": "lasttrain:ambient/electric_arc_2"
+      },
+      {
+        "name": "lasttrain:ambient/electric_arc_3"
+      },
+      {
+        "name": "lasttrain:ambient/electric_arc_4"
+      },
+      {
+        "name": "lasttrain:ambient/electric_arc_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.env.electric_spark"
+  },
+  "env.explosion_distant": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/explosion_far_1"
+      },
+      {
+        "name": "lasttrain:ambient/explosion_far_2"
+      },
+      {
+        "name": "lasttrain:ambient/explosion_far_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.env.explosion_distant"
+  },
+  "env.gate_roll": {
+    "sounds": [
+      {
+        "name": "lasttrain:env/gate_roll",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.env.gate_roll"
+  },
+  "env.rockslide_blast": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/explosion_near_1"
+      },
+      {
+        "name": "lasttrain:ambient/explosion_near_2"
+      },
+      {
+        "name": "lasttrain:ambient/explosion_near_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.env.rockslide_blast"
+  },
+  "env.thunder_crack": {
+    "sounds": [
+      {
+        "name": "lasttrain:ambient/thunder_near_1"
+      },
+      {
+        "name": "lasttrain:ambient/thunder_near_2",
+        "stream": true
+      },
+      {
+        "name": "lasttrain:ambient/thunder_near_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.env.thunder_crack"
+  },
+  "infected.alert": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/alert_1"
+      },
+      {
+        "name": "lasttrain:infected/alert_2"
+      },
+      {
+        "name": "lasttrain:infected/alert_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.infected.alert"
+  },
+  "infected.attack": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/attack_1"
+      },
+      {
+        "name": "lasttrain:infected/attack_2"
+      },
+      {
+        "name": "lasttrain:infected/attack_3"
+      },
+      {
+        "name": "lasttrain:infected/attack_4"
+      },
+      {
+        "name": "lasttrain:infected/attack_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.infected.attack"
+  },
+  "infected.death": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/death_1"
+      },
+      {
+        "name": "lasttrain:infected/death_2"
+      },
+      {
+        "name": "lasttrain:infected/death_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.infected.death"
+  },
+  "infected.door_bang": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/door_bang_1"
+      },
+      {
+        "name": "lasttrain:infected/door_bang_2"
+      },
+      {
+        "name": "lasttrain:infected/door_bang_3"
+      },
+      {
+        "name": "lasttrain:infected/door_bang_4"
+      },
+      {
+        "name": "lasttrain:infected/door_bang_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.infected.door_bang"
+  },
+  "infected.horde_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/horde_loop",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.infected.horde_loop"
+  },
+  "infected.hurt": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/hurt_1"
+      },
+      {
+        "name": "lasttrain:infected/hurt_2"
+      },
+      {
+        "name": "lasttrain:infected/hurt_3"
+      },
+      {
+        "name": "lasttrain:infected/hurt_4"
+      },
+      {
+        "name": "lasttrain:infected/hurt_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.infected.hurt"
+  },
+  "infected.idle": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/idle_1"
+      },
+      {
+        "name": "lasttrain:infected/idle_2"
+      },
+      {
+        "name": "lasttrain:infected/idle_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.infected.idle"
+  },
+  "infected.scream_distant": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/scream_distant_1"
+      },
+      {
+        "name": "lasttrain:infected/scream_distant_2"
+      },
+      {
+        "name": "lasttrain:infected/scream_distant_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.infected.scream_distant"
+  },
+  "infected.step": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/step_1"
+      },
+      {
+        "name": "lasttrain:infected/step_2"
+      },
+      {
+        "name": "lasttrain:infected/step_3"
+      },
+      {
+        "name": "lasttrain:infected/step_4"
+      },
+      {
+        "name": "lasttrain:infected/step_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.infected.step"
+  },
+  "item.coolant_pour": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/coolant_pour_1"
+      },
+      {
+        "name": "lasttrain:tool/coolant_pour_2"
+      },
+      {
+        "name": "lasttrain:tool/coolant_pour_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.item.coolant_pour"
+  },
+  "item.flashlight_click": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/flashlight_on_1"
+      },
+      {
+        "name": "lasttrain:tool/flashlight_on_2"
+      },
+      {
+        "name": "lasttrain:tool/flashlight_on_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.item.flashlight_click"
+  },
+  "item.fuel_pour": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/fuel_pour_1"
+      },
+      {
+        "name": "lasttrain:tool/fuel_pour_2"
+      },
+      {
+        "name": "lasttrain:tool/fuel_pour_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.item.fuel_pour"
+  },
+  "item.medkit_use": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/medkit_1"
+      },
+      {
+        "name": "lasttrain:tool/medkit_2"
+      },
+      {
+        "name": "lasttrain:tool/medkit_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.item.medkit_use"
+  },
+  "item.repair_wrench": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/repair_loop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.item.repair_wrench"
+  },
+  "mob.crawler_skitter": {
+    "sounds": [
+      {
+        "name": "lasttrain:mob/crawler_skitter"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.mob.crawler_skitter"
+  },
+  "mob.infected_attack": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/attack_1"
+      },
+      {
+        "name": "lasttrain:infected/attack_2"
+      },
+      {
+        "name": "lasttrain:infected/attack_3"
+      },
+      {
+        "name": "lasttrain:infected/attack_4"
+      },
+      {
+        "name": "lasttrain:infected/attack_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.mob.infected_attack"
+  },
+  "mob.infected_groan": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/idle_1"
+      },
+      {
+        "name": "lasttrain:infected/idle_2"
+      },
+      {
+        "name": "lasttrain:infected/idle_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.mob.infected_groan"
+  },
+  "mob.infected_scream": {
+    "sounds": [
+      {
+        "name": "lasttrain:infected/alert_1"
+      },
+      {
+        "name": "lasttrain:infected/alert_2"
+      },
+      {
+        "name": "lasttrain:infected/alert_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.mob.infected_scream"
+  },
+  "mob.runner_shriek": {
+    "sounds": [
+      {
+        "name": "lasttrain:runner/leap_1"
+      },
+      {
+        "name": "lasttrain:runner/leap_2"
+      },
+      {
+        "name": "lasttrain:runner/leap_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.mob.runner_shriek"
+  },
+  "mob.stalker_mimic": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/mimic_1"
+      },
+      {
+        "name": "lasttrain:stalker/mimic_2"
+      },
+      {
+        "name": "lasttrain:stalker/mimic_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.mob.stalker_mimic"
+  },
+  "mob.stalker_slash": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/attack_1"
+      },
+      {
+        "name": "lasttrain:stalker/attack_2"
+      },
+      {
+        "name": "lasttrain:stalker/attack_3"
+      },
+      {
+        "name": "lasttrain:stalker/attack_4"
+      },
+      {
+        "name": "lasttrain:stalker/attack_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.mob.stalker_slash"
+  },
+  "mob.stalker_stinger": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/reveal_1"
+      },
+      {
+        "name": "lasttrain:stalker/reveal_2"
+      },
+      {
+        "name": "lasttrain:stalker/reveal_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.mob.stalker_stinger"
+  },
+  "music.boss": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/boss_1",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.boss"
+  },
+  "music.boss_1": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/boss_1",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.boss_1"
+  },
+  "music.boss_2": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/boss_2",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.boss_2"
+  },
+  "music.chase": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/chase",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.chase"
+  },
+  "music.combat": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/combat",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.combat"
+  },
+  "music.credits": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/credits",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.credits"
+  },
+  "music.depot": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/depot",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.depot"
+  },
+  "music.ending": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/ending",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.ending"
+  },
+  "music.exploration": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/explore",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.exploration"
+  },
+  "music.explore": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/explore",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.explore"
+  },
+  "music.forest": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/forest",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.forest"
+  },
+  "music.stinger_reveal": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/stinger_reveal"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.stinger_reveal"
+  },
+  "music.stinger_scare": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/stinger_scare"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.stinger_scare"
+  },
+  "music.stinger_success": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/stinger_success"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.stinger_success"
+  },
+  "music.suspense": {
+    "sounds": [
+      {
+        "name": "lasttrain:music/suspense",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.music.suspense"
+  },
+  "player.breath_hurt": {
+    "sounds": [
+      {
+        "name": "lasttrain:player/breath_hurt_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:player/breath_hurt_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:player/breath_hurt_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.player.breath_hurt"
+  },
+  "player.downed": {
+    "sounds": [
+      {
+        "name": "lasttrain:player/downed_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:player/downed_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:player/downed_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.player.downed"
+  },
+  "player.downed_thud": {
+    "sounds": [
+      {
+        "name": "lasttrain:player/downed_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:player/downed_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:player/downed_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.player.downed_thud"
+  },
+  "player.heartbeat_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:player/heartbeat_loop",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.player.heartbeat_loop"
+  },
+  "player.revive_complete": {
+    "sounds": [
+      {
+        "name": "lasttrain:player/revived",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.player.revive_complete"
+  },
+  "player.revive_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:player/revive_loop",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.player.revive_loop"
+  },
+  "player.revived": {
+    "sounds": [
+      {
+        "name": "lasttrain:player/revived",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.player.revived"
+  },
+  "radio.close": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/close_1"
+      },
+      {
+        "name": "lasttrain:radio/close_2"
+      },
+      {
+        "name": "lasttrain:radio/close_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.close"
+  },
+  "radio.distorted": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/distorted_1"
+      },
+      {
+        "name": "lasttrain:radio/distorted_2"
+      },
+      {
+        "name": "lasttrain:radio/distorted_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.distorted"
+  },
+  "radio.interference": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/interference_1"
+      },
+      {
+        "name": "lasttrain:radio/interference_2"
+      },
+      {
+        "name": "lasttrain:radio/interference_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.interference"
+  },
+  "radio.open": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/open_1"
+      },
+      {
+        "name": "lasttrain:radio/open_2"
+      },
+      {
+        "name": "lasttrain:radio/open_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.open"
+  },
+  "radio.squelch": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/open_1"
+      },
+      {
+        "name": "lasttrain:radio/open_2"
+      },
+      {
+        "name": "lasttrain:radio/open_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.squelch"
+  },
+  "radio.static_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/static_loop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.static_loop"
+  },
+  "radio.vo.any_downed": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/any_downed",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.any_downed"
+  },
+  "radio.vo.any_driver": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/any_driver",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.any_driver"
+  },
+  "radio.vo.any_quiet": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/any_quiet",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.any_quiet"
+  },
+  "radio.vo.any_restore": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/any_restore",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.any_restore"
+  },
+  "radio.vo.any_resupply": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/any_resupply",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.any_resupply"
+  },
+  "radio.vo.any_straggler": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/any_straggler",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.any_straggler"
+  },
+  "radio.vo.ch1_battery_hint": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch1_battery_hint",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch1_battery_hint"
+  },
+  "radio.vo.ch1_breach": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch1_breach",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch1_breach"
+  },
+  "radio.vo.ch1_depart": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch1_depart",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch1_depart"
+  },
+  "radio.vo.ch1_fuel_hint": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch1_fuel_hint",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch1_fuel_hint"
+  },
+  "radio.vo.ch1_gate_hint": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch1_gate_hint",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch1_gate_hint"
+  },
+  "radio.vo.ch1_hello": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch1_hello",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch1_hello"
+  },
+  "radio.vo.ch1_ignite_hint": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch1_ignite_hint",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch1_ignite_hint"
+  },
+  "radio.vo.ch1_status": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch1_status",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch1_status"
+  },
+  "radio.vo.ch1_wake": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch1_wake",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch1_wake"
+  },
+  "radio.vo.ch2_breaker_hint": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch2_breaker_hint",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch2_breaker_hint"
+  },
+  "radio.vo.ch2_clear": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch2_clear",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch2_clear"
+  },
+  "radio.vo.ch2_fuse": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch2_fuse",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch2_fuse"
+  },
+  "radio.vo.ch2_overrun": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch2_overrun",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch2_overrun"
+  },
+  "radio.vo.ch2_route_hint": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch2_route_hint",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch2_route_hint"
+  },
+  "radio.vo.ch2_secret": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch2_secret",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch2_secret"
+  },
+  "radio.vo.ch2_switch": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch2_switch",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch2_switch"
+  },
+  "radio.vo.ch3_entry": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch3_entry",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch3_entry"
+  },
+  "radio.vo.ch3_fuel_hint": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch3_fuel_hint",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch3_fuel_hint"
+  },
+  "radio.vo.ch3_leak": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch3_leak",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch3_leak"
+  },
+  "radio.vo.ch3_military": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch3_military",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch3_military"
+  },
+  "radio.vo.ch3_mimic": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch3_mimic",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch3_mimic"
+  },
+  "radio.vo.ch3_mimic_warning": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch3_mimic_warning",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch3_mimic_warning"
+  },
+  "radio.vo.ch3_reserve": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch3_reserve",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch3_reserve"
+  },
+  "radio.vo.ch3_restart": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch3_restart",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch3_restart"
+  },
+  "radio.vo.ch3_stall": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch3_stall",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch3_stall"
+  },
+  "radio.vo.ch4_brute_down": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch4_brute_down",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch4_brute_down"
+  },
+  "radio.vo.ch4_checkpoint": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch4_checkpoint",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch4_checkpoint"
+  },
+  "radio.vo.ch4_containment": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch4_containment",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch4_containment"
+  },
+  "radio.vo.ch4_evac_warning": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch4_evac_warning",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch4_evac_warning"
+  },
+  "radio.vo.ch4_gate_hint": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch4_gate_hint",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch4_gate_hint"
+  },
+  "radio.vo.ch4_generator_hint": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch4_generator_hint",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch4_generator_hint"
+  },
+  "radio.vo.ch4_upgrades": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch4_upgrades",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch4_upgrades"
+  },
+  "radio.vo.ch5_bridge": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch5_bridge",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch5_bridge"
+  },
+  "radio.vo.ch5_entry": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch5_entry",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch5_entry"
+  },
+  "radio.vo.ch5_horde": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch5_horde",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch5_horde"
+  },
+  "radio.vo.ch5_overheat": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch5_overheat",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch5_overheat"
+  },
+  "radio.vo.ch5_rockslide": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch5_rockslide",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch5_rockslide"
+  },
+  "radio.vo.ch5_silence": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch5_silence",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch5_silence"
+  },
+  "radio.vo.ch5_walk": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch5_walk",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch5_walk"
+  },
+  "radio.vo.ch6_arrive": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch6_arrive",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch6_arrive"
+  },
+  "radio.vo.ch6_no_rescue": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch6_no_rescue",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch6_no_rescue"
+  },
+  "radio.vo.ch6_run": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch6_run",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch6_run"
+  },
+  "radio.vo.ch6_system_one": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch6_system_one",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch6_system_one"
+  },
+  "radio.vo.ch6_system_two": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch6_system_two",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch6_system_two"
+  },
+  "radio.vo.ch6_truth": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch6_truth",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch6_truth"
+  },
+  "radio.vo.ch7_door": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch7_door",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch7_door"
+  },
+  "radio.vo.ch7_farewell": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch7_farewell",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch7_farewell"
+  },
+  "radio.vo.ch7_grapple": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch7_grapple",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch7_grapple"
+  },
+  "radio.vo.ch7_phase1": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch7_phase1",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch7_phase1"
+  },
+  "radio.vo.ch7_silence": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch7_silence",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch7_silence"
+  },
+  "radio.vo.ch7_sunrise": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch7_sunrise",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch7_sunrise"
+  },
+  "radio.vo.ch7_tunnel": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch7_tunnel",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch7_tunnel"
+  },
+  "radio.vo.ch7_viaduct": {
+    "sounds": [
+      {
+        "name": "lasttrain:radio/vo/ch7_viaduct",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.radio.vo.ch7_viaduct"
+  },
+  "runner.alert": {
+    "sounds": [
+      {
+        "name": "lasttrain:runner/alert_1"
+      },
+      {
+        "name": "lasttrain:runner/alert_2"
+      },
+      {
+        "name": "lasttrain:runner/alert_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.runner.alert"
+  },
+  "runner.attack": {
+    "sounds": [
+      {
+        "name": "lasttrain:runner/attack_1"
+      },
+      {
+        "name": "lasttrain:runner/attack_2"
+      },
+      {
+        "name": "lasttrain:runner/attack_3"
+      },
+      {
+        "name": "lasttrain:runner/attack_4"
+      },
+      {
+        "name": "lasttrain:runner/attack_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.runner.attack"
+  },
+  "runner.death": {
+    "sounds": [
+      {
+        "name": "lasttrain:runner/death_1"
+      },
+      {
+        "name": "lasttrain:runner/death_2"
+      },
+      {
+        "name": "lasttrain:runner/death_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.runner.death"
+  },
+  "runner.hurt": {
+    "sounds": [
+      {
+        "name": "lasttrain:runner/hurt_1"
+      },
+      {
+        "name": "lasttrain:runner/hurt_2"
+      },
+      {
+        "name": "lasttrain:runner/hurt_3"
+      },
+      {
+        "name": "lasttrain:runner/hurt_4"
+      },
+      {
+        "name": "lasttrain:runner/hurt_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.runner.hurt"
+  },
+  "runner.idle": {
+    "sounds": [
+      {
+        "name": "lasttrain:runner/idle_1"
+      },
+      {
+        "name": "lasttrain:runner/idle_2"
+      },
+      {
+        "name": "lasttrain:runner/idle_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.runner.idle"
+  },
+  "runner.leap": {
+    "sounds": [
+      {
+        "name": "lasttrain:runner/leap_1"
+      },
+      {
+        "name": "lasttrain:runner/leap_2"
+      },
+      {
+        "name": "lasttrain:runner/leap_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.runner.leap"
+  },
+  "runner.step": {
+    "sounds": [
+      {
+        "name": "lasttrain:runner/step_1"
+      },
+      {
+        "name": "lasttrain:runner/step_2"
+      },
+      {
+        "name": "lasttrain:runner/step_3"
+      },
+      {
+        "name": "lasttrain:runner/step_4"
+      },
+      {
+        "name": "lasttrain:runner/step_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.runner.step"
+  },
+  "stalker.alert": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/alert_1"
+      },
+      {
+        "name": "lasttrain:stalker/alert_2"
+      },
+      {
+        "name": "lasttrain:stalker/alert_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.stalker.alert"
+  },
+  "stalker.attack": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/attack_1"
+      },
+      {
+        "name": "lasttrain:stalker/attack_2"
+      },
+      {
+        "name": "lasttrain:stalker/attack_3"
+      },
+      {
+        "name": "lasttrain:stalker/attack_4"
+      },
+      {
+        "name": "lasttrain:stalker/attack_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.stalker.attack"
+  },
+  "stalker.breath": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/breath_1"
+      },
+      {
+        "name": "lasttrain:stalker/breath_2"
+      },
+      {
+        "name": "lasttrain:stalker/breath_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.stalker.breath"
+  },
+  "stalker.death": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/death_1"
+      },
+      {
+        "name": "lasttrain:stalker/death_2"
+      },
+      {
+        "name": "lasttrain:stalker/death_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.stalker.death"
+  },
+  "stalker.hurt": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/hurt_1"
+      },
+      {
+        "name": "lasttrain:stalker/hurt_2"
+      },
+      {
+        "name": "lasttrain:stalker/hurt_3"
+      },
+      {
+        "name": "lasttrain:stalker/hurt_4"
+      },
+      {
+        "name": "lasttrain:stalker/hurt_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.stalker.hurt"
+  },
+  "stalker.idle": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/idle_1"
+      },
+      {
+        "name": "lasttrain:stalker/idle_2"
+      },
+      {
+        "name": "lasttrain:stalker/idle_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.stalker.idle"
+  },
+  "stalker.mimic": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/mimic_1"
+      },
+      {
+        "name": "lasttrain:stalker/mimic_2"
+      },
+      {
+        "name": "lasttrain:stalker/mimic_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.stalker.mimic"
+  },
+  "stalker.presence": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/presence"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.stalker.presence"
+  },
+  "stalker.reveal": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/reveal_1"
+      },
+      {
+        "name": "lasttrain:stalker/reveal_2"
+      },
+      {
+        "name": "lasttrain:stalker/reveal_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.stalker.reveal"
+  },
+  "stalker.step": {
+    "sounds": [
+      {
+        "name": "lasttrain:stalker/step_1"
+      },
+      {
+        "name": "lasttrain:stalker/step_2"
+      },
+      {
+        "name": "lasttrain:stalker/step_3"
+      },
+      {
+        "name": "lasttrain:stalker/step_4"
+      },
+      {
+        "name": "lasttrain:stalker/step_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.stalker.step"
+  },
+  "tool.bandage": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/bandage_1"
+      },
+      {
+        "name": "lasttrain:tool/bandage_2"
+      },
+      {
+        "name": "lasttrain:tool/bandage_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.bandage"
+  },
+  "tool.coolant_pour": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/coolant_pour_1"
+      },
+      {
+        "name": "lasttrain:tool/coolant_pour_2"
+      },
+      {
+        "name": "lasttrain:tool/coolant_pour_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.coolant_pour"
+  },
+  "tool.crate_open": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/crate_open_1"
+      },
+      {
+        "name": "lasttrain:tool/crate_open_2"
+      },
+      {
+        "name": "lasttrain:tool/crate_open_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.crate_open"
+  },
+  "tool.crowbar_pry": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/crowbar_pry_1"
+      },
+      {
+        "name": "lasttrain:tool/crowbar_pry_2"
+      },
+      {
+        "name": "lasttrain:tool/crowbar_pry_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.crowbar_pry"
+  },
+  "tool.flare_ignite": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/flare_ignite_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:tool/flare_ignite_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:tool/flare_ignite_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.flare_ignite"
+  },
+  "tool.flare_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/flare_loop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.flare_loop"
+  },
+  "tool.flashlight_off": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/flashlight_off_1"
+      },
+      {
+        "name": "lasttrain:tool/flashlight_off_2"
+      },
+      {
+        "name": "lasttrain:tool/flashlight_off_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.flashlight_off"
+  },
+  "tool.flashlight_on": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/flashlight_on_1"
+      },
+      {
+        "name": "lasttrain:tool/flashlight_on_2"
+      },
+      {
+        "name": "lasttrain:tool/flashlight_on_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.flashlight_on"
+  },
+  "tool.fuel_pour": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/fuel_pour_1"
+      },
+      {
+        "name": "lasttrain:tool/fuel_pour_2"
+      },
+      {
+        "name": "lasttrain:tool/fuel_pour_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.fuel_pour"
+  },
+  "tool.fuse_insert": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/fuse_insert_1"
+      },
+      {
+        "name": "lasttrain:tool/fuse_insert_2"
+      },
+      {
+        "name": "lasttrain:tool/fuse_insert_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.fuse_insert"
+  },
+  "tool.medkit": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/medkit_1"
+      },
+      {
+        "name": "lasttrain:tool/medkit_2"
+      },
+      {
+        "name": "lasttrain:tool/medkit_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.medkit"
+  },
+  "tool.pickup": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/pickup_1"
+      },
+      {
+        "name": "lasttrain:tool/pickup_2"
+      },
+      {
+        "name": "lasttrain:tool/pickup_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.pickup"
+  },
+  "tool.repair_done": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/repair_done"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.repair_done"
+  },
+  "tool.repair_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/repair_loop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.repair_loop"
+  },
+  "tool.wrench_hit": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/wrench_hit_1"
+      },
+      {
+        "name": "lasttrain:tool/wrench_hit_2"
+      },
+      {
+        "name": "lasttrain:tool/wrench_hit_3"
+      },
+      {
+        "name": "lasttrain:tool/wrench_hit_4"
+      },
+      {
+        "name": "lasttrain:tool/wrench_hit_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.tool.wrench_hit"
+  },
+  "train.bell": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/bell_1"
+      },
+      {
+        "name": "lasttrain:train/bell_2"
+      },
+      {
+        "name": "lasttrain:train/bell_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.bell"
+  },
+  "train.boost_end": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/boost_end"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.boost_end"
+  },
+  "train.boost_ignite": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/boost_ignite"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.boost_ignite"
+  },
+  "train.boost_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/boost_loop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.boost_loop"
+  },
+  "train.brake_release": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/brake_release_1"
+      },
+      {
+        "name": "lasttrain:train/brake_release_2"
+      },
+      {
+        "name": "lasttrain:train/brake_release_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.brake_release"
+  },
+  "train.brake_screech": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/emergency_brake"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.brake_screech"
+  },
+  "train.brake_squeal": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/brake_squeal"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.brake_squeal"
+  },
+  "train.cab_brake_squeal": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/cab_brake_squeal"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.cab_brake_squeal"
+  },
+  "train.cab_engine_high": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/cab_engine_high"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.cab_engine_high"
+  },
+  "train.cab_engine_idle": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/cab_engine_idle"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.cab_engine_idle"
+  },
+  "train.cab_engine_low": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/cab_engine_low"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.cab_engine_low"
+  },
+  "train.cab_engine_mid": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/cab_engine_mid"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.cab_engine_mid"
+  },
+  "train.cab_horn_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/cab_horn_loop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.cab_horn_loop"
+  },
+  "train.cab_turbo": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/cab_turbo"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.cab_turbo"
+  },
+  "train.cab_wheels_fast": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/cab_wheels_fast"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.cab_wheels_fast"
+  },
+  "train.cab_wheels_mid": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/cab_wheels_mid"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.cab_wheels_mid"
+  },
+  "train.cab_wheels_slow": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/cab_wheels_slow"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.cab_wheels_slow"
+  },
+  "train.carriage_creak": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/carriage_creak_1"
+      },
+      {
+        "name": "lasttrain:train/carriage_creak_2"
+      },
+      {
+        "name": "lasttrain:train/carriage_creak_3"
+      },
+      {
+        "name": "lasttrain:train/carriage_creak_4"
+      },
+      {
+        "name": "lasttrain:train/carriage_creak_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.carriage_creak"
+  },
+  "train.coupling_clank": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/coupling_clank_1"
+      },
+      {
+        "name": "lasttrain:train/coupling_clank_2"
+      },
+      {
+        "name": "lasttrain:train/coupling_clank_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.coupling_clank"
+  },
+  "train.curve_squeal": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/curve_squeal"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.curve_squeal"
+  },
+  "train.derail_grind": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/derail_grind"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.derail_grind"
+  },
+  "train.door_bang": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/door_bang_1"
+      },
+      {
+        "name": "lasttrain:train/door_bang_2"
+      },
+      {
+        "name": "lasttrain:train/door_bang_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.door_bang"
+  },
+  "train.door_bash": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/door_bang_1"
+      },
+      {
+        "name": "lasttrain:train/door_bang_2"
+      },
+      {
+        "name": "lasttrain:train/door_bang_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.door_bash"
+  },
+  "train.door_break": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/door_break_1"
+      },
+      {
+        "name": "lasttrain:train/door_break_2"
+      },
+      {
+        "name": "lasttrain:train/door_break_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.door_break"
+  },
+  "train.door_slide": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/door_slide_1"
+      },
+      {
+        "name": "lasttrain:train/door_slide_2"
+      },
+      {
+        "name": "lasttrain:train/door_slide_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.door_slide"
+  },
+  "train.emergency_brake": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/emergency_brake"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.emergency_brake"
+  },
+  "train.engine_accel": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/engine_mid"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.engine_accel"
+  },
+  "train.engine_damaged": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/engine_damaged"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.engine_damaged"
+  },
+  "train.engine_high": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/engine_high"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.engine_high"
+  },
+  "train.engine_idle": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/engine_idle"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.engine_idle"
+  },
+  "train.engine_low": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/engine_low"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.engine_low"
+  },
+  "train.engine_mid": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/engine_mid"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.engine_mid"
+  },
+  "train.engine_stall": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/engine_stop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.engine_stall"
+  },
+  "train.engine_start": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/engine_start"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.engine_start"
+  },
+  "train.engine_start_fail": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/engine_start_fail_1"
+      },
+      {
+        "name": "lasttrain:train/engine_start_fail_2"
+      },
+      {
+        "name": "lasttrain:train/engine_start_fail_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.engine_start_fail"
+  },
+  "train.engine_stop": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/engine_stop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.engine_stop"
+  },
+  "train.engine_strain": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/engine_strain"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.engine_strain"
+  },
+  "train.fan_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/fan_loop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.fan_loop"
+  },
+  "train.fuel_leak": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/fuel_leak"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.fuel_leak"
+  },
+  "train.fuel_leak_spray": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/fuel_leak_spray"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.fuel_leak_spray"
+  },
+  "train.fuse_blow": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/fuse_blow_1"
+      },
+      {
+        "name": "lasttrain:train/fuse_blow_2"
+      },
+      {
+        "name": "lasttrain:train/fuse_blow_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.fuse_blow"
+  },
+  "train.gauge_tick": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/gauge_tick_1"
+      },
+      {
+        "name": "lasttrain:train/gauge_tick_2"
+      },
+      {
+        "name": "lasttrain:train/gauge_tick_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.gauge_tick"
+  },
+  "train.generator_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/generator_loop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.generator_loop"
+  },
+  "train.horn_blast": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/horn_blast"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.horn_blast"
+  },
+  "train.horn_end": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/horn_end"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.horn_end"
+  },
+  "train.horn_loop": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/horn_loop"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.horn_loop"
+  },
+  "train.horn_start": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/horn_start"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.horn_start"
+  },
+  "train.hull_hit_heavy": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/hull_hit_heavy_1"
+      },
+      {
+        "name": "lasttrain:train/hull_hit_heavy_2"
+      },
+      {
+        "name": "lasttrain:train/hull_hit_heavy_3"
+      },
+      {
+        "name": "lasttrain:train/hull_hit_heavy_4"
+      },
+      {
+        "name": "lasttrain:train/hull_hit_heavy_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.hull_hit_heavy"
+  },
+  "train.hull_hit_light": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/hull_hit_light_1"
+      },
+      {
+        "name": "lasttrain:train/hull_hit_light_2"
+      },
+      {
+        "name": "lasttrain:train/hull_hit_light_3"
+      },
+      {
+        "name": "lasttrain:train/hull_hit_light_4"
+      },
+      {
+        "name": "lasttrain:train/hull_hit_light_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.hull_hit_light"
+  },
+  "train.interior_hum": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/interior_hum"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.interior_hum"
+  },
+  "train.lever": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/lever_1"
+      },
+      {
+        "name": "lasttrain:train/lever_2"
+      },
+      {
+        "name": "lasttrain:train/lever_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.lever"
+  },
+  "train.lever_clunk": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/lever_1"
+      },
+      {
+        "name": "lasttrain:train/lever_2"
+      },
+      {
+        "name": "lasttrain:train/lever_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.lever_clunk"
+  },
+  "train.metal_rattle": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/metal_rattle_1"
+      },
+      {
+        "name": "lasttrain:train/metal_rattle_2"
+      },
+      {
+        "name": "lasttrain:train/metal_rattle_3"
+      },
+      {
+        "name": "lasttrain:train/metal_rattle_4"
+      },
+      {
+        "name": "lasttrain:train/metal_rattle_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.metal_rattle"
+  },
+  "train.overheat_alarm": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/overheat_alarm"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.overheat_alarm"
+  },
+  "train.rail_joint": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/rail_joint_1"
+      },
+      {
+        "name": "lasttrain:train/rail_joint_2"
+      },
+      {
+        "name": "lasttrain:train/rail_joint_3"
+      },
+      {
+        "name": "lasttrain:train/rail_joint_4"
+      },
+      {
+        "name": "lasttrain:train/rail_joint_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.rail_joint"
+  },
+  "train.steam_hiss": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/steam_hiss"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.steam_hiss"
+  },
+  "train.steam_vent": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/steam_vent_1"
+      },
+      {
+        "name": "lasttrain:train/steam_vent_2"
+      },
+      {
+        "name": "lasttrain:train/steam_vent_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.steam_vent"
+  },
+  "train.switch": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/switch_1"
+      },
+      {
+        "name": "lasttrain:train/switch_2"
+      },
+      {
+        "name": "lasttrain:train/switch_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.switch"
+  },
+  "train.turbo": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/turbo"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.turbo"
+  },
+  "train.upgrade_install": {
+    "sounds": [
+      {
+        "name": "lasttrain:upgrade/attach_1"
+      },
+      {
+        "name": "lasttrain:upgrade/attach_2"
+      },
+      {
+        "name": "lasttrain:upgrade/attach_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.upgrade_install"
+  },
+  "train.warning_beep": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/warning_beep"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.warning_beep"
+  },
+  "train.wheel_clack": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/wheels_mid"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.wheel_clack"
+  },
+  "train.wheels_fast": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/wheels_fast"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.wheels_fast"
+  },
+  "train.wheels_mid": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/wheels_mid"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.wheels_mid"
+  },
+  "train.wheels_slow": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/wheels_slow"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.wheels_slow"
+  },
+  "train.window_break": {
+    "sounds": [
+      {
+        "name": "lasttrain:train/window_break_1"
+      },
+      {
+        "name": "lasttrain:train/window_break_2"
+      },
+      {
+        "name": "lasttrain:train/window_break_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.train.window_break"
+  },
+  "ui.chapter_card": {
+    "sounds": [
+      {
+        "name": "lasttrain:ui/chapter_card"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ui.chapter_card"
+  },
+  "ui.checkpoint": {
+    "sounds": [
+      {
+        "name": "lasttrain:ui/checkpoint"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ui.checkpoint"
+  },
+  "ui.objective_done": {
+    "sounds": [
+      {
+        "name": "lasttrain:ui/objective_done"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ui.objective_done"
+  },
+  "ui.objective_new": {
+    "sounds": [
+      {
+        "name": "lasttrain:ui/objective_new"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ui.objective_new"
+  },
+  "ui.objective_update": {
+    "sounds": [
+      {
+        "name": "lasttrain:ui/objective_new"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ui.objective_update"
+  },
+  "ui.stats_tick": {
+    "sounds": [
+      {
+        "name": "lasttrain:ui/stats_tick_1"
+      },
+      {
+        "name": "lasttrain:ui/stats_tick_2"
+      },
+      {
+        "name": "lasttrain:ui/stats_tick_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ui.stats_tick"
+  },
+  "ui.warning": {
+    "sounds": [
+      {
+        "name": "lasttrain:ui/warning"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ui.warning"
+  },
+  "ui.warning_beep": {
+    "sounds": [
+      {
+        "name": "lasttrain:ui/warning"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.ui.warning_beep"
+  },
+  "upgrade.attach": {
+    "sounds": [
+      {
+        "name": "lasttrain:upgrade/attach_1"
+      },
+      {
+        "name": "lasttrain:upgrade/attach_2"
+      },
+      {
+        "name": "lasttrain:upgrade/attach_3"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.upgrade.attach"
+  },
+  "upgrade.complete": {
+    "sounds": [
+      {
+        "name": "lasttrain:upgrade/complete"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.upgrade.complete"
+  },
+  "upgrade.drill": {
+    "sounds": [
+      {
+        "name": "lasttrain:upgrade/drill"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.upgrade.drill"
+  },
+  "upgrade.plow_hit": {
+    "sounds": [
+      {
+        "name": "lasttrain:upgrade/plow_hit_1"
+      },
+      {
+        "name": "lasttrain:upgrade/plow_hit_2"
+      },
+      {
+        "name": "lasttrain:upgrade/plow_hit_3"
+      },
+      {
+        "name": "lasttrain:upgrade/plow_hit_4"
+      },
+      {
+        "name": "lasttrain:upgrade/plow_hit_5"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.upgrade.plow_hit"
+  },
+  "upgrade.weld": {
+    "sounds": [
+      {
+        "name": "lasttrain:upgrade/weld"
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.upgrade.weld"
+  },
+  "weapon.bullet_concrete": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/bullet_concrete_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_concrete_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_concrete_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_concrete_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_concrete_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.bullet_concrete"
+  },
+  "weapon.bullet_flesh": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/bullet_flesh_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_flesh_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_flesh_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_flesh_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_flesh_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.bullet_flesh"
+  },
+  "weapon.bullet_metal": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/bullet_metal_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_metal_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_metal_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_metal_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_metal_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.bullet_metal"
+  },
+  "weapon.bullet_whiz": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/bullet_whiz_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_whiz_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_whiz_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_whiz_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_whiz_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.bullet_whiz"
+  },
+  "weapon.bullet_wood": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/bullet_wood_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_wood_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_wood_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_wood_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/bullet_wood_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.bullet_wood"
+  },
+  "weapon.casing": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/casing_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/casing_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/casing_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/casing_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/casing_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.casing"
+  },
+  "weapon.dry_fire": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/dry_fire_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/dry_fire_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/dry_fire_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.dry_fire"
+  },
+  "weapon.melee_hit_flesh": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/melee_hit_flesh_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_flesh_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_flesh_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_flesh_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_flesh_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.melee_hit_flesh"
+  },
+  "weapon.melee_hit_metal": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/melee_hit_metal_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_metal_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_metal_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_metal_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_metal_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.melee_hit_metal"
+  },
+  "weapon.melee_swing": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/melee_swing_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_swing_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_swing_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_swing_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_swing_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.melee_swing"
+  },
+  "weapon.mounted_fire": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/mounted_fire_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_fire_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_fire_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_fire_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_fire_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.mounted_fire"
+  },
+  "weapon.mounted_overheat": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/mounted_overheat_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_overheat_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_overheat_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.mounted_overheat"
+  },
+  "weapon.mounted_spin": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/mounted_spin",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.mounted_spin"
+  },
+  "weapon.pistol_fire": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/pistol_fire_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_fire_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_fire_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_fire_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_fire_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.pistol_fire"
+  },
+  "weapon.pistol_reload": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/pistol_reload_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_reload_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_reload_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.pistol_reload"
+  },
+  "weapon.rifle_fire": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/rifle_fire_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_fire_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_fire_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_fire_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_fire_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.rifle_fire"
+  },
+  "weapon.rifle_reload": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/rifle_reload_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_reload_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_reload_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.rifle_reload"
+  },
+  "weapon.shotgun_fire": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/shotgun_fire_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_fire_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_fire_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_fire_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_fire_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.shotgun_fire"
+  },
+  "weapon.shotgun_pump": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/shotgun_pump_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_pump_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_pump_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.shotgun_pump"
+  },
+  "weapon.shotgun_shell": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/shotgun_shell_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_shell_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_shell_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.weapon.shotgun_shell"
+  },
+  "wpn.flare_ignite": {
+    "sounds": [
+      {
+        "name": "lasttrain:tool/flare_ignite_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:tool/flare_ignite_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:tool/flare_ignite_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.wpn.flare_ignite"
+  },
+  "wpn.melee_hit": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/melee_hit_flesh_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_flesh_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_flesh_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_flesh_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_hit_flesh_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.wpn.melee_hit"
+  },
+  "wpn.melee_swing": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/melee_swing_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_swing_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_swing_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_swing_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/melee_swing_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.wpn.melee_swing"
+  },
+  "wpn.pistol_fire": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/pistol_fire_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_fire_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_fire_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_fire_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_fire_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.wpn.pistol_fire"
+  },
+  "wpn.pistol_reload": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/pistol_reload_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_reload_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/pistol_reload_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.wpn.pistol_reload"
+  },
+  "wpn.rifle_fire": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/rifle_fire_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_fire_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_fire_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_fire_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_fire_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.wpn.rifle_fire"
+  },
+  "wpn.rifle_reload": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/rifle_reload_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_reload_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/rifle_reload_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.wpn.rifle_reload"
+  },
+  "wpn.shotgun_fire": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/shotgun_fire_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_fire_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_fire_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_fire_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_fire_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.wpn.shotgun_fire"
+  },
+  "wpn.shotgun_pump": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/shotgun_pump_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_pump_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/shotgun_pump_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.wpn.shotgun_pump"
+  },
+  "wpn.turret_fire": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/mounted_fire_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_fire_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_fire_3",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_fire_4",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_fire_5",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.wpn.turret_fire"
+  },
+  "wpn.turret_overheat": {
+    "sounds": [
+      {
+        "name": "lasttrain:weapon/mounted_overheat_1",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_overheat_2",
+        "preload": true
+      },
+      {
+        "name": "lasttrain:weapon/mounted_overheat_3",
+        "preload": true
+      }
+    ],
+    "subtitle": "subtitles.lasttrain.wpn.turret_overheat"
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "course": "yard",
+ "limit_s": 420,
+ "stall_s": 75,
+ "name": "yard_mods",
+ "server_mods": [
+  "voicechat-2.6.28"
+ ],
+ "client_mods": {
+  "1": [
+   "voicechat-2.6.28",
+   "sodium-0.6.13",
+   "iris-1.8.12"
+  ],
+  "2": [
+   "voicechat-2.6.28",
+   "sodium-0.6.13",
+   "iris-1.8.12"
+  ],
+  "3": [
+   "voicechat-2.6.28",
+   "sodium-0.8.15",
+   "iris-1.8.14-beta.1"
+  ],
+  "4": [
+   "voicechat-2.6.28",
+   "sodium-0.8.15",
+   "iris-1.8.14-beta.1"
+  ]
+ },
+ "plan": {
+  "yard_lever": [{"who": [3], "steps": [{"do": "use", "id": "yard.lever"}]}],
+  "yard_fuse": [{"who": [2], "steps": [{"do": "carry", "item": "iron_ingot", "from": "yard.crate", "to": "1/fuse_box"}]}],
+  "yard_locker": [{"steps": [{"do": "use", "id": "2/supply_locker"}]}],
+  "yard_depart": [{"who": [1], "steps": [{"do": "use", "id": "0/ignition", "unless": "0/ignition"}, {"do": "drive", "to": 200, "speed": 9}]}],
+  "yard_fight": [{"who": [2, 3, 4], "steps": [{"do": "fight", "radius": 40}]}, {"who": [1], "steps": [{"do": "drive", "to": 310, "stop": true, "speed": 5}]}],
+  "yard_stop": [{"who": [1], "steps": [{"do": "drive", "to": 310, "stop": true, "speed": 9}]}],
+  "yard_far": [{"who": [4], "steps": [{"do": "use", "id": "yard.far"}]}],
+  "yard_aboard": []
+ }
+}

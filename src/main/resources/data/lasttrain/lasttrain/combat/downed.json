@@ -1,0 +1,4 @@
+{
+  "crawl_speed": 0.25, "revive_ticks": 60, "medical_kit_ticks": 30, "revived_health": 8, "medical_kit_health": 14,
+  "vulnerable_ticks": 160, "vulnerable_damage": 1.5, "vulnerable_speed": 0.85, "wipe_delay": 30, "wipe_fallback": 240
+}

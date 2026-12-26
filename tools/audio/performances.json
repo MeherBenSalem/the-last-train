@@ -1,0 +1,297 @@
+{
+  "any_downed": {
+    "duration": 4.072,
+    "peak_db": -6.89,
+    "voice": "af_heart"
+  },
+  "any_driver": {
+    "duration": 5.569,
+    "peak_db": -7.41,
+    "voice": "am_michael"
+  },
+  "any_quiet": {
+    "duration": 4.426,
+    "peak_db": -6.19,
+    "voice": "af_heart"
+  },
+  "any_restore": {
+    "duration": 6.158,
+    "peak_db": -6.66,
+    "voice": "af_heart"
+  },
+  "any_resupply": {
+    "duration": 6.015,
+    "peak_db": -7.32,
+    "voice": "af_heart"
+  },
+  "any_straggler": {
+    "duration": 5.62,
+    "peak_db": -7.39,
+    "voice": "af_heart"
+  },
+  "ch1_battery_hint": {
+    "duration": 7.573,
+    "peak_db": -7.24,
+    "voice": "am_michael"
+  },
+  "ch1_breach": {
+    "duration": 5.014,
+    "peak_db": -7.34,
+    "voice": "am_michael"
+  },
+  "ch1_depart": {
+    "duration": 4.838,
+    "peak_db": -7.5,
+    "voice": "am_michael"
+  },
+  "ch1_fuel_hint": {
+    "duration": 6.969,
+    "peak_db": -7.18,
+    "voice": "am_michael"
+  },
+  "ch1_gate_hint": {
+    "duration": 5.116,
+    "peak_db": -7.5,
+    "voice": "am_michael"
+  },
+  "ch1_hello": {
+    "duration": 10.917,
+    "peak_db": -6.89,
+    "voice": "af_heart"
+  },
+  "ch1_ignite_hint": {
+    "duration": 7.486,
+    "peak_db": -7.61,
+    "voice": "am_michael"
+  },
+  "ch1_status": {
+    "duration": 10.976,
+    "peak_db": -7.11,
+    "voice": "am_michael"
+  },
+  "ch1_wake": {
+    "duration": 11.911,
+    "peak_db": -7.16,
+    "voice": "af_heart"
+  },
+  "ch2_breaker_hint": {
+    "duration": 5.735,
+    "peak_db": -7.56,
+    "voice": "am_michael"
+  },
+  "ch2_clear": {
+    "duration": 7.554,
+    "peak_db": -7.1,
+    "voice": "af_heart"
+  },
+  "ch2_fuse": {
+    "duration": 5.953,
+    "peak_db": -7.46,
+    "voice": "am_michael"
+  },
+  "ch2_overrun": {
+    "duration": 4.963,
+    "peak_db": -7.87,
+    "voice": "am_michael"
+  },
+  "ch2_route_hint": {
+    "duration": 7.633,
+    "peak_db": -7.49,
+    "voice": "am_michael"
+  },
+  "ch2_secret": {
+    "duration": 12.341,
+    "peak_db": -7.13,
+    "voice": "am_michael"
+  },
+  "ch2_switch": {
+    "duration": 8.647,
+    "peak_db": -7.53,
+    "voice": "am_michael"
+  },
+  "ch3_entry": {
+    "duration": 6.949,
+    "peak_db": -6.93,
+    "voice": "af_heart"
+  },
+  "ch3_fuel_hint": {
+    "duration": 10.135,
+    "peak_db": -7.22,
+    "voice": "am_michael"
+  },
+  "ch3_leak": {
+    "duration": 7.243,
+    "peak_db": -7.84,
+    "voice": "am_michael"
+  },
+  "ch3_military": {
+    "duration": 9.921,
+    "peak_db": -7.21,
+    "voice": "af_heart"
+  },
+  "ch3_mimic": {
+    "duration": 7.333,
+    "peak_db": -7.55,
+    "voice": "af_heart"
+  },
+  "ch3_mimic_warning": {
+    "duration": 5.982,
+    "peak_db": -7.3,
+    "voice": "af_heart"
+  },
+  "ch3_reserve": {
+    "duration": 7.214,
+    "peak_db": -7.67,
+    "voice": "am_michael"
+  },
+  "ch3_restart": {
+    "duration": 6.771,
+    "peak_db": -7.56,
+    "voice": "am_michael"
+  },
+  "ch3_stall": {
+    "duration": 8.076,
+    "peak_db": -7.44,
+    "voice": "af_heart"
+  },
+  "ch4_brute_down": {
+    "duration": 7.374,
+    "peak_db": -7.03,
+    "voice": "am_michael"
+  },
+  "ch4_checkpoint": {
+    "duration": 10.014,
+    "peak_db": -7.8,
+    "voice": "af_kore"
+  },
+  "ch4_containment": {
+    "duration": 8.428,
+    "peak_db": -7.49,
+    "voice": "af_kore"
+  },
+  "ch4_evac_warning": {
+    "duration": 9.99,
+    "peak_db": -7.38,
+    "voice": "af_heart"
+  },
+  "ch4_gate_hint": {
+    "duration": 6.339,
+    "peak_db": -7.7,
+    "voice": "am_michael"
+  },
+  "ch4_generator_hint": {
+    "duration": 7.127,
+    "peak_db": -7.72,
+    "voice": "am_michael"
+  },
+  "ch4_upgrades": {
+    "duration": 9.848,
+    "peak_db": -7.72,
+    "voice": "am_michael"
+  },
+  "ch5_bridge": {
+    "duration": 6.574,
+    "peak_db": -7.07,
+    "voice": "am_michael"
+  },
+  "ch5_entry": {
+    "duration": 8.628,
+    "peak_db": -7.52,
+    "voice": "af_heart"
+  },
+  "ch5_horde": {
+    "duration": 6.474,
+    "peak_db": -7.6,
+    "voice": "af_heart + am_michael"
+  },
+  "ch5_overheat": {
+    "duration": 6.4,
+    "peak_db": -7.49,
+    "voice": "am_michael"
+  },
+  "ch5_rockslide": {
+    "duration": 7.774,
+    "peak_db": -7.69,
+    "voice": "am_michael"
+  },
+  "ch5_silence": {
+    "duration": 8.548,
+    "peak_db": -7.15,
+    "voice": "af_heart"
+  },
+  "ch5_walk": {
+    "duration": 14.139,
+    "peak_db": -7.71,
+    "voice": "am_michael"
+  },
+  "ch6_arrive": {
+    "duration": 6.473,
+    "peak_db": -7.73,
+    "voice": "af_heart"
+  },
+  "ch6_no_rescue": {
+    "duration": 14.078,
+    "peak_db": -8.0,
+    "voice": "am_eric"
+  },
+  "ch6_run": {
+    "duration": 2.465,
+    "peak_db": -7.65,
+    "voice": "af_heart"
+  },
+  "ch6_system_one": {
+    "duration": 3.984,
+    "peak_db": -7.56,
+    "voice": "af_heart"
+  },
+  "ch6_system_two": {
+    "duration": 5.796,
+    "peak_db": -7.54,
+    "voice": "af_heart"
+  },
+  "ch6_truth": {
+    "duration": 11.285,
+    "peak_db": -7.58,
+    "voice": "af_heart"
+  },
+  "ch7_door": {
+    "duration": 4.606,
+    "peak_db": -7.02,
+    "voice": "af_heart"
+  },
+  "ch7_farewell": {
+    "duration": 9.332,
+    "peak_db": -7.13,
+    "voice": "af_heart"
+  },
+  "ch7_grapple": {
+    "duration": 5.121,
+    "peak_db": -7.14,
+    "voice": "af_heart"
+  },
+  "ch7_phase1": {
+    "duration": 5.783,
+    "peak_db": -7.78,
+    "voice": "af_heart"
+  },
+  "ch7_silence": {
+    "duration": 6.22,
+    "peak_db": -7.24,
+    "voice": "af_heart"
+  },
+  "ch7_sunrise": {
+    "duration": 9.475,
+    "peak_db": -6.94,
+    "voice": "af_heart"
+  },
+  "ch7_tunnel": {
+    "duration": 8.209,
+    "peak_db": -8.06,
+    "voice": "af_heart + am_michael"
+  },
+  "ch7_viaduct": {
+    "duration": 5.792,
+    "peak_db": -7.58,
+    "voice": "af_heart"
+  }
+}

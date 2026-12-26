@@ -1,0 +1,2573 @@
+{
+ "ch1_radio": [
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "depot.radio_console"
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "heavy_wrench",
+     "from": "depot.tool_bench",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "crowbar",
+     "from": "depot.tool_bench",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "improvised_pipe",
+     "from": "depot.tool_bench",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "improvised_pipe",
+     "from": "depot.tool_bench",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "ch1_find_train": [],
+ "ch1_battery": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "carry",
+     "item": "heavy_battery",
+     "from": "depot.battery_shelf",
+     "to": "0/battery_slot"
+    }
+   ]
+  }
+ ],
+ "ch1_fuel": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "improvised_pipe",
+     "from": "depot.tool_bench",
+     "count": 1
+    },
+    {
+     "do": "carry",
+     "item": "fuel_canister",
+     "from": "depot.fuel_cage",
+     "to": "0/fuel_port"
+    }
+   ]
+  }
+ ],
+ "ch1_medbay": [
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "pistol",
+     "from": "depot.locker_medbay",
+     "count": 1,
+     "visit": true
+    },
+    {
+     "do": "take",
+     "item": "ammo_pistol",
+     "from": "depot.locker_medbay",
+     "count": 1
+    },
+    {
+     "do": "take",
+     "item": "medical_kit",
+     "from": "depot.locker_medbay",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "medical_kit",
+     "from": "depot.locker_medbay",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "ch1_ignite": [
+  {
+   "who": [
+    1
+   ],
+   "after": [
+    "ch1_search",
+    "ch1_medbay"
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "0/ignition",
+     "unless": "0/ignition"
+    }
+   ]
+  }
+ ],
+ "ch1_gate": [
+  {
+   "who": [
+    4
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "use",
+     "id": "depot.gate_lockbar",
+     "optional": true
+    },
+    {
+     "do": "use",
+     "id": "depot.gate_control"
+    }
+   ]
+  }
+ ],
+ "ch1_depart": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": 400,
+     "speed": 9
+    }
+   ],
+   "urgent": true
+  },
+  {
+   "who": [
+    2
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 1,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": -4
+    }
+   ]
+  }
+ ],
+ "ch2_stop_yard": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": "city.yard_stop",
+     "stop": true,
+     "speed": 10
+    }
+   ]
+  }
+ ],
+ "ch2_breaker": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "city.breaker_panel"
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "go",
+     "anchor": "city.breaker_panel",
+     "radius": 5
+    },
+    {
+     "do": "fight",
+     "radius": 20
+    }
+   ]
+  }
+ ],
+ "ch2_power_route": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "city.power_choice_console#floodlights"
+    }
+   ]
+  }
+ ],
+ "ch2_repair_fuse": [
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "carry",
+     "item": "spare_fuse",
+     "from": "city.yard_supplies",
+     "to": "1/fuse_box"
+    }
+   ],
+   "urgent": true
+  }
+ ],
+ "ch2_switch": [
+  {
+   "who": [
+    4
+   ],
+   "after": [
+    "ch2_search"
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "city.signal_tower_lever"
+    }
+   ]
+  }
+ ],
+ "ch2_exit": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": 1240,
+     "speed": 10
+    }
+   ],
+   "urgent": true
+  },
+  {
+   "who": [
+    2
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 1,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": -4
+    }
+   ]
+  }
+ ],
+ "ch3_ride": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": 1800,
+     "speed": 10,
+     "together": false
+    }
+   ]
+  }
+ ],
+ "ch3_seal_leak": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "carry",
+     "item": "repair_kit",
+     "from": "2/supply_locker|forest.garage_locker|forest.fuel_can_shed",
+     "to": "1/fuel_line"
+    }
+   ]
+  }
+ ],
+ "ch3_get_fuel": [
+  {
+   "who": [
+    4
+   ],
+   "after": [
+    "ch3_seal_leak"
+   ],
+   "after_s": 6,
+   "steps": [
+    {
+     "do": "use",
+     "id": "forest.tanker_pump",
+     "optional": true
+    },
+    {
+     "do": "guard",
+     "anchor": "forest.tanker_pump",
+     "radius": 5,
+     "seconds": 28
+    }
+   ]
+  },
+  {
+   "who": [
+    1
+   ],
+   "after_s": 90,
+   "steps": [
+    {
+     "do": "carry",
+     "item": "fuel_canister",
+     "from": "forest.fuel_can_forecourt|forest.fuel_can_cabin|forest.fuel_can_shed|forest.reserve_fuel_box",
+     "to": "0/fuel_port"
+    }
+   ]
+  }
+ ],
+ "ch3_restart": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "0/ignition",
+     "unless": "0/ignition"
+    },
+    {
+     "do": "drive",
+     "to": 2190,
+     "speed": 10
+    }
+   ],
+   "urgent": true
+  },
+  {
+   "who": [
+    2
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 1,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": -4
+    }
+   ]
+  }
+ ],
+ "ch4_approach": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": "military.checkpoint_stop",
+     "stop": true,
+     "speed": 10
+    }
+   ]
+  }
+ ],
+ "ch4_generator": [
+  {
+   "who": [
+    2
+   ],
+   "after": [
+    "ch4_card",
+    "ch4_armory",
+    "ch4_search"
+   ],
+   "limit_s": 75,
+   "steps": [
+    {
+     "do": "use",
+     "id": "military.generator_switch"
+    }
+   ]
+  }
+ ],
+ "ch4_armory": [
+  {
+   "who": [
+    3,
+    4
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "assault_rifle",
+     "from": "military.armory_rack",
+     "count": 1
+    },
+    {
+     "do": "take",
+     "item": "ammo_rifle",
+     "from": "military.armory_rack",
+     "count": 2
+    },
+    {
+     "do": "take",
+     "item": "medical_kit",
+     "from": "military.armory_rack",
+     "count": 2
+    }
+   ]
+  }
+ ],
+ "ch4_brute": [
+  {
+   "who": [
+    3,
+    4
+   ],
+   "steps": [
+    {
+     "do": "go",
+     "anchor": "military.generator_switch",
+     "radius": 6
+    },
+    {
+     "do": "fight",
+     "radius": 45
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "after_s": 300,
+   "steps": [
+    {
+     "do": "use",
+     "id": "military.gate_override",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch4_core_upgrades": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "carry",
+     "item": "upgrade_kit_engine",
+     "from": "military.supply_bunker",
+     "to": "0/mount_engine",
+     "unless": "0/mount_engine"
+    },
+    {
+     "do": "carry",
+     "item": "upgrade_kit_booster",
+     "from": "military.supply_bunker",
+     "to": "1/mount_booster",
+     "unless": "1/mount_booster"
+    },
+    {
+     "do": "carry",
+     "item": "upgrade_kit_armor",
+     "from": "military.supply_bunker",
+     "to": "2/mount_armor",
+     "unless": "2/mount_armor"
+    }
+   ]
+  },
+  {
+   "who": [
+    1
+   ],
+   "after": [
+    "ch4_siren",
+    "ch4_hoist"
+   ],
+   "limit_s": 240,
+   "steps": [
+    {
+     "do": "carry",
+     "item": "upgrade_kit_plow",
+     "from": "military.gantry_crate",
+     "to": "0/mount_plow",
+     "unless": "0/mount_plow"
+    },
+    {
+     "do": "carry",
+     "item": "upgrade_kit_turret",
+     "from": "military.gantry_crate",
+     "to": "3/mount_turret",
+     "unless": "3/mount_turret"
+    }
+   ]
+  }
+ ],
+ "ch4_fortress": [
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "carry",
+     "item": "upgrade_kit_cooling",
+     "from": "military.lab_vault",
+     "to": "1/mount_cooling",
+     "unless": "1/mount_cooling"
+    },
+    {
+     "do": "carry",
+     "item": "upgrade_kit_windows",
+     "from": "military.lab_vault",
+     "to": "2/mount_windows",
+     "unless": "2/mount_windows"
+    },
+    {
+     "do": "carry",
+     "item": "upgrade_kit_roofcage",
+     "from": "military.lab_vault",
+     "to": "3/mount_roofcage",
+     "unless": "3/mount_roofcage"
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "carry",
+     "item": "upgrade_kit_floodlights",
+     "from": "military.lab_vault",
+     "to": "0/mount_floodlights",
+     "unless": "0/mount_floodlights"
+    },
+    {
+     "do": "carry",
+     "item": "upgrade_kit_fueltank",
+     "from": "military.lab_vault",
+     "to": "1/mount_fueltank",
+     "unless": "1/mount_fueltank"
+    },
+    {
+     "do": "carry",
+     "item": "upgrade_kit_storage",
+     "from": "military.lab_vault",
+     "to": "2/mount_storage",
+     "unless": "2/mount_storage"
+    }
+   ]
+  }
+ ],
+ "ch4_open_gate": [
+  {
+   "who": [
+    2
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "use",
+     "id": "military.gate_override",
+     "optional": true
+    },
+    {
+     "do": "go",
+     "carriage": 1,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    1
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "drive",
+     "to": 2880,
+     "speed": 10
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "urgent": true,
+   "after": [
+    "ch4_fortress"
+   ],
+   "limit_s": 240,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "urgent": true,
+   "after": [
+    "ch4_fortress"
+   ],
+   "limit_s": 240,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "urgent": true,
+   "after": [
+    "ch4_fortress"
+   ],
+   "limit_s": 240,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": -4
+    }
+   ]
+  }
+ ],
+ "ch5_descend": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": "valley.smelter_stop",
+     "stop": true,
+     "speed": 11
+    }
+   ]
+  }
+ ],
+ "ch5_clear_slide": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": "valley.smelter_stop",
+     "stop": true,
+     "speed": 11
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "valley.powder_store",
+     "optional": true
+    },
+    {
+     "do": "use",
+     "id": "valley.rockslide_charge",
+     "optional": true
+    },
+    {
+     "do": "go",
+     "anchor": "valley.smelter_stop",
+     "radius": 8
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "go",
+     "anchor": "valley.smelter_stop",
+     "radius": 8
+    },
+    {
+     "do": "fight",
+     "radius": 20
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "go",
+     "anchor": "valley.smelter_stop",
+     "radius": 8
+    },
+    {
+     "do": "fight",
+     "radius": 20
+    }
+   ]
+  }
+ ],
+ "ch5_survive_horde": [
+  {
+   "who": [
+    1
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "drive",
+     "to": 4140,
+     "speed": 9
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 1,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "ammo_turret",
+     "from": "2/supply_locker|valley.smelter_supplies",
+     "count": 2
+    },
+    {
+     "do": "shoot",
+     "turret": true,
+     "carriage": 3,
+     "seconds": 90
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": 2,
+     "seconds": 60
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": -4
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  }
+ ],
+ "ch5_cool_engine": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "carry",
+     "item": "repair_kit",
+     "from": "2/supply_locker",
+     "to": "1/cooling_manifold"
+    },
+    {
+     "do": "carry",
+     "item": "coolant_canister",
+     "from": "2/supply_locker",
+     "to": "0/coolant_port"
+    }
+   ]
+  }
+ ],
+ "ch5_cross_bridge": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "0/boost"
+    },
+    {
+     "do": "drive",
+     "to": 4530,
+     "speed": 13
+    }
+   ]
+  }
+ ],
+ "ch6_arrive": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": "evac.terminal_stop",
+     "stop": true,
+     "speed": 10
+    }
+   ]
+  }
+ ],
+ "ch6_heli_radio": [
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "evac.wrecked_heli_radio"
+    }
+   ]
+  }
+ ],
+ "ch6_switch": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "evac.switch_console",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch6_power": [
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "evac.power_substation",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch6_blastdoor": [
+  {
+   "who": [
+    4
+   ],
+   "after": [
+    "ch6_service",
+    "ch6_ward"
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "evac.blastdoor_booth#safe",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch6_escape": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": 4640,
+     "speed": 10
+    }
+   ],
+   "urgent": true
+  },
+  {
+   "who": [
+    2
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 1,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": -4
+    }
+   ]
+  }
+ ],
+ "ch7_phase1": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": 5170,
+     "speed": 9
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "ammo_turret",
+     "from": "2/supply_locker",
+     "count": 2
+    },
+    {
+     "do": "shoot",
+     "turret": true,
+     "carriage": 3,
+     "seconds": 120
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": -6.5,
+     "seconds": 120
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  }
+ ],
+ "ch7_grapple": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "0/engine_panel",
+     "item": "heavy_wrench"
+    }
+   ]
+  },
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": 5500,
+     "speed": 9
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "turret": true,
+     "carriage": 3,
+     "seconds": 120
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": -6.5,
+     "seconds": 120
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  }
+ ],
+ "ch7_viaduct": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "0/boost"
+    },
+    {
+     "do": "drive",
+     "to": 5870,
+     "speed": 13
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "turret": true,
+     "carriage": 3,
+     "seconds": 120
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": -6.5,
+     "seconds": 120
+    }
+   ]
+  }
+ ],
+ "ch7_blast_door": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": 6200,
+     "speed": 13
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": -6.5,
+     "seconds": 120
+    }
+   ]
+  }
+ ],
+ "ch7_coast": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "drive",
+     "to": "sunrise.final_stop",
+     "stop": true,
+     "speed": 8
+    }
+   ]
+  }
+ ],
+ "ch7_epilogue": [
+  {
+   "who": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "steps": [
+    {
+     "do": "go",
+     "anchor": "sunrise.overlook_view",
+     "radius": 6
+    }
+   ]
+  }
+ ],
+ "ch8_listen": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "sunrise.relay_console#listen"
+    }
+   ]
+  }
+ ],
+ "ch8_antenna": [
+  {
+   "who": [
+    2
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "use",
+     "id": "sunrise.relay_console#antenna"
+    }
+   ]
+  }
+ ],
+ "ch8_message": [],
+ "ch8_depart": [
+  {
+   "who": [
+    1
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "drive",
+     "to": 6700,
+     "speed": 8
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 1,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": -4
+    }
+   ]
+  }
+ ],
+ "ch8_pass": [
+  {
+   "who": [
+    1
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "drive",
+     "to": 6900,
+     "speed": 9
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "ammo_turret",
+     "from": "2/supply_locker",
+     "count": 2
+    },
+    {
+     "do": "shoot",
+     "turret": true,
+     "carriage": 3,
+     "seconds": 120
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "shoot",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": 2,
+     "seconds": 60
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  }
+ ],
+ "ch8_gallery": [
+  {
+   "who": [
+    1
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "drive",
+     "to": 7050,
+     "speed": 9
+    }
+   ]
+  },
+  {
+   "who": [
+    2,
+    3,
+    4
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  }
+ ],
+ "ch8_descent": [
+  {
+   "who": [
+    1
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "drive",
+     "to": "haven.stop",
+     "speed": 10,
+     "stop": true
+    }
+   ]
+  },
+  {
+   "who": [
+    2,
+    3,
+    4
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "fight",
+     "radius": 12
+    }
+   ]
+  }
+ ],
+ "ch8_generator": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "carry",
+     "item": "fuel_canister",
+     "from": "haven.customs_store",
+     "to": "haven.harbour_generator"
+    }
+   ]
+  }
+ ],
+ "ch8_lamp": [
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "haven.lighthouse_lamp"
+    }
+   ]
+  }
+ ],
+ "ch8_winch": [
+  {
+   "who": [
+    1
+   ],
+   "after": [
+    "ch8_lamp",
+    "ch8_chapel"
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "haven.gate_winch",
+     "optional": true
+    },
+    {
+     "do": "guard",
+     "anchor": "haven.gate_winch",
+     "radius": 4,
+     "seconds": 33
+    }
+   ]
+  },
+  {
+   "who": [
+    4,
+    2
+   ],
+   "steps": [
+    {
+     "do": "guard",
+     "anchor": "haven.gate_winch",
+     "radius": 5,
+     "seconds": 30
+    }
+   ]
+  }
+ ],
+ "ch8_chapel": [
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "medical_kit",
+     "from": "haven.chapel",
+     "count": 1,
+     "visit": true
+    }
+   ]
+  }
+ ],
+ "ch8_home": [
+  {
+   "who": [
+    1
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "drive",
+     "to": "haven.final_stop",
+     "speed": 6,
+     "stop": true
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 1,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 3,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "urgent": true,
+   "steps": [
+    {
+     "do": "go",
+     "carriage": 2,
+     "x": 0,
+     "y": 1.25,
+     "z": -4
+    }
+   ]
+  }
+ ],
+ "ch8_quay": [
+  {
+   "who": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "steps": [
+    {
+     "do": "go",
+     "anchor": "haven.quay_view",
+     "radius": 5
+    }
+   ]
+  }
+ ],
+ "ch8_answer": [],
+ "ch1_brace": [
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "depot.breach_brace",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch1_generator": [
+  {
+   "who": [
+    3
+   ],
+   "after": [
+    "ch1_brace"
+   ],
+   "limit_s": 45,
+   "steps": [
+    {
+     "do": "carry",
+     "item": "fuel_canister",
+     "from": "depot.fuel_cage",
+     "to": "depot.generator"
+    }
+   ]
+  }
+ ],
+ "ch1_charge": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "heavy_wrench",
+     "from": "depot.tool_bench",
+     "count": 1
+    },
+    {
+     "do": "use",
+     "id": "depot.battery_charger",
+     "optional": true
+    },
+    {
+     "do": "guard",
+     "anchor": "depot.battery_charger",
+     "radius": 5,
+     "seconds": 38
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "guard",
+     "anchor": "depot.battery_charger",
+     "radius": 6,
+     "seconds": 36
+    }
+   ]
+  },
+  {
+   "who": [
+    5
+   ],
+   "steps": [
+    {
+     "do": "guard",
+     "anchor": "depot.battery_charger",
+     "radius": 7,
+     "seconds": 36
+    }
+   ]
+  }
+ ],
+ "ch1_chocks": [
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "crowbar",
+     "from": "depot.tool_bench",
+     "count": 1
+    },
+    {
+     "do": "use",
+     "id": "depot.chock_front",
+     "item": "crowbar",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "crowbar",
+     "from": "depot.tool_bench",
+     "count": 1
+    },
+    {
+     "do": "use",
+     "id": "depot.chock_rear",
+     "item": "crowbar",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch1_search": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "pistol",
+     "from": "depot.wagon_shop",
+     "count": 1,
+     "visit": true
+    },
+    {
+     "do": "take",
+     "item": "ammo_pistol",
+     "from": "depot.wagon_shop",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "repair_kit",
+     "from": "depot.parts_store",
+     "count": 1,
+     "visit": true
+    }
+   ]
+  }
+ ],
+ "ch2_relay": [
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "carry",
+     "item": "spare_fuse",
+     "from": "city.yard_supplies",
+     "to": "city.relay_fusebox"
+    }
+   ]
+  }
+ ],
+ "ch2_crane": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "city.crane_controls",
+     "optional": true
+    },
+    {
+     "do": "guard",
+     "anchor": "city.crane_controls",
+     "radius": 5,
+     "seconds": 38
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "guard",
+     "anchor": "city.crane_controls",
+     "radius": 6,
+     "seconds": 30
+    }
+   ]
+  }
+ ],
+ "ch2_points": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "heavy_wrench",
+     "from": "city.yard_supplies",
+     "count": 1
+    },
+    {
+     "do": "use",
+     "id": "city.points_crank",
+     "item": "heavy_wrench",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch2_search": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "medical_kit",
+     "from": "city.pharmacy",
+     "count": 1,
+     "visit": true
+    },
+    {
+     "do": "take",
+     "item": "ammo_pistol",
+     "from": "city.flat",
+     "count": 1,
+     "visit": true
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "ammo_pistol",
+     "from": "city.police_van",
+     "count": 1,
+     "visit": true
+    }
+   ]
+  }
+ ],
+ "ch3_lookout": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "forest.lookout_lamp",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch3_power": [
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "carry",
+     "item": "spare_fuse",
+     "from": "forest.garage_locker",
+     "to": "forest.substation_breaker"
+    }
+   ]
+  }
+ ],
+ "ch3_search": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "forest.ranger_radio",
+     "optional": true
+    },
+    {
+     "do": "take",
+     "item": "medical_kit",
+     "from": "forest.camper",
+     "count": 1,
+     "visit": true
+    }
+   ]
+  },
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "repair_kit",
+     "from": "forest.shop_roof",
+     "count": 1,
+     "visit": true
+    }
+   ]
+  }
+ ],
+ "ch3_derailer": [
+  {
+   "who": [
+    3
+   ],
+   "after": [
+    "ch3_lookout",
+    "ch3_search"
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "forest.derailer",
+     "optional": true
+    },
+    {
+     "do": "guard",
+     "anchor": "forest.derailer",
+     "radius": 5,
+     "seconds": 33
+    }
+   ]
+  }
+ ],
+ "ch4_card": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "military.barracks_desk",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch4_search": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "repair_kit",
+     "from": "military.signals_truck",
+     "count": 1,
+     "visit": true
+    }
+   ]
+  },
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "medical_kit",
+     "from": "military.lab_office",
+     "count": 1,
+     "visit": true
+    }
+   ]
+  }
+ ],
+ "ch4_siren": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "military.siren_box",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch4_hoist": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "military.gantry_hoist",
+     "optional": true
+    },
+    {
+     "do": "guard",
+     "anchor": "military.gantry_hoist",
+     "radius": 5,
+     "seconds": 33
+    }
+   ]
+  }
+ ],
+ "ch4_hydraulics": [
+  {
+   "who": [
+    2
+   ],
+   "after": [
+    "ch4_core_upgrades"
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "military.gate_hydraulics",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch5_water": [
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "carry",
+     "item": "fuel_canister",
+     "from": "valley.smelter_supplies",
+     "to": "valley.pump_house"
+    },
+    {
+     "do": "use",
+     "id": "valley.water_crane",
+     "optional": true
+    },
+    {
+     "do": "guard",
+     "anchor": "valley.water_crane",
+     "radius": 5,
+     "seconds": 28
+    }
+   ]
+  }
+ ],
+ "ch5_rail": [
+  {
+   "who": [
+    2
+   ],
+   "after": [
+    "ch5_search"
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "heavy_wrench",
+     "from": "valley.smelter_supplies",
+     "count": 1
+    },
+    {
+     "do": "use",
+     "id": "valley.bent_rail",
+     "item": "heavy_wrench",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch5_search": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "medical_kit",
+     "from": "valley.foreman_office",
+     "count": 1,
+     "visit": true
+    }
+   ]
+  },
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "repair_kit",
+     "from": "valley.casting_hall",
+     "count": 1,
+     "visit": true
+    }
+   ]
+  }
+ ],
+ "ch6_registry": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "evac.registry",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch6_clamp": [
+  {
+   "who": [
+    2
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "heavy_wrench",
+     "from": "evac.emergency_cache",
+     "count": 1
+    },
+    {
+     "do": "use",
+     "id": "evac.points_clamp",
+     "item": "heavy_wrench",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch6_drain": [
+  {
+   "who": [
+    3
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "evac.drain_pump",
+     "optional": true
+    },
+    {
+     "do": "guard",
+     "anchor": "evac.drain_pump",
+     "radius": 5,
+     "seconds": 33
+    }
+   ]
+  }
+ ],
+ "ch6_card": [
+  {
+   "who": [
+    4
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "evac.security_office",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch6_service": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "use",
+     "id": "evac.service_post",
+     "optional": true
+    }
+   ]
+  }
+ ],
+ "ch6_ward": [
+  {
+   "who": [
+    1
+   ],
+   "steps": [
+    {
+     "do": "take",
+     "item": "medical_kit",
+     "from": "evac.screening_ward",
+     "count": 1,
+     "visit": true
+    }
+   ]
+  }
+ ]
+}

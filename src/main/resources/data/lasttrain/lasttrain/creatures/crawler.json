@@ -1,0 +1,10 @@
+{
+  "health": 14, "damage": 3, "knockback_resistance": 0.2, "stagger_at": 7,
+  "reach": 1.2, "attack_pause_s": 1.9,
+  "walk": 1.8, "run": 5.4, "chase": 8.0, "chase_top": 13, "aboard": 3.2, "climb": 2.0, "leave_below": 5,
+  "sight": 24, "hearing": 1.4, "memory_s": 12,
+  "door_damage": 0.03, "window_damage": 0.18,
+  "grip": 9, "fall_harm": 12,
+  "lunge_range": 3.2, "lunge_pause_s": 2.6,
+  "ambush_range": 5, "ambush_warning_s": 0.6, "window_wait_s": 2.5
+}
