@@ -9,15 +9,15 @@ from an abandoned depot to the last station by the sea. The train is a real movi
 
 ## Play
 
-The adventure needs its map, which is not inside the mod. The [release](../../releases) has everything:
+**Download the mod from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-last-train-co-op-adventure).** Every player needs it, together with
+[GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib) for NeoForge 1.21.1.
+
+The adventure also needs its map, which is not inside the mod. The [release](../../releases) here has it:
 
 | File | For |
 |---|---|
-| `the-last-train-<version>-curseforge.zip` | Players, with the CurseForge app or Prism Launcher |
-| `the-last-train-<version>.mrpack` | Players, with the Modrinth app or Prism Launcher |
-| `the-last-train-<version>-server.zip` | The server, with the map |
-| `the-last-train-<version>-world.zip` | The map alone |
-| `lasttrain-<version>.jar` | The mod alone |
+| `the-last-train-<version>-world.zip` | The map, to play alone |
+| `the-last-train-<version>-server.zip` | The server to play with friends, with the map |
 
 When everyone has joined, an operator types `/lasttrain start`. Allow about an hour.
 

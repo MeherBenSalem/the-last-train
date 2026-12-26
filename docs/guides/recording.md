@@ -14,7 +14,7 @@ drops, it comes back as a camera. Without a fifth person, one of the four can fi
 
 ## Before the day
 
-1. Everyone installs the same pack and joins once. Say something: voice chat needs its own open port.
+1. Everyone installs the same mods and joins once. Say something: voice chat needs its own open port.
 2. `op <camera operator>` in the server console.
 3. Everyone sets **Adventure settings** (`O`): quality, sound, subtitles, and camera shake to taste.
 4. Play chapter 1 as a rehearsal, then `/lasttrain reset`.

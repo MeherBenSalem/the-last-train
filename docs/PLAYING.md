@@ -4,10 +4,11 @@ Four players bring a train through eight chapters. Allow an hour. Minecraft Java
 
 ## Install (every player)
 
-1. Import `the-last-train-<version>.mrpack` in Prism Launcher or the Modrinth app, or the `-curseforge.zip` in the CurseForge app.
-2. Give the instance 6 GB of memory. Leave out the optional Sodium and Iris if you are not sure.
+1. Install NeoForge 21.1.268 for Minecraft 1.21.1.
+2. Put The Last Train from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-last-train-co-op-adventure) and GeckoLib 4.9.6 for NeoForge 1.21.1 in `mods`. Simple Voice Chat 2.6.28 is optional.
+3. Give the game 6 GB of memory.
 
-By hand: NeoForge 21.1.268 with `lasttrain`, GeckoLib 4.9.6 and Simple Voice Chat 2.6.28 (both for NeoForge 1.21.1) in `mods`.
+The server package and the map are in the [GitHub release](https://github.com/MeherBenSalem/the-last-train/releases). Playing alone: put the map in `saves`.
 
 ## Start the server
 

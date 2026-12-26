@@ -92,9 +92,10 @@ The music, sounds and voices are made for this project, without samples from com
 **The mod needs the adventure's map.** The server package and the map are attached to the
 [release on GitHub](https://github.com/MeherBenSalem/the-last-train/releases).
 
-1. **Players:** install the pack, or put The Last Train and GeckoLib for NeoForge 1.21.1 in `mods`. Give the game 6 GB of memory.
-2. **Server:** unpack the server package, run `start.bat` or `start.sh` and accept Minecraft's EULA. It needs Java 21 and 4 GB.
-3. Everyone joins. An operator types `/lasttrain start`.
+1. **Players:** download The Last Train from this page and put it in `mods` with GeckoLib for NeoForge 1.21.1. Give the game 6 GB of memory.
+2. **Alone:** put the folder from the world zip in `saves`.
+3. **With friends:** one of you is the server. Unpack the server package, run `start.bat` or `start.sh` and accept Minecraft's EULA. It needs Java 21 and 4 GB.
+4. Everyone joins. An operator types `/lasttrain start`.
 
 | Command | |
 |---|---|

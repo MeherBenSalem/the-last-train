@@ -4,32 +4,19 @@ Four players, Minecraft Java Edition 1.21.1, NeoForge 21.1.268, Java 21. One com
 
 | File | For |
 |---|---|
-| `the-last-train-<version>.mrpack` | Players, with Prism Launcher or the Modrinth app |
-| `the-last-train-<version>-curseforge.zip` | Players, with the CurseForge app or Prism Launcher |
-| `the-last-train-<version>-server.zip` | The server, with the map |
-| `the-last-train-<version>-world.zip` | The map alone, for a single computer or as a spare copy |
-| `lasttrain-<version>.jar` | The mod alone, for your own pack |
-| `SHA256SUMS.txt` | Checksums of all files |
+| The Last Train, from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-last-train-co-op-adventure) | Every player |
+| GeckoLib 4.9.6 for NeoForge 1.21.1, from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/geckolib) | Every player |
+| `the-last-train-<version>-server.zip`, from the [GitHub release](https://github.com/MeherBenSalem/the-last-train/releases) | The server, with the map |
+| `the-last-train-<version>-world.zip`, from the same release | The map alone, to play on a single computer |
 
 ## Players
 
-### Prism Launcher
-
-1. **Add Instance**, then **Import**, and choose the `.mrpack` or the CurseForge zip.
-2. Prism asks about optional mods. Sodium and Iris are only needed for shaders. Leave them out if you are not sure.
-3. Open the instance's **Settings > Java** and give it 6 GB (6144 MB) of memory. Java 21 is needed; Prism can download it there.
-4. Start it, open **Multiplayer** and add the address of the server.
-
-### CurseForge app
-
-1. **Create Custom Profile**, then **Import**, and choose the CurseForge zip.
-2. In the profile's settings set the memory to 6 GB.
-
-### Without a pack
-
-Install NeoForge 21.1.268 for Minecraft 1.21.1 and put these files in the `mods` folder: `lasttrain`, GeckoLib 4.9.6 (NeoForge, 1.21.1) and Simple
-Voice Chat 2.6.28 (NeoForge, 1.21.1). On Modrinth, GeckoLib lists Fabric and Forge files under the same number: take the one whose name starts with
-`geckolib-neoforge`.
+1. Install NeoForge 21.1.268 for Minecraft 1.21.1 from https://neoforged.net. Take 1.21.1, not 1.21.11.
+2. Put The Last Train and GeckoLib in the `mods` folder of the game (`%appdata%\.minecraft\mods` on Windows). Simple Voice Chat 2.6.28 for NeoForge 1.21.1
+   is optional.
+3. Give the game 6 GB of memory: in the launcher, **Installations**, edit the NeoForge profile, **More options**, and change `-Xmx2G` to `-Xmx6G`.
+4. To play with friends, open **Multiplayer** and add the address of the server.
+5. To play alone, extract the world zip and put the folder `The Last Train` in `saves`. Open it under **Singleplayer** and type `/lasttrain start`.
 
 ## The server
 
@@ -63,7 +50,7 @@ Add your friends with `whitelist add <name>` and `whitelist on` before you make 
 
 ## Moving to a new version
 
-Keep the `world` folder and `server.properties`, unpack the new server package into an empty folder and copy the two back. Players import the new pack as a new instance.
+Keep the `world` folder and `server.properties`, unpack the new server package into an empty folder and copy the two back. Players replace the mod with the same version.
 
 ## When something does not work
 
@@ -72,5 +59,5 @@ Keep the `world` folder and `server.properties`, unpack the new server package i
 | `SETUP FAILED: Java 21 or newer is needed` | An older Java is first in the path. Install Java 21, or set `JAVA_HOME` to it |
 | `SETUP FAILED: ... arrived damaged` | The download was cut off or altered. Start again; nothing was installed |
 | `NeoForge could not be installed` | See `setup/install.log`; mostly a missing connection to `maven.neoforged.net` or `piston-data.mojang.com` |
-| The game closes at the loading screen and names Sodium and Iris | The two versions do not belong together. Use the ones from the pack |
-| "Mismatched mod" when joining | Client and server come from different versions of the pack |
+| The game closes at the loading screen and names Sodium and Iris | The two versions do not belong together. Remove both, they are only needed for shaders |
+| "Mismatched mod" when joining | Client and server come from different versions of the mod |
