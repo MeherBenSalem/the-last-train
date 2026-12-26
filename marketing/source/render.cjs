@@ -124,34 +124,9 @@ const divider = () => page(1400, 44, `
     ${rail(C.amber, 480, fade('#000', 'transparent'))}
   </div>`, true);
 
-// The front of the locomotive at night, three lamps lit.
-const iconArt = `
-<svg viewBox="0 0 512 512" width="512" height="512" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <clipPath id="tile"><rect width="512" height="512" rx="84"/></clipPath>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1216"/><stop offset=".62" stop-color="#2b3c44"/><stop offset="1" stop-color="#14191c"/></linearGradient>
-    <radialGradient id="lamp"><stop offset="0" stop-color="#fff"/><stop offset=".28" stop-color="#ffe9bd"/><stop offset=".55" stop-color="#f0a13a" stop-opacity=".45"/><stop offset="1" stop-color="#f0a13a" stop-opacity="0"/></radialGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3ac" stop-opacity=".55"/><stop offset="1" stop-color="#ffe3ac" stop-opacity="0"/></linearGradient>
-    <pattern id="haz" width="44" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="44" height="44" fill="#15181a"/><rect width="22" height="44" fill="#f0a13a"/></pattern>
-  </defs>
-  <g clip-path="url(#tile)">
-    <rect width="512" height="512" fill="url(#sky)"/>
-    <g fill="#10171a"><path d="M0 330 V120 h34 v-40 h26 v60 h30 v190 Z"/><path d="M512 330 V96 h-40 v52 h-26 v-30 h-28 v212 Z"/></g>
-    <rect y="326" width="512" height="186" fill="#14181a"/>
-    <g fill="#3b2c22"><rect x="150" y="404" width="212" height="13"/><rect x="128" y="432" width="256" height="16"/><rect x="100" y="466" width="312" height="20"/></g>
-    <path d="M196 392 L128 512 H146 L206 392 Z M316 392 L384 512 H366 L306 392 Z" fill="#9aa4a8"/>
-    <rect x="112" y="92" width="288" height="272" rx="10" fill="#37474a"/>
-    <rect x="112" y="92" width="288" height="42" rx="10" fill="#232c2f"/>
-    <g fill="#8a4526"><rect x="112" y="250" width="32" height="50"/><rect x="368" y="150" width="32" height="38"/><rect x="224" y="268" width="26" height="20"/><rect x="348" y="286" width="30" height="16"/></g>
-    <rect x="138" y="148" width="110" height="82" rx="4" fill="#0c1114"/><rect x="264" y="148" width="110" height="82" rx="4" fill="#0c1114"/>
-    <path d="M150 230 L196 148 H222 L176 230 Z M280 230 L326 148 H342 L296 230 Z" fill="#f0a13a" opacity=".3"/>
-    <g fill="#1a2124"><rect x="206" y="256" width="100" height="8"/><rect x="206" y="272" width="100" height="8"/><rect x="206" y="288" width="100" height="8"/></g>
-    <rect x="96" y="326" width="320" height="50" rx="5" fill="url(#haz)" stroke="#0b0e11" stroke-width="6"/>
-    <path d="M160 290 L10 512 H250 Z M352 290 L262 512 H502 Z" fill="url(#beam)"/>
-    <circle cx="256" cy="112" r="66" fill="url(#lamp)"/><circle cx="160" cy="288" r="82" fill="url(#lamp)"/><circle cx="352" cy="288" r="82" fill="url(#lamp)"/>
-  </g>
-  <rect x="7" y="7" width="498" height="498" rx="78" fill="none" stroke="#f0a13a" stroke-width="8"/>
-</svg>`;
+// The real train, cut from the 3840 x 2160 original of screenshots/forest.jpg and brightened so that it reads at 64 pixels.
+const iconArt = `<img src="${url(path.join(__dirname, 'icon-train.png'))}"
+  style="display:block;width:512px;height:512px;filter:brightness(1.55) contrast(1.12) saturate(1.3)">`;
 
 const assets = {
   banner: () => page(1800, 600, `
@@ -167,7 +142,7 @@ const assets = {
         <span style="font-family:Cond,sans-serif;font-size:24px;color:${C.haze};margin-left:6px;letter-spacing:.05em">Minecraft ${RELEASE.minecraft} · 1 to 5 players · version ${RELEASE.version}</span></div>
     </div>`),
 
-  icon: () => page(512, 512, iconArt, true),
+  icon: () => page(512, 512, iconArt),
 
   'card-train': () => card({
     kicker: 'The train', title: 'You walk on it<br>while it moves', color: C.amber, backdrop: 'checkpoint.jpg',
@@ -233,7 +208,7 @@ for (const [name, [title, color]] of Object.entries(HEADERS)) {
 }
 assets.divider = divider;
 
-const isTransparent = (name) => name.startsWith('header') || name === 'divider' || name === 'icon';
+const isTransparent = (name) => name.startsWith('header') || name === 'divider';
 
 // ---- two ways to turn a page into a PNG -----------------------------------------------------------------------
 

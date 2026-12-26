@@ -12,6 +12,7 @@ Everything the listing uses.
 | `images/header-*.png`, `images/divider.png` | Transparent section headings and divider |
 | `images/screenshots/*.jpg` | In-game pictures, also for the gallery |
 | `source/render.cjs`, `source/fonts/` | Draws banner, icon, cards and headings |
+| `source/icon-train.png` | The part of the forest picture that the icon shows |
 | `source/capture.py`, `source/shots.txt` | Takes the pictures |
 
 The page loads its images from the `main` branch of this repository, so they appear only while the repository is public. To use CurseForge's own image
@@ -26,7 +27,7 @@ finished map, on 26 December 2026.
   commands, and the recording camera took the picture. Nobody was playing. The Brute stands beside the train in the yard, where it does not start its fight in the story.
 - **Size:** most were taken at 3840 x 2160 and scaled down to 1920 x 1080.
 - **From a played session:** `hud_bridge.jpg` was taken in version 0.1.0 while four automated players drove through chapter 5, hence the name "Bot2".
-- **Cards and banner:** the pictures in them are cropped and framed, the banner's is brightened, and backgrounds are blurred. No generated images are used.
+- **Cards and banner:** the pictures in them are cropped and framed, the banner's and the icon's are brightened, and backgrounds are blurred. No generated images are used.
 
 ## Doing it again
 
